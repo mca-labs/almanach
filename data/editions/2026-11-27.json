@@ -1,0 +1,43 @@
+{
+  "entry_date": "2026-11-27",
+  "generated_at": "2026-11-28T12:52:17.910Z",
+  "title": null,
+  "summary": "Froid immobile et ciel étale — le Val tient sous les moins cinq depuis l'aube, sans vent, sans pluie, sans un souffle.",
+  "body_md": "Vingt-neuf jours sans pluie, et la journée s'est passée sous un même plafond de froid : la température n'a pas bougé d'un demi-degré entre l'aube et ce que la station a enregistré avant de se taire. Calme plat — aucune rafale, aucun mouvement d'air — et un rayonnement solaire nul, comme si le soleil avait renoncé avant même de tenter le versant. La pression se tient à 974 mégabars, sans tendance connue. C'est le genre de journée qui ne se raconte pas : elle est là, compacte, et elle dure.\n\nLes oiseaux ont quand même parlé. Vingt-deux détections de mésanges à tête noire — Poecile atricapillus — entre six heures et onze heures du matin, leur heure habituelle avant le silence de l'après-midi hivernal. Deux geais bleus ont traversé, bruyants et pressés, comme à leur ordinaire. Mais c'est le gros-bec errant qui a retenu l'attention : une seule détection, un peu après dix heures, ce sifflement montant et métallique qu'on reconnaît sans le chercher. L'espèce voyage en bandes irrégulières selon les hivers, s'arrêtant là où les graines abondent ; ce passage solitaire ne dit rien de ce que la saison réserve, mais il laisse une marque dans le registre.",
+  "sky_narrative": "La lune gibbeuse décroissante — éclairée à plus de 80 % — se couchera en milieu d'après-midi et ne sera plus visible quand la nuit tombera vraiment ; la portion de nuit qui suivra sera la plus sombre avant l'aube. Saturne sera la planète à chercher, posée au sud-est à une altitude confortable ; Mercure, Vénus et Jupiter auront déjà plongé sous l'horizon en début de soirée.",
+  "theme_tags": [
+    "hiver",
+    "froid",
+    "silence",
+    "oiseaux",
+    "gros-bec",
+    "mésange",
+    "sécheresse"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -5.7,
+      "temp_max_c": -5.1,
+      "ecart_normale_c": -3.2,
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 29,
+      "vent": "calme plat",
+      "pression_mb": 974.6
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Evening Grosbeak",
+      "taxon_scientific": "Coccothraustes vespertinus",
+      "count": 1,
+      "observed_at": "2026-11-27T10:01:50-05:00"
+    },
+    "sky": {
+      "moon_phase": "Lune gibbeuse décroissante",
+      "moon_illumination_pct": 82,
+      "moon_set_utc": "2026-11-28T16:13:46Z",
+      "planet_notable": "Saturne (alt +27°)",
+      "cloud_cover_night_pct": null
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walden-1",
+  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre de façon délibérée, ne faire face qu'aux faits essentiels de la vie, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
+}

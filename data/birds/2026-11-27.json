@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-27",
+  "total_detections": 25,
+  "unique_species": 3,
+  "top_species": [
+    {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 22,
+      "max_confidence": 0.9089005589485168,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261127-152856.flac"
+    },
+    {
+      "taxon_common": "Blue Jay",
+      "taxon_scientific": "Cyanocitta cristata",
+      "count": 2,
+      "max_confidence": 0.7124649882316589,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261127-150146.flac"
+    },
+    {
+      "taxon_common": "Evening Grosbeak",
+      "taxon_scientific": "Coccothraustes vespertinus",
+      "count": 1,
+      "max_confidence": 0.7348473072052002,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261127-150146.flac"
+    }
+  ],
+  "other_species": [],
+  "bird_of_the_day": {
+    "taxon_common": "Evening Grosbeak",
+    "taxon_scientific": "Coccothraustes vespertinus",
+    "confidence": 0.7348473072052002,
+    "observed_at": "2026-11-27T10:01:50-05:00",
+    "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261127-150146.flac"
+  },
+  "hourly_detections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    3,
+    1,
+    8,
+    7,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
