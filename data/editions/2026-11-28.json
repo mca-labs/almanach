@@ -1,0 +1,40 @@
+{
+  "entry_date": "2026-11-28",
+  "generated_at": "2026-11-29T13:11:48.144Z",
+  "title": "Deux voix pour tout l'hiver",
+  "summary": "Froid de saison, ciel blanc et vent mort — le Val tient le cap avec deux espèces pour tout témoins.",
+  "body_md": "La pression montait lentement depuis le matin, 2,6 millibars en trois heures, et le vent ne s'est jamais levé — rafale maximale de moins de quatre kilomètres à l'heure, à dix heures, puis plus rien. Le thermomètre a plafonné à 1,2 °C en milieu de journée avant de glisser sous zéro vers seize heures. La lumière, déjà courte à cette date, a tenu un pic d'à peine 3 230 lux au plus fort de la journée. Depuis trente jours, pas une goutte de pluie au Val — le sol est sec, l'air est sec, et ce silence hydrique a quelque chose d'absolu.\n\nDeux espèces, et pas une de plus. Les mésanges à tête noire ont dominé la matinée en rafales denses — vingt-cinq détections d'un coup à huit heures, puis un creux, puis elles sont revenues à onze heures avec les geais bleus. Ces derniers ont tenu bon jusqu'en fin d'après-midi, leur voix rauque et assurée tranchant sur le calme du sous-bois. Le geai bleu n'est pas un oiseau discret : il annonce, il insiste, il repart. En novembre, quand la forêt réduit son personnel au strict minimum, ce genre d'exubérance a presque valeur de luxe.",
+  "sky_narrative": "La lune gibbeuse, éclairée à 72 %, se couchera en début de soirée — vers 11 h 40, heure locale — laissant théoriquement la nuit à elle-même, mais une couverture nuageuse de 99 % fermera le ciel de bout en bout : ni Saturne, seule planète au-dessus de l'horizon en soirée avec une altitude de 27°, ni la moindre étoile ne seront visibles depuis le Val cette nuit.",
+  "theme_tags": [
+    "hiver",
+    "silence",
+    "oiseaux",
+    "secheresse",
+    "pression"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -0.1,
+      "temp_max_c": 1.2,
+      "ecart_normale_c": 5.4,
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 30,
+      "vent": "calme plat",
+      "pression_tendance": "hausse"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Blue Jay",
+      "taxon_scientific": "Cyanocitta cristata",
+      "count": 43,
+      "confidence": 0.9858842492103577
+    },
+    "sky": {
+      "moon_phase": "Lune gibbeuse décroissante",
+      "moon_illumination_pct": 72,
+      "cloud_cover_night_pct": 99,
+      "planete_notable": "Saturne (alt. 27°)"
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walden-2",
+  "fragment_translation_fr": "La masse des hommes mène une vie de désespoir tranquille."
+}

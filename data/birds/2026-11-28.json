@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-28",
+  "total_detections": 94,
+  "unique_species": 2,
+  "top_species": [
+    {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 51,
+      "max_confidence": 0.9564135670661926,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261128-134820.flac"
+    },
+    {
+      "taxon_common": "Blue Jay",
+      "taxon_scientific": "Cyanocitta cristata",
+      "count": 43,
+      "max_confidence": 0.9858842492103577,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261128-161107.flac"
+    }
+  ],
+  "other_species": [],
+  "bird_of_the_day": {
+    "taxon_common": "Blue Jay",
+    "taxon_scientific": "Cyanocitta cristata",
+    "confidence": 0.9858842492103577,
+    "observed_at": "2026-11-28T11:11:10-05:00",
+    "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261128-161107.flac"
+  },
+  "hourly_detections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    25,
+    0,
+    0,
+    21,
+    17,
+    9,
+    11,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
