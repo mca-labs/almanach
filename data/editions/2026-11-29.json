@@ -1,0 +1,46 @@
+{
+  "entry_date": "2026-11-29",
+  "generated_at": "2026-11-30T15:11:54.822Z",
+  "title": null,
+  "summary": "Gel léger et calme plat sur le Val — l'hiver s'installe sans bruit, avec 31 jours sans pluie.",
+  "body_md": "La journée a tenu dans un souffle. Le vent était si faible qu'on aurait pu dire qu'il n'y avait pas de vent du tout — trois virgule six kilomètres à la rafale maximale, vers treize heures, puis plus rien. La température a à peine franchi le zéro, montant jusqu'à un maigre degré neuf en après-midi avant de redescendre en territoire négatif dès la mi-journée passée. La lumière, elle, s'était retirée tôt : le pic d'ensoleillement à six mille cinq cents lux vers midi dit une chose simple — nous sommes au fond de novembre, et les jours ne gagnent pas encore.\n\nQuatre espèces seulement ont animé le Val, mais elles ont fait le travail. Les mésanges à tête noire ont dominé la matinée avec leur constance habituelle, fouillant l'écorce et les brindilles dans la forêt alentour. Les geais bleus se sont manifestés en milieu d'après-midi, bruyants et délibérés comme à leur ordinaire. Le pic mineur a lancé son cri bref en début d'après-midi, cherchant sans doute des larves dans un arbre mort quelque part dans le sous-bois. Et puis, vers quinze heures vingt, une bernache du Canada a traversé — une seule détection, une seule voix venue du ciel, indifférente à ce que pensait l'observateur en bas.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La lune gibbeuse décroissante se couchera peu après seize heures locales, laissant la nuit entière à l'obscurité. Saturne sera la planète la mieux placée, déjà à vingt-huit degrés de hauteur en début de soirée ; Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon et ne se montreront pas.",
+  "theme_tags": [
+    "hiver",
+    "silence",
+    "oiseaux-residents",
+    "gel",
+    "secheresse",
+    "calme"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -0.5,
+      "temp_max_c": 1.9,
+      "ecart_normale_c": 8.6,
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 31,
+      "vent": "calme plat",
+      "pression_tendance": "up"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Canada Goose",
+      "taxon_scientific": "Branta canadensis",
+      "count": 1,
+      "observed_at": "2026-11-29T15:22:22-05:00"
+    },
+    "sky": {
+      "moon_phase": "Lune gibbeuse décroissante",
+      "moon_illumination_pct": 62,
+      "moon_set_local": "12:02",
+      "planet_notable": [
+        "Saturne (visible, alt 28°)",
+        "Mercure (sous l'horizon)",
+        "Vénus (sous l'horizon)",
+        "Jupiter (sous l'horizon)"
+      ]
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walden-3",
+  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je dis : que vos affaires se réduisent à deux ou trois, et non à cent ou à mille."
+}
