@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-30",
+  "total_detections": 54,
+  "unique_species": 5,
+  "top_species": [
+    {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 24,
+      "max_confidence": 0.8633604049682617,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261130-195158.flac"
+    },
+    {
+      "taxon_common": "Blue Jay",
+      "taxon_scientific": "Cyanocitta cristata",
+      "count": 23,
+      "max_confidence": 0.9859323501586914,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261130-160002.flac"
+    },
+    {
+      "taxon_common": "Bohemian Waxwing",
+      "taxon_scientific": "Bombycilla garrulus",
+      "count": 5,
+      "max_confidence": 0.9993605017662048,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261130-115919.flac"
+    },
+    {
+      "taxon_common": "Song Sparrow",
+      "taxon_scientific": "Melospiza melodia",
+      "count": 1,
+      "max_confidence": 0.5574567914009094,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261130-232822.flac"
+    },
+    {
+      "taxon_common": "Common Raven",
+      "taxon_scientific": "Corvus corax",
+      "count": 1,
+      "max_confidence": 0.5590421557426453,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261130-192641.flac"
+    }
+  ],
+  "other_species": [],
+  "bird_of_the_day": {
+    "taxon_common": "Black-capped Chickadee",
+    "taxon_scientific": "Poecile atricapillus",
+    "confidence": 0.8633604049682617,
+    "observed_at": "2026-11-30T14:52:04-05:00",
+    "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261130-195158.flac"
+  },
+  "hourly_detections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    4,
+    1,
+    7,
+    16,
+    7,
+    1,
+    0,
+    10,
+    4,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

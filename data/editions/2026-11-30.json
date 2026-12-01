@@ -1,0 +1,43 @@
+{
+  "entry_date": "2026-11-30",
+  "generated_at": "2026-12-01T22:27:51.632Z",
+  "title": null,
+  "summary": "Gel léger et vent absent sur le Val — une journée suspendue dans l'immobile, plus de cinq degrés au-dessus des normales.",
+  "body_md": "Depuis trente-deux jours, aucune pluie. La pression tient à 950 mb, basse et sans tendance, et le thermomètre n'a pas bougé d'un dixième de degré de la journée entière — 0,4 °C, ni fonte ni gel franc, une sorte de virgule thermique. Le vent était nul. La lumière de midi, rare et rase comme en fin novembre, est restée en dessous de 8 000 lux. Cinq espèces seulement se sont manifestées, ce qui est peu, mais dans ce gel suspendu, même les voix du sous-bois se font économes.\n\nLes jaseurs boréaux sont apparus en matinée — cinq détections, nettes, à confiance élevée. Bombycilla garrulus voyage en troupes serrées, cherchant les fruits secs qui subsistent dans les branches, baies desséchées et pommetiers oubliés. Le geai bleu et la mésange à tête noire ont occupé le reste de la journée, fidèles et bruyants comme à leur habitude en hiver, indifférents au gel. Un bruant chanteur et un grand corbeau ont complété la liste, chacun avec une seule détection — des présences discrètes aux marges d'une journée elle-même discrète.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit qui s'ouvre sera dégagée à cent pour cent — pas un nuage annoncé. La lune, au dernier quartier et éclairée à moitié, se couchera à 12 h 20 (heure locale), laissant plusieurs heures d'obscurité franche avant l'aube. Saturne sera visible en début de nuit vers le sud-est, à près de 29° de hauteur ; Mercure, Vénus et Jupiter se trouveront sous l'horizon et ne seront pas observables ce soir.",
+  "theme_tags": [
+    "hiver",
+    "gel",
+    "secheresse",
+    "jaseur",
+    "oiseaux-residents",
+    "calme"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_avg_c": 0.4,
+      "ecart_normale_c": 5.8,
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 32,
+      "vent": "calme plat",
+      "pression_mb": 950.1
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 24,
+      "confidence": 0.8633604049682617
+    },
+    "sky": {
+      "moon_phase": "Dernier quartier",
+      "moon_illumination_pct": 51,
+      "moon_set_local": "12:20",
+      "cloud_cover_night_pct": 0,
+      "planetes_visibles": [
+        "Saturne"
+      ]
+    }
+  },
+  "fragment_quote_id": "aldo-leopold-a-13",
+  "fragment_translation_fr": "Il y a ceux qui peuvent vivre sans les choses sauvages, et ceux qui ne le peuvent pas."
+}

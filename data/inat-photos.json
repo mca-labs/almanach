@@ -213,7 +213,7 @@
     "license_code": "cc-by-nc",
     "source": "inaturalist",
     "status": "ok",
-    "resolved_at": "2026-11-09T12:44:16.960Z"
+    "resolved_at": "2026-12-01T22:27:27.388Z"
   },
   "Spinus tristis": {
     "taxon_inat_id": 145310,
@@ -609,7 +609,7 @@
     "license_code": "cc-by-nc",
     "source": "inaturalist",
     "status": "ok",
-    "resolved_at": "2026-11-05T12:08:40.295Z"
+    "resolved_at": "2026-12-01T22:27:29.639Z"
   },
   "Branta canadensis": {
     "taxon_inat_id": 7089,
@@ -789,7 +789,7 @@
     "license_code": "cc-by-nc",
     "source": "inaturalist",
     "status": "ok",
-    "resolved_at": "2026-10-30T10:48:29.998Z"
+    "resolved_at": "2026-12-01T22:27:26.527Z"
   },
   "Ardea alba": {
     "taxon_inat_id": 144455,
