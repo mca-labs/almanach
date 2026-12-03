@@ -1,0 +1,45 @@
+{
+  "entry_date": "2026-12-01",
+  "generated_at": "2026-12-03T03:39:16.394Z",
+  "title": null,
+  "summary": "Froid sec et calme du nord — trois espèces tiennent le Val, et la mésange domine tout.",
+  "body_md": "Le premier décembre s'est installé comme il devait : proprement froid, sec depuis trente-trois jours, le vent à peine sensible du nord. La température a creusé à −13,6 °C avant l'aube, puis remonté mollement jusqu'à −2,2 °C en milieu de journée — un plafond bas, une lumière pâle, le genre de journée où l'air a du poids. La pression tient bon à 976 mb, stable, sans intention de bouger. Rien ne prépare un changement ; c'est l'hiver qui s'est simplement mis en place.\n\nTrois espèces aujourd'hui, pas une de plus. La mésange à tête noire a rempli presque tout l'espace sonore — 191 détections, du lever du soleil à la fin de l'après-midi, avec un pic dense vers midi. Le pic chevelu a signé trois fois sa présence, tambourinant sur un arbre mort quelque part en sous-bois. Et puis, une seule fois, une roitelet à couronne dorée — une voix fine comme un fil, presque incrédule dans ce froid. Que cette espèce tienne encore ici en décembre relève d'une certaine obstination ; elle cherchera des œufs et des larves dans les replis d'écorce, là où le froid ne fait pas tout à fait son travail.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La lune, croissant à 40 % d'illumination, se couchera à 12 h 36 heure locale — elle sera donc absente pour toute la nuit profonde. Une couverture nuageuse partielle d'environ 45 % laissera des trouées ; dans ces fenêtres, Saturne sera visible au sud-est, le seul astre planétaire bien placé ce soir. Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon à la tombée de la nuit.",
+  "theme_tags": [
+    "hiver",
+    "froid",
+    "oiseaux",
+    "mésange",
+    "sécheresse",
+    "silence"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -13.6,
+      "temp_max_c": -2.2,
+      "ecart_normale_c": -2.8,
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 33,
+      "vent": "calme, rafale max 25,2 km/h",
+      "pression_mb": 976,
+      "pression_tendance": "stable"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 191,
+      "total_species": 3
+    },
+    "sky": {
+      "moon_phase": "Dernier croissant",
+      "moon_illumination_pct": 40,
+      "moon_set_local": "12:36",
+      "cloud_cover_pct": 45,
+      "planetes_visibles": [
+        "Saturne"
+      ]
+    }
+  },
+  "fragment_quote_id": "jules-renard-histoires-naturelles-ver-luisant",
+  "fragment_translation_fr": null
+}
