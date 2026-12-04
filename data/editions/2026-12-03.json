@@ -1,0 +1,40 @@
+{
+  "entry_date": "2026-12-03",
+  "generated_at": "2026-12-04T05:06:04.744Z",
+  "title": null,
+  "summary": "Une pluie légère a traversé le Val en début de journée, laissant l'air doux et presque immobile — dix degrés au-dessus des normales pour ce début décembre.",
+  "body_md": "La pluie est tombée tôt, 2,4 mm à peine, puis le ciel s'est refermé sur lui-même sans insister. Le vent du sud restait calme — moins de trois kilomètres à l'heure en moyenne — et la température a flirté avec cinq degrés tout l'après-midi, là où décembre affiche habituellement le gel. La pression remontait doucement en fin de journée, signe que le système avait fini de passer.\n\nLes mésanges à tête noire ont dominé la journée, omniprésentes dès la première heure de lumière, bavardant dans les branches sans se soucier de l'humidité. Puis, vers midi et demi, le pic chevelu a signalé sa présence — ce travailleur discret qui sonde l'écorce morte à la recherche de larves, méthodique, presque indifférent au reste du monde. Les geais bleus ont crié depuis le couvert en fin d'après-midi, et quelques bernaches ont traversé le ciel bas en formation, leurs voix graves et décidées. Quatre espèces, une journée ordinaire de décembre — sauf que le thermomètre, lui, n'avait rien d'ordinaire.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit sera partagée : un peu moins de la moitié du ciel pourrait rester dégagée, avec un croissant de lune éclairé à 21 % qui se couchera à 13 h 10 locales, laissant plusieurs heures d'obscurité franche avant l'aube. Saturne sera visible en soirée, à trente degrés au-dessus de l'horizon vers le sud-est, seule planète notable au-dessus de l'horizon cette nuit — Mercure, Vénus, Mars et Jupiter se trouvant tous sous la ligne d'horizon au moment de la référence.",
+  "theme_tags": [
+    "hiver",
+    "douceur",
+    "oiseaux",
+    "pression",
+    "pluie",
+    "décembre"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_max_c": 5.1,
+      "temp_min_c": -1.1,
+      "ecart_normale_c": 9.6,
+      "pluie_jour_mm": 2.4,
+      "vent": "calme, du S",
+      "pression_tendance": "en hausse"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Hairy Woodpecker",
+      "taxon_scientific": "Dryobates villosus",
+      "observed_at": "2026-12-03T12:37:21-05:00"
+    },
+    "sky": {
+      "moon_phase": "Dernier croissant",
+      "moon_illumination_pct": 21,
+      "moon_set_local": "13:10",
+      "cloud_cover_night_pct": 44,
+      "planete_visible": "Saturne (alt. 30°, SE)"
+    }
+  },
+  "fragment_quote_id": "john-burroughs-wake-robin-9",
+  "fragment_translation_fr": "Le pissenlit me dit quand guetter l'hirondelle, la violette dentée quand attendre la grive des bois ; et lorsque j'ai trouvé le trille en fleur, je sais que la saison est bel et bien ouverte."
+}
