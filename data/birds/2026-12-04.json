@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-04",
+  "total_detections": 94,
+  "unique_species": 3,
+  "top_species": [
+    {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 84,
+      "max_confidence": 0.9683265686035156,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261204-123736.flac"
+    },
+    {
+      "taxon_common": "Blue Jay",
+      "taxon_scientific": "Cyanocitta cristata",
+      "count": 9,
+      "max_confidence": 0.9067175388336182,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261204-144950.flac"
+    },
+    {
+      "taxon_common": "Common Loon",
+      "taxon_scientific": "Gavia immer",
+      "count": 1,
+      "max_confidence": 0.8007768392562866,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261204-114634.flac"
+    }
+  ],
+  "other_species": [],
+  "bird_of_the_day": {
+    "taxon_common": "Common Loon",
+    "taxon_scientific": "Gavia immer",
+    "confidence": 0.8007768392562866,
+    "observed_at": "2026-12-04T06:46:34-05:00",
+    "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261204-114634.flac"
+  },
+  "hourly_detections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    30,
+    1,
+    46,
+    4,
+    7,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

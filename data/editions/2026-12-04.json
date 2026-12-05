@@ -1,0 +1,46 @@
+{
+  "entry_date": "2026-12-04",
+  "generated_at": "2026-12-05T13:11:15.159Z",
+  "title": null,
+  "summary": "Froid sec et calme au Val — trois espèces seulement, et un huart inattendu en décembre.",
+  "body_md": "La pression a glissé toute la journée, quatre millibars de moins en trois heures, mais le vent est resté presque inexistant — un souffle du nord, à peine. Les températures ont à peine franchi le zéro en début d'après-midi avant de redescendre sous moins cinq à la nuit tombée. Le ciel d'hiver a laissé passer juste assez de lumière pour que l'avant-midi soit lisible, puis a refermé sa main. Depuis la dernière pluie, hier, le sol gelait en silence.\n\nTrois espèces seulement : c'est l'économie propre du début décembre. Les mésanges à tête noire ont occupé le sous-bois toute la matinée, 84 détections en quelques heures — leur présence est une constante, presque un bruit de fond du Val. Les geais bleus ont fait leur incursion en milieu d'après-midi, bruyants et délibérés. Et puis, à 11 h 46, quelque chose d'autre : un huart à collier, Gavia immer, une seule fois. En décembre, loin de tout lac ouvert, sa voix est une anomalie — une présence hors saison, hors lieu, qui n'appelle aucune explication et n'en a pas besoin.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit qui s'ouvre sera à moitié voilée — environ 55 % de couverture nuageuse — et la Lune, un dernier croissant à 13 % d'illumination, se couchera peu après 13 h 30 locales, laissant l'obscurité complète pour la seconde moitié de la nuit. Saturne sera la planète la plus accessible, déjà bien placée dans le sud-est dès la tombée du jour. Demain, le 6 décembre, sera le coucher de soleil le plus hâtif de l'année — 15 h 51 — un jalon silencieux que le solstice dépassera en obscurité totale, mais pas en cette heure précise où le soir commence.",
+  "theme_tags": [
+    "hiver",
+    "froid",
+    "oiseaux-residants",
+    "huart",
+    "decembre",
+    "calme"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -5.4,
+      "temp_max_c": 1.2,
+      "ecart_normale_c": 7.2,
+      "pression_tendance": "down",
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 1,
+      "vent": "calme, du N"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Common Loon",
+      "taxon_scientific": "Gavia immer",
+      "observed_at": "2026-12-04T06:46:34-05:00",
+      "count": 1,
+      "confidence": 0.8007768392562866
+    },
+    "sky": {
+      "moon_phase": "Dernier croissant",
+      "moon_illumination_pct": 13.5,
+      "moon_set_local": "13:30",
+      "cloud_cover_night_pct": 55,
+      "notable_planets": [
+        "Saturne"
+      ],
+      "sun_extreme": "Coucher le plus hâtif de l'année le 2026-12-06 à 15 h 51"
+    }
+  },
+  "fragment_quote_id": "john-muir-my-6",
+  "fragment_translation_fr": "Quand on essaie d'isoler quoi que ce soit, on le trouve rattaché à tout le reste de l'univers."
+}
