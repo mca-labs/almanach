@@ -1,0 +1,43 @@
+{
+  "entry_date": "2026-12-05",
+  "generated_at": "2026-12-06T13:13:10.130Z",
+  "title": "Calme plat sous zéro",
+  "summary": "Journée froide et presque sans vent au Val — le mercure a à peine effleuré le point de congélation en fin d'après-midi.",
+  "body_md": "La pression montait ce matin, lentement, comme quelqu'un qui reprend son souffle. L'air était sec, le vent inexistant — 0,2 m/s en moyenne, soit à peu près rien —, et le froid s'est installé proprement, sans la brutalité d'un coup de vent du nord. Les températures sont restées entre −4 et 0,7 °C, mais l'écart avec les normales de saison était frappant : près de neuf degrés au-dessus. Décembre tient un registre doux cette année, du moins pour l'instant.\n\nLa matinée a concentré presque toute l'activité. Entre 9 h et 10 h, cinquante et une des cinquante-cinq détections de la journée ont eu lieu — un pic bref, dense, puis le silence. Trois espèces seulement, mais fidèles : le geai bleu dominait, bruyant et présent comme à son habitude en hiver, tandis que le pic mineur et le grand pic chevelu travaillaient méthodiquement dans les bois. Le pic mineur — Dryobates pubescens —, le plus petit de nos pics, sait tirer parti des troncs et des branches fines que les autres ignorent ; c'est son avantage dans la saison froide, quand les larves se font rares.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "Ce soir marque un rendez-vous d'almanach : c'est le coucher du soleil le plus hâtif de l'année, à 15 h 51, le point le plus court de nos après-midis avant que la lumière ne recommence, imperceptiblement, à tenir. La nuit sera longue — l'obscurité astronomique s'étendra jusqu'au petit matin — et à moitié dégagée, avec environ 44 % de couverture nuageuse. Le dernier croissant de Lune, à peine 8 % illuminé, se couchera avant 14 h, heure locale, laissant un ciel sombre pour qui trouvera une trouée dans les nuages. Saturne sera visible en soirée, à bonne hauteur vers le sud-est ; Mercure, Vénus et Jupiter, eux, seront sous l'horizon à la tombée de la nuit.",
+  "theme_tags": [
+    "hiver",
+    "froid",
+    "calme",
+    "pics",
+    "geai-bleu",
+    "pression",
+    "coucher-soleil"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -3.9,
+      "temp_max_c": 0.7,
+      "ecart_normale_c": 8.7,
+      "pluie_jour_mm": 0,
+      "vent": "calme plat",
+      "pression_tendance": "hausse"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Downy Woodpecker",
+      "taxon_scientific": "Dryobates pubescens",
+      "count": 5,
+      "observed_at": "2026-12-05T09:51:31-05:00"
+    },
+    "sky": {
+      "event": "Coucher du soleil le plus hâtif de l'année",
+      "local_time": "15 h 51",
+      "moon_phase": "Dernier croissant",
+      "moon_illumination_pct": 7.5,
+      "cloud_cover_night_pct": 43.6,
+      "planete_visible": "Saturne"
+    }
+  },
+  "fragment_quote_id": "marie-victorin-croquis-laurentiens-feuilles-mortes",
+  "fragment_translation_fr": null
+}

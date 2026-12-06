@@ -1,0 +1,163 @@
+{
+  "for_date": "2026-12-06",
+  "events": [
+    {
+      "category": "twilight",
+      "title": "Lever et coucher du soleil",
+      "detail": {
+        "sunrise": "2026-12-06T12:14:56.479Z",
+        "sunset": "2026-12-06T20:51:57.105Z",
+        "sun_set_azimuth": 236.5,
+        "sky_map_ref": "2026-12-06T21:27:26.356Z",
+        "twilight": {
+          "civil_start": "2026-12-06T11:39:26.933Z",
+          "nautical_start": "2026-12-06T11:00:40.770Z",
+          "astronomical_start": "2026-12-06T10:23:31.428Z",
+          "astronomical_end": "2026-12-06T22:43:20.838Z",
+          "nautical_end": "2026-12-06T22:06:12.086Z",
+          "civil_end": "2026-12-06T21:27:26.356Z"
+        }
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "moon",
+      "title": "Dernier croissant",
+      "detail": {
+        "phase_deg": 328.5444508457957,
+        "illumination_fraction": 0.07543776572048105,
+        "magnitude": -6.902916653204339,
+        "rise": "2026-12-06T10:06:58.466Z",
+        "set": "2026-12-06T18:55:35.775Z"
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Mercure",
+      "detail": {
+        "magnitude": -0.6205451987553857,
+        "phase_angle": 35.244198307760726,
+        "helio_dist": 0.42244738680548377,
+        "geo_dist": 1.2998042792685578,
+        "az": 255.2,
+        "alt": -12.4
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Vénus",
+      "detail": {
+        "magnitude": -4.833019860075174,
+        "phase_angle": 111.14952108174677,
+        "helio_dist": 0.7191827950394472,
+        "geo_dist": 0.46243251966039023,
+        "az": 283.2,
+        "alt": -24.8
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Mars",
+      "detail": {
+        "magnitude": 0.39251188368978884,
+        "phase_angle": 36.54994419668536,
+        "helio_dist": 1.628132003011796,
+        "geo_dist": 1.1320169828483488,
+        "az": 348.9,
+        "alt": -29.2
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Jupiter",
+      "detail": {
+        "magnitude": -2.2415494053549914,
+        "phase_angle": 10.180317803415287,
+        "helio_dist": 5.328004846728121,
+        "geo_dist": 4.9538766649711805,
+        "az": 357.2,
+        "alt": -28.8
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Saturne",
+      "detail": {
+        "magnitude": 0.6127391128476027,
+        "phase_angle": 5.493761676652174,
+        "helio_dist": 9.414515814338992,
+        "geo_dist": 8.972930874618905,
+        "az": 129.4,
+        "alt": 31.2
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "sun_extreme",
+      "title": "Coucher du soleil le plus hâtif de l’année",
+      "detail": {
+        "which": "earliest_sunset",
+        "local_date": "2026-12-06",
+        "days_ahead": 0,
+        "local_time": "15 h 51",
+        "standard_minutes": 951
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "aurora",
+      "title": "Kp prévu 3",
+      "detail": {
+        "kp_max": 3,
+        "threshold": 5,
+        "hours_utc": [
+          {
+            "time": "2026-12-07T00:00:00",
+            "kp": 3
+          },
+          {
+            "time": "2026-12-07T03:00:00",
+            "kp": 2.33
+          },
+          {
+            "time": "2026-12-07T06:00:00",
+            "kp": 2.33
+          },
+          {
+            "time": "2026-12-07T09:00:00",
+            "kp": 2
+          },
+          {
+            "time": "2026-12-07T12:00:00",
+            "kp": 1.67
+          }
+        ]
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "noaa-swpc"
+    }
+  ],
+  "cloud_cover_night_pct": 43.55555555555556
+}
