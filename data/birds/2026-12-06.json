@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-06",
+  "total_detections": 118,
+  "unique_species": 6,
+  "top_species": [
+    {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 67,
+      "max_confidence": 0.9560018181800842,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261206-132206.flac"
+    },
+    {
+      "taxon_common": "Blue Jay",
+      "taxon_scientific": "Cyanocitta cristata",
+      "count": 28,
+      "max_confidence": 0.9899423122406006,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261206-124207.flac"
+    },
+    {
+      "taxon_common": "American Goldfinch",
+      "taxon_scientific": "Spinus tristis",
+      "count": 12,
+      "max_confidence": 0.9560197591781616,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261206-145739.flac"
+    },
+    {
+      "taxon_common": "Downy Woodpecker",
+      "taxon_scientific": "Dryobates pubescens",
+      "count": 9,
+      "max_confidence": 0.9811521768569946,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261206-140811.flac"
+    },
+    {
+      "taxon_common": "Hairy Woodpecker",
+      "taxon_scientific": "Dryobates villosus",
+      "count": 1,
+      "max_confidence": 0.6001584529876709,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261206-164201.flac"
+    },
+    {
+      "taxon_common": "Common Redpoll",
+      "taxon_scientific": "Acanthis flammea",
+      "count": 1,
+      "max_confidence": 0.5149521231651306,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261206-144820.flac"
+    }
+  ],
+  "other_species": [],
+  "bird_of_the_day": {
+    "taxon_common": "American Goldfinch",
+    "taxon_scientific": "Spinus tristis",
+    "confidence": 0.9560197591781616,
+    "observed_at": "2026-12-06T09:57:40-05:00",
+    "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261206-145739.flac"
+  },
+  "hourly_detections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    37,
+    20,
+    41,
+    19,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

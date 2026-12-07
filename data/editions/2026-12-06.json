@@ -1,0 +1,42 @@
+{
+  "entry_date": "2026-12-06",
+  "generated_at": "2026-12-07T15:00:39.273Z",
+  "title": null,
+  "summary": "Froid sec et calme plat sur la vallée — les hivernants tiennent leurs postes sans se presser.",
+  "body_md": "La journée a commencé à −8 °C et n'a guère remonté. Le vent n'a presque pas soufflé — une rafale à peine, en matinée — et le ciel a laissé passer juste assez de lumière pour que la neige tienne sa blancheur mate jusqu'au soir. La pression descend doucement depuis quelques heures, sans brusquerie. Il n'a pas plu depuis trois jours, et l'air porte cette sécheresse particulière de décembre, celle qui pique les narines et rend le silence plus net.\n\nSix espèces seulement, et chacune connue : les mésanges à tête noire dominaient, 67 détections réparties surtout entre l'aube et la mi-matinée, puis plus rien passé midi. Les geais bleus ont fait leur bruit habituel, les pics chevelu et mineur ont travaillé en écorce, discrètement. Ce qui retient l'attention, c'est le chardonneret jaune en plumage d'hiver — olive terne, presque méconnaissable — et, une seule fois en après-midi, un sizerin flammé, premier de la saison. Ces petits finches nomades descendent du nord quand la nourriture se fait rare là-haut ; une présence, même fugace, qui mérite d'être notée.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit qui s'ouvre sera à moitié voilée — environ 55 % de couverture nuageuse — et la Lune, réduite à un mince croissant de 3 % à peine, se couchera avant 19 h 30, heure locale, laissant l'obscurité presque totale entre les trouées de nuages. Saturne sera la planète la mieux placée, encore à plus de 30 degrés de hauteur en début de soirée ; Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon à la tombée de la nuit.",
+  "theme_tags": [
+    "hiver",
+    "froid",
+    "oiseaux-hivernants",
+    "calme",
+    "finches"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -8.2,
+      "temp_max_c": -2.7,
+      "ecart_normale_c": 3.8,
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 3,
+      "vent": "calme plat",
+      "pression_tendance": "down"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "American Goldfinch",
+      "taxon_scientific": "Spinus tristis",
+      "count": 12,
+      "note": "Chardonneret jaune en plumage hivernal, avec un premier sizerin flammé (Acanthis flammea) de la saison"
+    },
+    "sky": {
+      "for_date": "2026-12-07",
+      "moon_phase": "Dernier croissant",
+      "moon_illumination_pct": 3.3,
+      "moon_set_local": "19h26",
+      "cloud_cover_night_pct": 55,
+      "planete_notable": "Saturne (alt. 31,7°)"
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walden-1",
+  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne me confronter qu'aux faits essentiels de l'existence, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
+}
