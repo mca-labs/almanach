@@ -1,0 +1,36 @@
+{
+  "entry_date": "2026-12-07",
+  "generated_at": "2026-12-08T15:22:42.291Z",
+  "title": null,
+  "summary": "Journée de début décembre au Val — trois espèces seulement, mais le geai bleu a tenu la vedette du matin à l'après-midi.",
+  "body_md": "Les données météo du jour sont muettes : pas de température enregistrée, pas de vent consigné. Ce silence des instruments n'efface pas la saison — les normales horaires pour ce 7 décembre descendent autour de moins dix degrés la nuit, et la dernière pluie remonte à quatre jours. Décembre s'installe à sa façon : discret dans les chiffres, moins discret dehors.\n\nTrente-deux détections de geai bleu, Cyanocitta cristata — c'est lui qui a porté la journée. Bruyant par nature, capable de tenir un territoire à lui seul, le geai bleu passe l'hiver dans les forêts de feuillus et mixtes, cherchant glands et graines qu'il cache en réserve sous la neige et la litière. Quelques bernaches du Canada, Branta canadensis, ont traversé la nuit venue — huit passages détectés après vingt-deux heures. La mésange à tête noire, Poecile atricapillus, a complété le trio, fidèle à ses habitudes d'hivernant permanent.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit qui s'ouvre sera presque sans lune : le croissant terminal n'éclaire qu'à peine 0,8 % de sa surface et se couchera peu après le soleil, laissant le ciel libre dès la première heure. Avec seulement 14 % de couverture nuageuse prévue, Saturne sera visible au sud-est, et les heures d'obscurité seront longues sous ce ciel de décembre.",
+  "theme_tags": [
+    "oiseaux",
+    "hiver",
+    "silence",
+    "foret"
+  ],
+  "highlights": {
+    "weather": {
+      "note": "Aucune mesure météo enregistrée ce jour. Dernière pluie il y a 4 jours ; cumul sur 7 jours : 2,4 mm."
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Blue Jay",
+      "taxon_scientific": "Cyanocitta cristata",
+      "count": 32,
+      "confidence": 0.9895274639129639,
+      "observed_at": "2026-12-07T09:37:22-05:00"
+    },
+    "sky": {
+      "moon_phase": "Dernier croissant",
+      "moon_illumination_pct": 0.81,
+      "cloud_cover_pct": 13.9,
+      "notable_planets": [
+        "Saturne (alt +32°)"
+      ]
+    }
+  },
+  "fragment_quote_id": "marie-victorin-croquis-laurentiens-corneilles",
+  "fragment_translation_fr": null
+}

@@ -1,0 +1,149 @@
+{
+  "for_date": "2026-12-08",
+  "events": [
+    {
+      "category": "twilight",
+      "title": "Lever et coucher du soleil",
+      "detail": {
+        "sunrise": "2026-12-08T12:17:02.884Z",
+        "sunset": "2026-12-08T20:51:36.799Z",
+        "sun_set_azimuth": 236.2,
+        "sky_map_ref": "2026-12-08T21:27:13.646Z",
+        "twilight": {
+          "civil_start": "2026-12-08T11:41:25.786Z",
+          "nautical_start": "2026-12-08T11:02:33.684Z",
+          "astronomical_start": "2026-12-08T10:25:20.424Z",
+          "astronomical_end": "2026-12-08T22:43:18.133Z",
+          "nautical_end": "2026-12-08T22:06:05.379Z",
+          "civil_end": "2026-12-08T21:27:13.646Z"
+        }
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "moon",
+      "title": "Dernier croissant",
+      "detail": {
+        "phase_deg": 350.89057552580823,
+        "illumination_fraction": 0.008139904389716957,
+        "magnitude": -4.930250706157518,
+        "rise": "2026-12-08T12:20:50.487Z",
+        "set": "2026-12-08T20:05:56.216Z"
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Mercure",
+      "detail": {
+        "magnitude": -0.6286289482533941,
+        "phase_angle": 31.71940892899987,
+        "helio_dist": 0.43136887871348006,
+        "geo_dist": 1.325628088013588,
+        "az": 253.8,
+        "alt": -12.2
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Vénus",
+      "detail": {
+        "magnitude": -4.819419422097329,
+        "phase_angle": 109.28638827572479,
+        "helio_dist": 0.7190453870386354,
+        "geo_dist": 0.47658122695895033,
+        "az": 283.4,
+        "alt": -25.4
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Mars",
+      "detail": {
+        "magnitude": 0.3569268853042822,
+        "phase_angle": 36.3005791090822,
+        "helio_dist": 1.6297717656195816,
+        "geo_dist": 1.114542757661308,
+        "az": 350.3,
+        "alt": -29.5
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Jupiter",
+      "detail": {
+        "magnitude": -2.2550523346501574,
+        "phase_angle": 10.059887795054793,
+        "helio_dist": 5.328620337245307,
+        "geo_dist": 4.923963979945623,
+        "az": 359.3,
+        "alt": -28.9
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Saturne",
+      "detail": {
+        "magnitude": 0.6235465251670007,
+        "phase_angle": 5.575894165522667,
+        "helio_dist": 9.413909980115202,
+        "geo_dist": 9.003498808677364,
+        "az": 131.3,
+        "alt": 32.2
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "aurora",
+      "title": "Kp prévu 2.67",
+      "detail": {
+        "kp_max": 2.67,
+        "threshold": 5,
+        "hours_utc": [
+          {
+            "time": "2026-12-09T00:00:00",
+            "kp": 1.67
+          },
+          {
+            "time": "2026-12-09T03:00:00",
+            "kp": 2.67
+          },
+          {
+            "time": "2026-12-09T06:00:00",
+            "kp": 2.67
+          },
+          {
+            "time": "2026-12-09T09:00:00",
+            "kp": 2
+          },
+          {
+            "time": "2026-12-09T12:00:00",
+            "kp": 1.67
+          }
+        ]
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "noaa-swpc"
+    }
+  ],
+  "cloud_cover_night_pct": 13.88888888888889
+}
