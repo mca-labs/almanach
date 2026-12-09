@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-08",
+  "total_detections": 1,
+  "unique_species": 1,
+  "top_species": [
+    {
+      "taxon_common": "Common Raven",
+      "taxon_scientific": "Corvus corax",
+      "count": 1,
+      "max_confidence": 0.9175562262535095,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261208-191655.flac"
+    }
+  ],
+  "other_species": [],
+  "bird_of_the_day": {
+    "taxon_common": "Common Raven",
+    "taxon_scientific": "Corvus corax",
+    "confidence": 0.9175562262535095,
+    "observed_at": "2026-12-08T14:17:01-05:00",
+    "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261208-191655.flac"
+  },
+  "hourly_detections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
