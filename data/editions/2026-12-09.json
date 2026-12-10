@@ -1,0 +1,46 @@
+{
+  "entry_date": "2026-12-09",
+  "generated_at": "2026-12-10T19:29:26.143Z",
+  "title": null,
+  "summary": "Froid sec et calme au Val — une journée de décembre taillée dans le cristal, six espèces pour tenir compagnie.",
+  "body_md": "Le mercure n'a pas dépassé −2,3 °C cet après-midi, mais le vent est resté si calme — à peine un souffle du nord-ouest — que le froid s'est porté sans poids. La pression descend doucement depuis quelques heures, sans urgence. Six jours sans pluie ont laissé la neige ferme et l'air sec, et la lumière du midi, rasante et blanche, a touché le sol une vingtaine de minutes avant de glisser derrière la ligne des arbres.\n\nC'est la grimpereau brun qui a retenu l'attention ce matin, peu après l'aube. Certhia americana est une énigme de modestie : il remonte les troncs en spirale serrée, bec courbé fouillant les crevasses d'écorce à la recherche de larves et d'œufs d'insectes, puis se laisse tomber au pied de l'arbre suivant pour recommencer. Les mésanges à tête noire ont dominé la journée — cinquante-neuf détections, soit presque tout ce qui s'est fait entendre — mais c'est lui, discret et méthodique, qui méritait qu'on s'arrête.",
+  "sky_narrative": "Le premier croissant de lune, à peine 1,4 % éclairé, se couchera à 16 h 52 heure locale et n'encombrera pas la nuit : le ciel sera libre, aux 55 % de couverture nuageuse près. Saturne sera la planète à surveiller, bien placée au sud-est avec une altitude de 33°. Les Géminides approchent — le pic est dans quatre jours, le 14 décembre, avec jusqu'à 150 étoiles filantes à l'heure par ciel dégagé — et cette nuit marque le début de la fenêtre : quelques filantes rapides traverseront déjà le ciel entre les nuages, si la chance tourne du bon côté.",
+  "theme_tags": [
+    "hiver",
+    "froid",
+    "oiseaux",
+    "grimpereau",
+    "mésange",
+    "ciel",
+    "géminides",
+    "calme"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -12,
+      "temp_max_c": -2.3,
+      "ecart_normale_c": 6.7,
+      "pression_tendance": "down",
+      "vent": "calme, NO",
+      "pluie_mm": 0,
+      "jours_sans_pluie": 6
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Brown Creeper",
+      "taxon_scientific": "Certhia americana",
+      "count": 2,
+      "observed_at": "2026-12-09T08:57:16-05:00",
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261209-135713.flac"
+    },
+    "sky": {
+      "moon_phase": "Premier croissant",
+      "moon_illumination_pct": 1.4,
+      "moon_set_local": "16:52",
+      "planete_notable": "Saturne (alt 33°)",
+      "cloud_cover_pct": 45,
+      "evenement": "Géminides — pic dans 4 j (14 déc.), ZHR 150"
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walden-3",
+  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je le dis : que vos affaires soient au nombre de deux ou trois, et non de cent ou de mille."
+}

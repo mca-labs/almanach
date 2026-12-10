@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-09",
+  "total_detections": 71,
+  "unique_species": 6,
+  "top_species": [
+    {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 59,
+      "max_confidence": 0.9442230463027954,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261209-142911.flac"
+    },
+    {
+      "taxon_common": "Common Raven",
+      "taxon_scientific": "Corvus corax",
+      "count": 4,
+      "max_confidence": 0.761177659034729,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261209-174831.flac"
+    },
+    {
+      "taxon_common": "Downy Woodpecker",
+      "taxon_scientific": "Dryobates pubescens",
+      "count": 3,
+      "max_confidence": 0.8014887571334839,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261209-160240.flac"
+    },
+    {
+      "taxon_common": "Blue Jay",
+      "taxon_scientific": "Cyanocitta cristata",
+      "count": 2,
+      "max_confidence": 0.9305755496025085,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261209-163413.flac"
+    },
+    {
+      "taxon_common": "Brown Creeper",
+      "taxon_scientific": "Certhia americana",
+      "count": 2,
+      "max_confidence": 0.8283764719963074,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261209-135713.flac"
+    },
+    {
+      "taxon_common": "American Tree Sparrow",
+      "taxon_scientific": "Spizelloides arborea",
+      "count": 1,
+      "max_confidence": 0.6416252255439758,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261209-141130.flac"
+    }
+  ],
+  "other_species": [],
+  "bird_of_the_day": {
+    "taxon_common": "Brown Creeper",
+    "taxon_scientific": "Certhia americana",
+    "confidence": 0.8283764719963074,
+    "observed_at": "2026-12-09T08:57:16-05:00",
+    "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261209-135713.flac"
+  },
+  "hourly_detections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    49,
+    9,
+    7,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
