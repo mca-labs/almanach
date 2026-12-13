@@ -1,0 +1,52 @@
+{
+  "entry_date": "2026-12-12",
+  "generated_at": "2026-12-13T18:58:27.336Z",
+  "title": "Les mésanges tiennent le fort",
+  "summary": "Froid sec et calme du nord — la forêt tourne au ralenti, fidèle à ses quatre espèces d'hiver.",
+  "body_md": "La pression montait tout doucement depuis le matin, et l'air du nord avait cette qualité particulière des jours secs qui ne se réchauffent presque pas — le thermomètre a frôlé zéro en fin de matinée, puis est redescendu sans hésiter vers les −10 °C de la nuit. Vent quasi nul, rafales timides. Le ciel a distribué sa lumière en pointillé : une heure de blanc vif autour de midi, puis le retrait rapide de ce soleil de décembre qui ne s'attarde plus. Neuf jours sans pluie, et l'hiver installé pour de bon.\n\nQuatre espèces seulement, et elles suffisent à remplir le val. Les mésanges à tête noire dominaient sans partage — 176 détections sur 185, ce qui dit tout de leur constance. Un geai bleu a crié par intermittence dans la matinée, bref et péremptoire comme à son habitude. Un pic mineur a tambouriné une fois, en après-midi. Et puis, vers 10 h 32, une voix discrète et nasillarde venue du sous-bois : une mésange à tête brune, visiteuse boréale peu commune ici, qui ne s'est fait entendre qu'une fois avant de disparaître. Ces oiseaux des épinettes du nord passent, et rarement deux fois.",
+  "sky_narrative": "Cette nuit, les Géminides approchent de leur pic — il sera atteint demain — et sous une couverture nuageuse d'environ 47 %, quelques filantes pourront traverser les éclaircies ; le croissant de Lune, à 15 % d'illumination seulement, se couchera peu après 20 h heure locale et ne gênera pas l'obscurité. Saturne sera la seule planète bien placée en soirée, haute dans le ciel vers le sud-est, pendant que Mercure, Vénus, Mars et Jupiter se trouvent tous sous l'horizon cette nuit.",
+  "theme_tags": [
+    "hiver",
+    "froid-sec",
+    "mésanges",
+    "oiseaux-résidents",
+    "géminides",
+    "silence"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -10.1,
+      "temp_max_c": 0.1,
+      "ecart_normale_c": 1.7,
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 9,
+      "vent": "calme, du N",
+      "pression": "haute et montante (977,6 mb, +2,3 mb/3 h)"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Boreal Chickadee",
+      "taxon_scientific": "Poecile hudsonicus",
+      "count": 1,
+      "observed_at": "2026-12-12T10:32:05-05:00",
+      "note": "Visiteuse boréale peu commune au Val — une seule détection en après-midi"
+    },
+    "sky": {
+      "for_date": "2026-12-13",
+      "moon_phase": "Premier croissant (15 % illuminé)",
+      "moon_set": "2026-12-14T01:11:41Z",
+      "cloud_cover_night_pct": 47,
+      "meteor_shower": "Géminides — pic dans 1 jour (ZHR 150)",
+      "planetes_visibles": [
+        "Saturne (alt 34,7°)"
+      ],
+      "planetes_sous_horizon": [
+        "Mercure",
+        "Vénus",
+        "Mars",
+        "Jupiter"
+      ]
+    }
+  },
+  "fragment_quote_id": "john-burroughs-wake-robin-9",
+  "fragment_translation_fr": "Le pissenlit me dit quand guetter l'hirondelle, la dent-de-chien quand attendre la grive des bois ; et quand j'ai trouvé le trille en fleur, je sais que la saison est bel et bien commencée."
+}
