@@ -1,0 +1,42 @@
+{
+  "entry_date": "2026-12-15",
+  "generated_at": "2026-12-16T15:16:30.787Z",
+  "title": null,
+  "summary": "Journée de décembre étonnamment douce et calme, 18 degrés au-dessus des normales, sans un souffle de vent.",
+  "body_md": "Douze jours sans pluie, et l'air portait ce matin une tiédeur qui n'appartient pas à la mi-décembre — 12,7 °C en après-midi, le baromètre qui remonte doucement depuis quelques heures, le vent du sud à peine perceptible. La lumière, elle, reste celle du solstice : courte, rasante, posée sur le sol comme un rappel que la saison ne s'est pas trompée d'adresse, même si la température, elle, semble venue d'ailleurs.\n\nLes mésanges à tête noire ont rempli la journée — 278 détections, presque sans interruption de l'aube jusqu'à la mi-après-midi. Dans leur sillage, les geais bleus ont occupé le territoire bruyamment, comme à leur habitude en hiver : leur cri porte loin, et on les repère avant de les voir. Le pic mineur a tambouriné à l'occasion dans un arbre mort, cherchant sous l'écorce ce que les insectes y ont laissé. Et tard, discret comme une parenthèse, un roitelet à couronne dorée a lancé une seule note fine avant de disparaître dans le couvert.",
+  "sky_narrative": "Le ciel de cette nuit sera presque entièrement bouché — 98 % de couverture nuageuse — et la lune, à 40 % illuminée, se couchera bien après minuit sans jamais percer ce plafond. Saturne sera le seul astre à tenter sa chance, haut dans le sud-est à 36 degrés d'altitude au moment de la carte du ciel, mais les nuages en décideront autrement.",
+  "theme_tags": [
+    "anomalie-thermique",
+    "hiver",
+    "mésange",
+    "geai-bleu",
+    "calme",
+    "douceur"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_max_c": 12.7,
+      "temp_min_c": 7.2,
+      "ecart_normale_c": 18.3,
+      "pression_tendance": "up",
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 12,
+      "vent": "calme, du S"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Blue Jay",
+      "taxon_scientific": "Cyanocitta cristata",
+      "count": 43,
+      "observed_at": "2026-12-15T08:47:22-05:00"
+    },
+    "sky": {
+      "moon_phase": "Premier croissant",
+      "moon_illumination_pct": 39.9,
+      "moon_set": "2026-12-17T04:36:24.675Z",
+      "cloud_cover_night_pct": 98.3,
+      "planet_notable": "Saturne (alt. 36°)"
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walden-1",
+  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne faire face qu'aux faits essentiels de la vie, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
+}
