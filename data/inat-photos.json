@@ -621,7 +621,7 @@
     "license_code": "cc-by-nc",
     "source": "inaturalist",
     "status": "ok",
-    "resolved_at": "2026-11-24T14:44:09.382Z"
+    "resolved_at": "2026-12-16T00:11:37.846Z"
   },
   "Falco columbarius": {
     "taxon_inat_id": 4672,
@@ -669,7 +669,7 @@
     "license_code": "cc-by-nc",
     "source": "inaturalist",
     "status": "ok",
-    "resolved_at": "2026-11-06T11:59:02.186Z"
+    "resolved_at": "2026-12-16T00:11:35.558Z"
   },
   "Tyrannus tyrannus": {
     "taxon_inat_id": 16782,
@@ -765,7 +765,7 @@
     "license_code": "cc-by-nc",
     "source": "inaturalist",
     "status": "ok",
-    "resolved_at": "2026-11-12T12:30:46.852Z"
+    "resolved_at": "2026-12-16T00:11:33.513Z"
   },
   "Loxia leucoptera": {
     "taxon_inat_id": 10423,
