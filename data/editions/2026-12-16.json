@@ -1,0 +1,52 @@
+{
+  "entry_date": "2026-12-16",
+  "generated_at": "2026-12-17T10:53:32.686Z",
+  "title": null,
+  "summary": "Le Val tient à zéro degré, calme et sec depuis treize jours — l'hiver s'est installé sans fracas.",
+  "body_md": "Treize jours sans pluie, et le thermomètre qui flotte entre -0,3 et 0,3 degré comme s'il ne savait pas trancher : c'est un hiver qui hésite sur le seuil. La pression reste basse, à 956,8 mb, mais le vent du NE n'a guère soufflé — deux kilomètres à l'heure en moyenne, une rafale de dix kilomètres à midi, puis plus rien. La lumière de midi atteignait à peine 40 000 lux ; les journées sont courtes, déjà taillées à l'os.\n\nTrois espèces seulement ont tenu la forêt aujourd'hui, et c'est la mésange à tête noire qui a porté presque tout le poids du registre — 641 détections sur 688, du lever au coucher, à peine interrompues. Elle cherchait dans l'écorce, dans les crevasses des troncs morts, méthodique comme elle l'est toujours quand le froid dessine les frontières. Le geai bleu a lancé ses cris par intermittence, et le pic mineur a signé une seule apparition, discrète, en milieu d'après-midi. Le Val n'est pas silencieux — il est simplement réduit à l'essentiel.",
+  "sky_narrative": "La nuit qui s'ouvre sera partagée : un premier quartier de Lune illuminera la première moitié du ciel, avec une couverture nuageuse d'environ 53 % qui rendra les observations aléatoires. Saturne sera bien positionné, à 36 degrés de hauteur, offrant la cible la plus stable de la nuit. Dans cinq jours, les Ursides atteindront leur pic — dix météores à l'heure au maximum —, et cette nuit en marque l'approche silencieuse.",
+  "theme_tags": [
+    "hiver",
+    "froid",
+    "oiseaux",
+    "mésange",
+    "silence",
+    "sécheresse"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -0.3,
+      "temp_max_c": 0.3,
+      "ecart_normale_c": 5,
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 13,
+      "wind_label": "calme",
+      "wind_direction": "du NE",
+      "pression_mb": 956.8,
+      "pression_categorie": "basse"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 641,
+      "total_detections": 688,
+      "unique_species": 3
+    },
+    "sky": {
+      "moon_phase": "Premier quartier",
+      "moon_illumination_pct": 50,
+      "cloud_cover_night_pct": 52.6,
+      "notable_planets": [
+        "Saturne (alt 36,6°)"
+      ],
+      "meteor_shower": {
+        "title": "Ursides",
+        "peak_date": "2026-12-22",
+        "days_to_peak": 5,
+        "zhr": 10
+      }
+    }
+  },
+  "fragment_quote_id": "john-muir-my-6",
+  "fragment_translation_fr": "Lorsque nous essayons d'isoler quoi que ce soit, nous le trouvons lié à tout le reste de l'univers."
+}
