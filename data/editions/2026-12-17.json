@@ -1,0 +1,44 @@
+{
+  "entry_date": "2026-12-17",
+  "generated_at": "2026-12-18T10:27:43.093Z",
+  "title": null,
+  "summary": "Froid sec et calme plat sur le Val — une journée d'hiver resserrée autour de quelques voix fidèles.",
+  "body_md": "Le mercure n'a pas dépassé −2,6 °C, et encore, seulement en début d'après-midi, avant de redescendre vers les −10 °C où il avait commencé la nuit. Le vent était inexistant — rafale maximale de 10 km/h à 14 h, puis plus rien. Pas un flocon, pas une goutte depuis quatorze jours. La pression baisse doucement, sans urgence. Dans ce froid immobile, la lumière a fait ce qu'elle pouvait : un pic à midi, 67 000 lux environ, puis l'obscurité revenue dès 16 h.\n\nQuatre espèces seulement, et l'une d'elles à peine — une mésange à tête brune, une détection isolée en début d'après-midi, confidence modeste. Le reste du jour appartenait aux mésanges à tête noire, qui ont maintenu leur présence depuis l'aube jusqu'au milieu de l'après-midi avec une constance remarquable : près de 700 détections, le chant bref et roulé qu'elles tiennent même sous les grands froids. Un geai bleu de temps en temps, un pic mineur qui cherchait dans l'écorce. C'est tout. C'est suffisant.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit qui s'ouvre sera presque entièrement voilée — près de 90 % de couverture nuageuse — et la Lune gibbeuse croissante, éclairée à 60 %, se couchera tôt vers 0 h 47, heure locale. Saturne sera visible en soirée, à bonne hauteur au sud, mais les nuages feront la loi. Dans quatre jours, les Ursides atteindront leur pic, avec un taux d'environ dix météores par heure à prévoir ; dans trois jours tombera le solstice d'hiver, le moment exact où la nuit cesse de grandir.",
+  "theme_tags": [
+    "hiver",
+    "froid",
+    "silence",
+    "mésange",
+    "solstice",
+    "ciel-voilé"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -10.3,
+      "temp_max_c": -2.6,
+      "ecart_normale_c": -6.6,
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 14,
+      "vent": "calme plat",
+      "pression_tendance": "down"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 691,
+      "confidence": 0.9941
+    },
+    "sky": {
+      "moon_phase": "Lune gibbeuse croissante",
+      "moon_illumination_pct": 60,
+      "cloud_cover_night_pct": 90,
+      "events_notable": [
+        "Ursides — pic dans 4 j",
+        "Solstice d'hiver dans 3 j"
+      ]
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walden-3",
+  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je le dis : que vos affaires se réduisent à deux ou trois, et non à cent ou mille."
+}

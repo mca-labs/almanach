@@ -1,0 +1,173 @@
+{
+  "for_date": "2026-12-18",
+  "events": [
+    {
+      "category": "twilight",
+      "title": "Lever et coucher du soleil",
+      "detail": {
+        "sunrise": "2026-12-18T12:25:26.857Z",
+        "sunset": "2026-12-18T20:52:48.458Z",
+        "sun_set_azimuth": 235.1,
+        "sky_map_ref": "2026-12-18T21:28:48.291Z",
+        "twilight": {
+          "civil_start": "2026-12-18T11:49:26.965Z",
+          "nautical_start": "2026-12-18T11:10:16.943Z",
+          "astronomical_start": "2026-12-18T10:32:51.822Z",
+          "astronomical_end": "2026-12-18T22:45:23.205Z",
+          "nautical_end": "2026-12-18T22:07:58.230Z",
+          "civil_end": "2026-12-18T21:28:48.291Z"
+        }
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "moon",
+      "title": "Lune gibbeuse croissante",
+      "detail": {
+        "phase_deg": 101.51450300721785,
+        "illumination_fraction": 0.6008568637129712,
+        "magnitude": -10.56644403961704,
+        "rise": "2026-12-18T16:59:14.510Z",
+        "set": "2026-12-18T05:47:40.858Z"
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Mercure",
+      "detail": {
+        "magnitude": -0.7895973940080201,
+        "phase_angle": 17.45890564731674,
+        "helio_dist": 0.4614656918021588,
+        "geo_dist": 1.4144443893573473,
+        "az": 247.3,
+        "alt": -10.7
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Vénus",
+      "detail": {
+        "magnitude": -4.733413588653127,
+        "phase_angle": 100.95189142179103,
+        "helio_dist": 0.7185691125725211,
+        "geo_dist": 0.5494872672941069,
+        "az": 283.8,
+        "alt": -28.3
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Mars",
+      "detail": {
+        "magnitude": 0.1650779167998998,
+        "phase_angle": 34.64194435444793,
+        "helio_dist": 1.6374746153790574,
+        "geo_dist": 1.0279850180872043,
+        "az": 358.7,
+        "alt": -30.8
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Jupiter",
+      "detail": {
+        "magnitude": -2.321935663355445,
+        "phase_angle": 9.262351161727128,
+        "helio_dist": 5.331681486187937,
+        "geo_dist": 4.780643064575585,
+        "az": 10.7,
+        "alt": -28.2
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Saturne",
+      "detail": {
+        "magnitude": 0.6717320154070823,
+        "phase_angle": 5.8771414114365745,
+        "helio_dist": 9.410883084830646,
+        "geo_dist": 9.162126973575864,
+        "az": 142.3,
+        "alt": 37
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "meteor_shower",
+      "title": "Ursides — pic dans 4 j",
+      "detail": {
+        "peak_date": "2026-12-22",
+        "days_to_peak": 4,
+        "zhr": 10
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "imo"
+    },
+    {
+      "category": "season",
+      "title": "Solstice d’hiver dans 3 j",
+      "detail": {
+        "instant_utc": "2026-12-21T20:50:22.187Z",
+        "local_date": "2026-12-21",
+        "days_ahead": 3
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "aurora",
+      "title": "Kp prévu 2.67",
+      "detail": {
+        "kp_max": 2.67,
+        "threshold": 5,
+        "hours_utc": [
+          {
+            "time": "2026-12-19T00:00:00",
+            "kp": 2.33
+          },
+          {
+            "time": "2026-12-19T03:00:00",
+            "kp": 2.67
+          },
+          {
+            "time": "2026-12-19T06:00:00",
+            "kp": 2.33
+          },
+          {
+            "time": "2026-12-19T09:00:00",
+            "kp": 2
+          },
+          {
+            "time": "2026-12-19T12:00:00",
+            "kp": 2
+          }
+        ]
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "noaa-swpc"
+    }
+  ],
+  "cloud_cover_night_pct": 89.88888888888889
+}
