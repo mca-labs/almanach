@@ -1,0 +1,45 @@
+{
+  "entry_date": "2026-12-18",
+  "generated_at": "2026-12-19T09:57:53.135Z",
+  "title": null,
+  "summary": "Froid sec et calme plat sur le Val — l'hiver tient bon, à trois jours du solstice.",
+  "body_md": "Le mercure n'a pas dépassé −3,7 °C et le vent n'a pratiquement pas soufflé de la journée. Depuis quinze jours, pas une goutte de pluie ni de neige fondue — l'air est resté d'une sécheresse rare pour décembre. La lumière de midi n'a duré que quelques heures, basse et oblique, avant de céder à une obscurité qui s'installe maintenant dès la mi-après-midi. Le baromètre tient, immobile, à 964 mb.\n\nDans ce froid stable, les mésanges à tête noire ont dominé la journée de bout en bout — 386 détections, un chiffre qui dit leur ténacité plus que leur abondance. Mais c'est le Pie-grièche boréale qui retient l'attention : aperçue en milieu d'avant-midi, elle cherchait sans doute un perchoir découvert d'où surveiller le terrain. Oiseau du grand nord, elle descend en hiver vers les forêts ouvertes quand les lemmings manquent là-haut. Sa présence ici est un rappel que le Val, en décembre, appartient à une faune que l'on ne voit à aucune autre saison.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "Le ciel sera fermé à près de 100 % cette nuit — il n'y a guère d'espoir de voir quoi que ce soit. La Lune gibbeuse (70 % éclairée) se couchera tôt le matin et Saturne sera le seul astre notable au-dessus de l'horizon, mais le plafond nuageux les dissimulera tous. Les Ursides s'approchent de leur pic dans trois jours, avec un taux prévu de dix météores par heure, et le solstice d'hiver arrive dans deux jours — la nuit la plus longue de l'année s'annonce, même si le Val ne pourra pas la contempler à travers les nuages.",
+  "theme_tags": [
+    "hiver",
+    "froid",
+    "oiseaux",
+    "solstice",
+    "vie-sauvage"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -10.1,
+      "temp_max_c": -3.7,
+      "ecart_normale_c": -3.3,
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 15,
+      "vent": "calme plat",
+      "pression_mb": 964.1,
+      "pression_tendance": "stable"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Northern Shrike",
+      "taxon_scientific": "Lanius borealis",
+      "count": 2,
+      "max_confidence": 0.5699161291122437,
+      "observed_at": "2026-12-18T10:14:46-05:00"
+    },
+    "sky": {
+      "moon_phase": "Lune gibbeuse croissante",
+      "moon_illumination_pct": 70,
+      "cloud_cover_night_pct": 100,
+      "events": [
+        "Ursides — pic dans 3 j",
+        "Solstice d'hiver dans 2 j"
+      ]
+    }
+  },
+  "fragment_quote_id": "aldo-leopold-a-13",
+  "fragment_translation_fr": "Il y a ceux qui peuvent vivre sans les choses sauvages, et ceux qui ne le peuvent pas."
+}

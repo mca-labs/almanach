@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-18",
+  "total_detections": 471,
+  "unique_species": 7,
+  "top_species": [
+    {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 386,
+      "max_confidence": 0.9912541508674622,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261218-125208.flac"
+    },
+    {
+      "taxon_common": "Evening Grosbeak",
+      "taxon_scientific": "Coccothraustes vespertinus",
+      "count": 54,
+      "max_confidence": 0.9992734789848328,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261218-143132.flac"
+    },
+    {
+      "taxon_common": "Downy Woodpecker",
+      "taxon_scientific": "Dryobates pubescens",
+      "count": 26,
+      "max_confidence": 0.9903399348258972,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261218-160838.flac"
+    },
+    {
+      "taxon_common": "Northern Shrike",
+      "taxon_scientific": "Lanius borealis",
+      "count": 2,
+      "max_confidence": 0.5699161291122437,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261218-151440.flac"
+    },
+    {
+      "taxon_common": "Brown Creeper",
+      "taxon_scientific": "Certhia americana",
+      "count": 1,
+      "max_confidence": 0.6869164705276489,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261218-203810.flac"
+    },
+    {
+      "taxon_common": "Blue Jay",
+      "taxon_scientific": "Cyanocitta cristata",
+      "count": 1,
+      "max_confidence": 0.5617687702178955,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261218-130721.flac"
+    },
+    {
+      "taxon_common": "American Tree Sparrow",
+      "taxon_scientific": "Spizelloides arborea",
+      "count": 1,
+      "max_confidence": 0.7483571767807007,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261218-125031.flac"
+    }
+  ],
+  "other_species": [],
+  "bird_of_the_day": {
+    "taxon_common": "Northern Shrike",
+    "taxon_scientific": "Lanius borealis",
+    "confidence": 0.5699161291122437,
+    "observed_at": "2026-12-18T10:14:46-05:00",
+    "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261218-151440.flac"
+  },
+  "hourly_detections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    81,
+    46,
+    94,
+    52,
+    71,
+    43,
+    42,
+    18,
+    24,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
