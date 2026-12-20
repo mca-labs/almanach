@@ -1,0 +1,45 @@
+{
+  "entry_date": "2026-12-19",
+  "generated_at": "2026-12-20T10:00:51.246Z",
+  "title": null,
+  "summary": "Froid sec et calme au Val — quatre espèces tiennent la forêt à la veille du solstice.",
+  "body_md": "Seize jours sans pluie, et l'air reste aussi sec qu'une planche de cèdre. Le mercure n'a pas dépassé −4 °C, la pression monte doucement depuis le nord-est, le vent ne s'est presque pas levé — une rafale à peine à 10 h, puis plus rien. C'est le genre de journée d'hiver qui semble retenir son souffle : lumière faible, ciel fermé, silence entre les arbres.\n\nQuatre espèces seulement, et les mésanges à tête noire dominaient tout — 358 détections sur 369, présence presque constante de 7 h à 14 h. Le geai bleu a crié par intermittence, le pic chevelu a tambouriné deux fois dans l'après-midi sur un bois mort. Et puis, tôt ce matin, le bruant hudsonien — deux passages discrets, sa petite note fine à peine audible dans le froid. Il hiverne ici, loin de la toundra où il a niché, et sa présence rappelle que le Val est, pour d'autres, un pays du sud.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit sera entièrement couverte — 100 % de nuages — et ni les Ursides, dont le pic approche dans deux jours avec un taux prévu d'une dizaine d'étoiles filantes par heure, ni Saturne, seule planète bien placée ce soir, ne seront visibles. La lune gibbeuse, éclairée à près de 80 %, se couchera à 3 h 22 de toute façon sous cette chape. Demain soir tombera le solstice d'hiver : la nuit la plus longue de l'année, annoncée pour 15 h 50 UTC le 21 décembre.",
+  "theme_tags": [
+    "hiver",
+    "froid-sec",
+    "mésange",
+    "bruant-hudsonien",
+    "solstice",
+    "calme"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -9.6,
+      "temp_max_c": -4.1,
+      "ecart_normale_c": -1.1,
+      "pression_tendance": "up",
+      "vent": "calme, NE",
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 16
+    },
+    "bird_of_the_day": {
+      "taxon_common": "American Tree Sparrow",
+      "taxon_scientific": "Spizelloides arborea",
+      "count": 2,
+      "observed_at": "2026-12-19T08:56:42-05:00"
+    },
+    "sky": {
+      "for_date": "2026-12-20",
+      "moon_phase": "Lune gibbeuse croissante",
+      "moon_illumination_pct": 80,
+      "cloud_cover_night_pct": 100,
+      "events_notable": [
+        "Ursides — pic dans 2 j",
+        "Solstice d'hiver dans 1 j"
+      ]
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walking-5",
+  "fragment_translation_fr": "… c'est dans la Sauvagerie que réside la préservation du Monde."
+}
