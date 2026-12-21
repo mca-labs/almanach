@@ -1,0 +1,43 @@
+{
+  "entry_date": "2026-12-20",
+  "generated_at": "2026-12-21T11:41:30.871Z",
+  "title": "Le solstice, la mésange et le froid tranquille",
+  "summary": "Froid sec et calme plat sur le Val — dix-sept jours sans pluie, et ce soir le solstice referme l'année sur elle-même.",
+  "body_md": "La journée s'est tenue dans un couloir étroit : entre -10 °C et -8 °C, sans un souffle de vent, sans un gramme de neige ni de pluie. Le soleil a pointé timidement vers dix heures, quelques milliers de lux posés sur la forêt comme une promesse distraite, puis s'est retiré bien avant la fin de l'après-midi. Dix-sept jours que le sol n'a pas reçu une goutte — l'air est sec, la pression stable, le monde retient son souffle.\n\nUne seule espèce entendue aujourd'hui, soixante-huit fois : Poecile atricapillus, la mésange à tête noire. Elle seule tenait le sous-bois ce matin, entre huit heures et midi, lancinante et brève. C'est son heure, son domaine, son hiver. Les autres ont dégagé ou se taisent ; elle, non. Cette fidélité-là n'est pas de la bravoure — c'est simplement ce qu'elle est.",
+  "sky_narrative": "Cette nuit marque le solstice d'hiver : à 15 h 50 heure locale, le soleil atteindra son point le plus bas, et les nuits commenceront, jour après jour, à rendre ce qu'elles ont pris. La lune gibbeuse, éclairée à 88 %, se lèvera en soirée et dominera le ciel — mais 87 % de nuages couvriront la voûte, et les Ursides, dont le pic tombe demain soir avec un taux de 10 météores par heure, se feront à peine deviner à travers cette couche épaisse. Dans deux jours, la pleine lune sera à son périgée : une superlune se prépare, pour l'instant encore sous les nuages.",
+  "theme_tags": [
+    "hiver",
+    "solstice",
+    "froid",
+    "silence",
+    "mésange",
+    "sécheresse"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -10.2,
+      "temp_max_c": -8.5,
+      "ecart_normale_c": 0.4,
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 17,
+      "vent": "calme plat",
+      "pression_tendance": "stable"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 68,
+      "observed_at": "2026-12-20T10:57:44-05:00",
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261220-155738.flac"
+    },
+    "sky": {
+      "event_principal": "Solstice d'hiver",
+      "lune": "Gibbeuse croissante, 88 % éclairée",
+      "meteor_shower": "Ursides — pic demain, ZHR 10",
+      "superlune": "Dans 2 jours",
+      "couverture_nuageuse_pct": 87
+    }
+  },
+  "fragment_quote_id": "jules-renard-histoires-naturelles-ver-luisant",
+  "fragment_translation_fr": null
+}
