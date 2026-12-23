@@ -1,0 +1,44 @@
+{
+  "entry_date": "2026-12-22",
+  "generated_at": "2026-12-23T11:21:36.560Z",
+  "title": "Le lendemain du solstice",
+  "summary": "Froid sec et calme plat sur le Val — le lendemain du solstice, trois espèces tiennent la forêt.",
+  "body_md": "Le solstice est passé hier, mais rien n'a changé dans l'air : −10 °C au plus bas de la nuit, −2,6 °C à peine en après-midi, le tout sous un ciel sec depuis dix-neuf jours. La pression monte doucement, le vent ne dépasse pas un souffle. C'est l'hiver installé, sans discussion, sans bruit. La lumière a duré ce qu'elle a pu — moins de six heures entre l'aube et le crépuscule civil — avant de céder à une nuit longue et silencieuse.\n\nTrois espèces, ce jour-là, et presque rien d'autre. La mésange à tête noire dominait tout : 310 détections sur 320, omniprésente du lever au coucher, explorant méthodiquement l'écorce et les ramilles à la recherche de larves et d'œufs d'insectes cachés sous la neige du bois mort. Le geai bleu a lancé quelques cris brefs, et le pic chevelu a frappé par trois fois. C'est peu, et c'est juste — en décembre, la forêt appartient à ceux qui savent rester.",
+  "sky_narrative": "La nuit qui s'ouvre sera presque entièrement voilée, avec 95 % de couverture nuageuse — les Ursides, dont le pic est passé hier soir, ne laisseront rien voir. La lune, à 99 % illuminée et à sept heures seulement de son périgée à 356 641 km, atteindra la pleine lune demain à 20 h 28 (heure locale) : c'est une superlune, la plus rapprochée de l'année, mais les nuages la masqueront presque à coup sûr. Une activité aurorale est prévue en fin de nuit (Kp 5 vers 22 h heure locale), mais sous ce plafond épais, les chances de voir quoi que ce soit restent infimes.",
+  "theme_tags": [
+    "solstice",
+    "hiver",
+    "froid-sec",
+    "mésange",
+    "calme",
+    "nuit-longue"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -10.3,
+      "temp_max_c": -2.6,
+      "ecart_normale_c": 7.4,
+      "pression_tendance": "up",
+      "vent": "calme plat",
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 19
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 310,
+      "observed_at": "2026-12-22T11:10:07-05:00"
+    },
+    "sky": {
+      "lune": "Gibbeuse croissante, 99 % illuminée — superlune (périgée à 356 641 km)",
+      "couverture_nuageuse": "95 %",
+      "evenements_notables": [
+        "Superlune",
+        "Pic Ursides passé",
+        "Aurore possible Kp 5"
+      ]
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walden-2",
+  "fragment_translation_fr": "La masse des hommes mène une vie de désespoir tranquille."
+}
