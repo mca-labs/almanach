@@ -609,7 +609,7 @@
     "license_code": "cc-by-nc",
     "source": "inaturalist",
     "status": "ok",
-    "resolved_at": "2026-12-01T22:27:29.639Z"
+    "resolved_at": "2026-12-24T11:20:31.346Z"
   },
   "Branta canadensis": {
     "taxon_inat_id": 7089,
@@ -850,5 +850,17 @@
     "source": "inaturalist",
     "status": "ok",
     "resolved_at": "2026-12-05T13:10:51.167Z"
+  },
+  "Columba livia": {
+    "taxon_inat_id": 3017,
+    "name_fr": "Pigeon biset",
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137179216/medium.jpg",
+    "photo_square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137179216/square.jpg",
+    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+    "attribution_name": "Nik Borrow",
+    "license_code": "cc-by-nc",
+    "source": "inaturalist",
+    "status": "ok",
+    "resolved_at": "2026-12-24T11:20:33.810Z"
   }
 }

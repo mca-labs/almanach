@@ -1,0 +1,42 @@
+{
+  "entry_date": "2026-12-23",
+  "generated_at": "2026-12-24T11:20:56.631Z",
+  "title": "Le gel retenu",
+  "summary": "Froid sec et calme plat sur le Val — vingt jours sans pluie, et la mésange qui tient la forêt à bout de voix.",
+  "body_md": "Le mercure n'a pas bougé de la journée, coincé entre −4 et −3 degrés comme s'il avait renoncé à toute ambition. Le vent était inexistant — moins de un kilomètre-heure en moyenne, avec une seule petite poussée à l'heure du midi — et le soleil, bas sur l'horizon du sud-ouest, lançait une lumière oblique et presque douce sur la neige dure. Vingt jours depuis la dernière pluie : l'air est sec à craquer, la litière gelée, le sous-bois silencieux à l'oreille sauf pour qui sait l'écouter.\n\nSix espèces seulement, et la mésange à tête noire pour les trois quarts des détections. C'est elle, en décembre, qui structure la forêt sonore : les autres se glissent dans son sillage — le pic mineur qui travaille l'écorce morte, le grand pic chevelu moins souvent, le grand corbeau qui passe haut et grave. Le pic mineur a fourni la voix la plus nette de la journée, ce toc-toc rapide et sec que le froid porte loin dans les branches. Une bernache et un pigeon gris se sont manifestés brièvement vers l'après-midi. Six espèces, c'est l'hiver compté juste.",
+  "sky_narrative": "La nuit de Noël s'ouvrira sous un plafond nuageux complet — cent pour cent de couverture — qui effacera tout, y compris la pleine lune qui sera à moins d'un degré de la plénitude exacte, assez brillante pour teinter les nuages d'un fond blanc diffus. La lune se couchera en fin de matinée et se lèvera en soirée ; le ciel restera fermé du crépuscule à l'aube.",
+  "theme_tags": [
+    "hiver",
+    "gel",
+    "secheresse",
+    "mésange",
+    "pic",
+    "pleine-lune",
+    "nuit-couverte"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -4.3,
+      "temp_max_c": -2.8,
+      "ecart_normale_c": 8.4,
+      "vent": "calme plat",
+      "pluie_mm": 0,
+      "jours_sans_pluie": 20,
+      "pression_mb": 979.1,
+      "pression_tendance": "stable"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Downy Woodpecker",
+      "taxon_scientific": "Dryobates pubescens",
+      "count": 14,
+      "confidence": 0.991
+    },
+    "sky": {
+      "moon_phase": "Pleine lune",
+      "moon_illumination_pct": 99.9,
+      "cloud_cover_night_pct": 100
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walden-1",
+  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne faire face qu'aux faits essentiels de l'existence, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
+}
