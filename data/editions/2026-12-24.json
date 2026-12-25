@@ -1,0 +1,30 @@
+{
+  "entry_date": "2026-12-24",
+  "generated_at": "2026-12-25T11:27:11.427Z",
+  "title": "Vingt-quatre décembre — le silence tient",
+  "summary": "Vingt et un jours sans pluie, un ciel qu'on devine froid : la forêt passe la veille de Noël dans un calme que rien ne vient déranger.",
+  "body_md": "Depuis vingt et un jours, aucune pluie n'a touché le Val. Les normales pour cette date tournent autour de moins douze, moins treize degrés — un froid de décembre ordinaire, celui qui fige la litière et rend la neige sèche comme du sable. Aucune mesure propre n'est venue des capteurs aujourd'hui, mais le chiffre des jours sans eau, lui, est là, net et fiable. Cent dix-neuf jours se sont écoulés depuis le dernier orage. L'hiver a eu le temps de s'installer, et il s'est installé.\n\nAucun oiseau n'a été détecté. Pas un signal, pas une voix. La forêt n'est pas morte pour autant — elle se tait, comme elle sait le faire en hiver, quand la lumière dure à peine et que chaque calorie compte. Le Val des Loups a passé cette veille dans un silence complet, sans témoin ni spectacle. C'est peut-être ça, l'hiver profond : non pas l'absence de vie, mais la vie qui retient son souffle.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit sera entièrement couverte — cent pour cent de nuages, sans exception. La lune gibbeuse décroissante, éclairée à près de quatre-vingt-dix-huit pour cent, se lèvera peu avant vingt-trois heures, mais elle ne percera pas cette couche opaque. Saturne sera la seule planète notable à tenir une position haute dans le ciel, vers le sud-est, mais le plafond nuageux la dissimulera comme tout le reste.",
+  "theme_tags": [
+    "hiver",
+    "silence",
+    "secheresse",
+    "nuit-couverte",
+    "veille"
+  ],
+  "highlights": {
+    "weather": {
+      "jours_sans_pluie": 21,
+      "jours_sans_orage": 119,
+      "note": "Aucune mesure directe disponible pour la journée ; normes thermiques autour de −12 à −14 °C."
+    },
+    "bird_of_the_day": null,
+    "sky": {
+      "lune": "Gibbeuse décroissante, 98 % éclairée, lever à 22 h 58",
+      "couverture_nuageuse": "100 %",
+      "planete_notable": "Saturne (az 151°, alt +40°)"
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walden-4",
+  "fragment_translation_fr": "Le temps n'est que le ruisseau où je vais à la pêche. J'y bois ; mais en buvant je vois le fond de sable et je mesure combien il est peu profond. Son mince courant s'écoule, mais l'éternité demeure."
+}
