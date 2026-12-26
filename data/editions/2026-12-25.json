@@ -1,0 +1,46 @@
+{
+  "entry_date": "2026-12-25",
+  "generated_at": "2026-12-26T10:54:30.392Z",
+  "title": "Noël sous zéro — les deux fidèles",
+  "summary": "Froid sec et calme au Val, à neuf degrés au-dessus des normales de décembre : une journée d'hiver qui ne ressemble pas à un jour d'hiver.",
+  "body_md": "Vingt-deux jours sans pluie, et ce froid qui refuse d'être vraiment froid. Le thermomètre n'a pas bougé d'un degré et demi de toute la journée, coincé entre −2 et −0,6, pendant que les normales pour la date frisaient les −10. L'air était calme — une brise du SE, presque rien — et le soleil de midi a posé environ 19 000 lux sur le sol blanc. Une lumière de décembre : rasante, précise, indifférente à ce que c'est censé être comme jour.\n\nDeux espèces, vingt-six détections. La mésange à tête noire a tenu le terrain, comme elle tient toujours le terrain : vingt-cinq fois relevée entre 8 h et 11 h, puis un dernier passage en début d'après-midi. Elle stocke, fouille, revient — le froid ne la ralentit pas vraiment, c'est son mode normal. Le pic chevelu, lui, a signé une seule apparition, en soirée, ce coup de bec dans le bois mort qu'on reconnaît sans le voir. Deux espèces pour un 25 décembre, c'est peu et c'est juste : les hivernants qui restent n'ont pas besoin d'être nombreux pour tenir la forêt en vie.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit qui s'ouvre sera dégagée aux trois quarts, avec seulement 29 % de couverture nuageuse : Saturne dominera le ciel du sud à une altitude confortable, bien visible à l'œil nu. La lune gibbeuse décroissante, éclairée à 93 %, ne se lèvera qu'après minuit — elle se couchera en début d'après-midi demain, laissant la première partie de la nuit plus sombre qu'on ne l'attendrait d'une lune si proche du plein.",
+  "theme_tags": [
+    "hiver",
+    "froid-sec",
+    "mésange",
+    "pic",
+    "silence",
+    "solstice-proche",
+    "anomalie-thermique"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -2,
+      "temp_max_c": -0.6,
+      "ecart_normale_c": 9.1,
+      "pluie_jour_mm": 0,
+      "jours_depuis_derniere_pluie": 22,
+      "vent": "calme, SE, rafale max 10,8 km/h",
+      "pression_mb": 950.9,
+      "pression_categorie": "basse"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 25,
+      "confidence": 0.967
+    },
+    "sky": {
+      "for_date": "2026-12-26",
+      "moon_phase": "Lune gibbeuse décroissante",
+      "moon_illumination_pct": 93,
+      "moon_rise_local": "19h25",
+      "moon_set_local": "09h40",
+      "cloud_cover_night_pct": 29,
+      "planete_notable": "Saturne, alt. 40°"
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walden-3",
+  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je dis : que vos affaires se réduisent à deux ou trois, et non à cent ou à mille."
+}
