@@ -1,0 +1,42 @@
+{
+  "entry_date": "2026-12-26",
+  "generated_at": "2026-12-27T11:03:22.981Z",
+  "title": null,
+  "summary": "Gel léger et vent calme au lendemain de Noël — les mésanges tiennent le Val à elles seules.",
+  "body_md": "L'air a peu bougé de la journée. Le thermomètre a plafonné à peine sous un degré, le vent soufflait du SE sans insistance, et le baromètre remontait doucement — huit degrés au-dessus des normales, une anomalie si franche qu'elle ressemble à une autre saison glissée dans la semaine. La lumière, elle, a été brève et oblique : le pic d'ensoleillement avant dix heures, puis un effritement rapide vers l'après-midi. Vingt-trois jours sans pluie ; le sol doit être dur comme une pierre sous ce froid sec.\n\nDeux espèces, et presque une seule. Poecile atricapillus a dominé la journée avec 554 détections — un déferlement de petites voix dès neuf heures, massé jusqu'à midi, puis déclinant tranquillement vers le milieu de l'après-midi. La mésange à tête noire ne migre pas, ne se cache pas, ne s'économise pas : en hiver, elle sillonne le sous-bois en bandes lâches, testant chaque crevasse et chaque écaille d'écorce pour y trouver une larve ou une graine oubliée. Dryobates villosus a signé deux passages discrets. Le reste du Val était silencieux.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La lune gibbeuse — éclairée à 86 % — se couchera peu après dix heures du matin, heure locale, laissant la seconde moitié de la nuit dans une obscurité relative. Avec environ la moitié du ciel couverte, Saturne, haut dans le sud à plus de 40° d'altitude, restera la planète la mieux placée pour percer les éclaircies ; les autres planètes notables seront sous l'horizon ou très basses ce soir.",
+  "theme_tags": [
+    "hiver",
+    "gel",
+    "silence",
+    "mésange",
+    "anomalie-thermique",
+    "ciel-dégagé"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -1.3,
+      "temp_max_c": 0.9,
+      "ecart_normale_c": 8.6,
+      "pression_tendance": "up",
+      "vent": "calme, du SE",
+      "pluie_mm": 0,
+      "jours_sans_pluie": 23
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 554,
+      "confidence": 0.99
+    },
+    "sky": {
+      "moon_phase": "Lune gibbeuse décroissante",
+      "moon_illumination_pct": 86,
+      "moon_set_local": "10:04",
+      "cloud_cover_pct": 47,
+      "planete_notable": "Saturne (alt. 40°)"
+    }
+  },
+  "fragment_quote_id": "aldo-leopold-a-13",
+  "fragment_translation_fr": "Il y a ceux qui peuvent vivre sans les choses sauvages, et ceux qui ne le peuvent pas."
+}
