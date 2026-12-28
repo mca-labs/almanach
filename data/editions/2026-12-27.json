@@ -1,0 +1,46 @@
+{
+  "entry_date": "2026-12-27",
+  "generated_at": "2026-12-28T12:58:18.553Z",
+  "title": "Le grand calme de décembre",
+  "summary": "Journée sèche et presque immobile sous un ciel d'hiver, avec 10 degrés de douceur au-dessus des normales.",
+  "body_md": "Vingt-quatre jours sans pluie, et rien aujourd'hui n'est venu y changer quoi que ce soit. Le baromètre montait doucement vers 983 mb, le vent ne dépassait pas le souffle, et les températures ont flirté avec le zéro en après-midi — dix degrés au-dessus de la normale pour cette fin de décembre. C'est une douceur étrange, presque trop tranquille, qui s'est posée sur la forêt sans crier gare.\n\nQuatre espèces seulement ont signé leur présence aujourd'hui. Les mésanges à tête noire ont dominé la journée de bout en bout — des centaines de détections, comme à leur habitude : elles quadrillent mettre en mémoire chaque recoin où une graine peut attendre sous l'écorce. Le pic mineur a pointé à quelques reprises, tambourinant dans un bois mort à la recherche de larves. Et puis, en fin d'après-midi, le grand corbeau a lancé son appel deux fois — ce son grave, un peu rauque, qui ne ressemble à rien d'autre dans une forêt d'hiver. Un bruant hudsonien a complété la liste, discret, presque furtif.",
+  "sky_narrative": "La nuit s'ouvrira sur un ciel à moitié couvert — environ la moitié de la voûte libre, l'autre retenue par les nuages. La lune gibbeuse décroissante, éclairée à 77 %, se lèvera peu après 22 h et éclairera les heures creuses ; Saturne, bien placé à 41° de hauteur dans le sud, sera la planète à chercher en premier — les autres auront déjà plongé sous l'horizon.",
+  "theme_tags": [
+    "hiver",
+    "douceur-anormale",
+    "calme",
+    "grand-corbeau",
+    "mésange",
+    "sécheresse"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_max_c": 2.2,
+      "temp_min_c": -4.5,
+      "ecart_normale_c": 10.1,
+      "pression_mb": 982.7,
+      "tendance": "up",
+      "vent": "calme plat",
+      "pluie_mm": 0,
+      "jours_sans_pluie": 24
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Common Raven",
+      "taxon_scientific": "Corvus corax",
+      "observed_at": "2026-12-27T10:58:25-05:00",
+      "confidence": 0.755,
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261227-155824.flac"
+    },
+    "sky": {
+      "for_date": "2026-12-28",
+      "moon_phase": "Lune gibbeuse décroissante",
+      "moon_illumination_pct": 77,
+      "moon_rise": "2026-12-29T03:07:33.908Z",
+      "moon_set": "2026-12-28T15:24:22.416Z",
+      "cloud_cover_night_pct": 52,
+      "saturn_alt_deg": 41
+    }
+  },
+  "fragment_quote_id": "marie-victorin-croquis-laurentiens-corneilles",
+  "fragment_translation_fr": null
+}
