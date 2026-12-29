@@ -1,20 +1,19 @@
 {
   "entry_date": "2026-12-04",
-  "generated_at": "2026-12-29T01:16:27.974Z",
-  "resynthesized_from": "Froid sec et calme au Val — trois espèces seulement, et un huart inattendu en décembre.",
-  "resynthesized_at": "2026-12-29T01:16:27.974Z",
+  "generated_at": "2026-12-29T01:38:49.830Z",
+  "resynthesized_at": "2026-12-29T01:38:49.830Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Journée froide et calme sous un ciel d'hiver — la mésange tient le fort, et un huart se glisse dans la matinée.",
-  "body_md": "L'air est resté près de zéro toute la matinée, remontant depuis −5 °C à l'aube jusqu'à peine au-dessus du point de gel en milieu de journée — sept degrés de plus que la normale pour ce 4 décembre, mais sans que cela se remarque vraiment sous le ciel gris. Le vent du nord soufflait à peine, quelques petites rafales à neuf heures, puis plus rien. Les 15 centimètres de neige au sol — relevés à quatorze kilomètres — tenaient bon. Le baromètre baissait en fin d'après-midi, lentement, sans urgence.\n\nLes mésanges à tête noire ont dominé la journée sans partage : quatre-vingt-quatre détections, concentrées entre sept et dix heures, le temps que le froid matinal les pousse à chercher activement des réserves cachées sous les écorces. Les geais bleus ont traversé de leur côté, bruyants et intermittents. Et puis, à 11 h 46, une seule détection : un huart à collier, Gavia immer — une voix venue d'ailleurs, grave et lointaine, qui n'appartient pas vraiment à décembre dans les bois. Qu'il fût encore là, quelque part, est la note juste de la journée.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La lune en dernier croissant — éclairée à seulement 14 % — se couchera à 13 h 31 heure locale, laissant la nuit entièrement libre d'elle dès le début de la soirée. La couverture nuageuse prévue autour de 55 % voilera une partie du ciel, mais Saturne, déjà bien placé vers le sud-est à 30° de hauteur, devrait rester visible dans les éclaircies. Un rendez-vous d'almanach à ne pas oublier : demain, le 6 décembre, le soleil se couchera à 15 h 51 — le coucher le plus hâtif de l'année entière, avant même le solstice.",
+  "summary": "Journée froide et calme sous un ciel d'hiver — la mésange tient le Val, et un huard passe.",
+  "body_md": "Le froid est arrivé proprement, sans vent pour le compliquer. La température a flirté avec le zéro en milieu de journée, puis est redescendue en fin d'après-midi, et les 15 cm de neige au sol — relevés à la station de Charlevoix — ont gardé leur duvet intact. La station du Val s'est tue sept heures dans la nuit, la batterie à plat faute de soleil ; le zéro de précipitations vient d'une station de repli à quatorze kilomètres. Le baromètre baisse doucement. Rien de brutal, mais l'air prépare quelque chose.\n\nLes mésanges à tête noire ont mené la journée de bout en bout, omniprésentes dès l'aube, s'activant dans les branches à la recherche de graines et de larves cachées sous l'écorce — leur méthode patiente, inlassable, qui les garde ici tout l'hiver quand les autres partent. Les geais bleus ont crié un peu avant midi, puis se sont tus. Et vers onze heures et demie, une seule détection : un huard à collier, Gavia immer, loin de ses lacs d'été. En décembre, on ne l'attend plus ; il était là quand même, sa voix portée par le calme de l'air.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La lune, dernier croissant à 14 % d'illumination, se couchera peu après 13 h 30 locales et laissera la nuit dans une obscurité presque complète — mais la moitié du ciel sera voilée par les nuages, qui couvriront environ 55 % de la voûte. Saturne sera la planète la plus accessible, haute à 30° dans le sud-est dès la tombée. À noter pour demain : le 6 décembre sera la journée au coucher de soleil le plus hâtif de l'année, à 15 h 51 — le pivot discret de l'hiver, avant même le solstice.",
   "theme_tags": [
     "hiver",
     "froid",
     "oiseaux",
     "mésange",
-    "huart",
-    "coucher-soleil-hâtif",
+    "huard",
+    "neige",
     "calme"
   ],
   "highlights": {
@@ -23,25 +22,30 @@
       "temp_max_c": 1.2,
       "ecart_normale_c": 7.2,
       "precipitations_jour_mm": 0,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "station_du_val_muette_h": 7,
       "neige_au_sol_cm": 15,
-      "vent": "calme",
-      "pression_tendance": "baisse"
+      "pression_mb": 975,
+      "pression_tendance": "down",
+      "vent_qualificatif": "calme"
     },
     "bird_of_the_day": {
       "taxon_common": "Common Loon",
       "taxon_scientific": "Gavia immer",
       "count": 1,
-      "observed_at": "2026-12-04T06:46:34-05:00"
+      "observed_at": "2026-12-04T06:46:34-05:00",
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261204-114634.flac"
     },
     "sky": {
       "moon_phase": "Dernier croissant",
-      "moon_illumination_pct": 14,
-      "moon_set_local": "13h31",
+      "moon_illumination_pct": 13.5,
+      "moon_set_utc": "2026-12-05T18:30:57.972Z",
       "cloud_cover_night_pct": 55,
-      "planete_notable": "Saturne (alt 30°)",
-      "sun_extreme": "Coucher le plus hâtif de l'année le 6 décembre à 15h51"
+      "planete_notable": "Saturne",
+      "saturne_alt_deg": 30.7,
+      "sun_extreme": "Coucher le plus hâtif de l'année le 2026-12-06 à 15 h 51"
     }
   },
-  "fragment_quote_id": "john-muir-my-7",
-  "fragment_translation_fr": "Comme profond fut notre sommeil cette nuit dans le cœur de la montagne, sous les arbres et les étoiles, bercé par le murmure solennel des cascades et par tant de petites voix apaisantes qui chuchotaient la paix en douce harmonie !"
+  "fragment_quote_id": "henry-david-thoreau-walden-1",
+  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne faire face qu'aux faits essentiels de l'existence, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — et ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
 }

@@ -1,39 +1,46 @@
 {
   "entry_date": "2026-11-02",
-  "generated_at": "2026-11-03T11:49:24.578Z",
-  "title": "Le junco tient le Val",
-  "summary": "Douceur anormale sur la forêt — onze degrés en novembre, vent quasi nul, et les juncos partout.",
-  "body_md": "Quatre jours sans pluie, et ce matin encore le sol était sec sous la litière. Le thermomètre a plafonné à douze degrés — plus de onze degrés au-dessus des normales pour un début novembre — dans un calme presque complet : rafales à peine perceptibles du SE, pression qui tient. La lumière de dix heures était franche, presque printanière dans son aplomb, avant de faiblir doucement le reste de la journée.\n\nSept espèces seulement, et le junco ardoisé les écrase toutes : quatre cent deux détections, une présence qui a commencé avant l'aube et duré jusqu'en milieu d'après-midi. Ces oiseaux hivernent ici, cherchent les graines dans la litière, se déplacent en groupes serrés et nerveux ; cette douceur prolongée ne les presse pas, et ils prennent leur temps. Une buse à queue rousse a crié en début d'après-midi — quatre passages notés, le genre de voix qui traverse l'air clair sans effort. Un bruant à couronne blanche et un bruant hudsonien ont été entendus une fois chacun : des migrateurs encore en route, qui ne feront pas long feu.",
-  "sky_narrative": "La nuit du 2 au 3 novembre s'ouvrira sous un ciel presque entièrement bouché — couverture nuageuse à près de 97 % — qui masquera Saturne, seule planète au-dessus de l'horizon en soirée. Le croissant de lune, éclairé à environ 35 %, se lèvera peu après cinq heures du matin et se couchera avant la fin de l'après-midi suivant ; il ne percera de toute façon guère ces nuages.",
+  "generated_at": "2026-12-29T01:28:51.996Z",
+  "resynthesized_at": "2026-12-29T01:28:51.996Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": null,
+  "summary": "Journée anormalement douce et calme pour un début novembre — les juncos ont tenu le Val à eux seuls.",
+  "body_md": "La station du Val s'est tue pendant vingt et un heures, sa batterie à plat faute de soleil suffisant ; c'est une station météo de repli à quatorze kilomètres qui a fourni les chiffres du jour. Elle dit zéro précipitation, des températures entre 11 et 12,2 degrés — soit plus de onze degrés au-dessus de la normale — et un vent du SE si faible qu'on hésiterait à l'appeler vent. Quatre jours sans précipitations. L'air immobile, l'lumière à peine voilée, le baromètre à 972,7 mb sans tendance connue : une journée suspendue, qui n'appartient ni à octobre ni à novembre.\n\nLes juncos étaient partout. Cinq cent quatre-vingt-cinq détections au total, et les Junco hyemalis en représentaient plus des deux tiers — l'espèce hivernante type, qui s'installe quand le fond de la forêt se vide des autres. Les geais bleus (Cyanocitta cristata) couvraient le reste avec leur bruit habituel. Mésanges à tête noire (Poecile atricapillus), pic mineur (Dryobates pubescens), un bruant à couronne blanche (Zonotrichia leucophrys) et un bruant hudsonien (Spizelloides arborea) complétaient le compte — sept espèces en tout. Vers quatorze heures, une buse à queue rousse (Buteo jamaicensis) a signalé sa présence ; les autres se sont tus un moment, puis ont repris.",
+  "sky_narrative": "La nuit qui s'ouvre sera presque entièrement bouchée — 97 % de couverture nuageuse — et ne laissera guère passer que Saturne, déjà à 15 degrés de hauteur à l'est et seul astre à percer par intermittence dans une éclaircie. La lune, en dernier croissant éclairé à 35 %, se couchera à 13 h 57 heure locale — soit bien avant le crépuscule civil — et n'interviendra pas dans la nuit profonde ; peu importe, les nuages auront le dernier mot.",
   "theme_tags": [
-    "douceur-anormale",
-    "oiseaux-hivernants",
-    "migration-tardive",
+    "douceur",
+    "novembre",
+    "junco",
+    "buse",
     "calme",
-    "novembre"
+    "migration-hivernale"
   ],
   "highlights": {
     "weather": {
-      "temp_max_c": 12.2,
       "temp_min_c": 11,
+      "temp_max_c": 12.2,
       "ecart_normale_c": 11.2,
-      "rain_day_mm": 0,
-      "jours_depuis_derniere_pluie": 4,
-      "wind": "calme, SE",
+      "precipitations_jour_mm": 0,
+      "precipitations_source": "Station de repli à 14 km (station du Val muette 21 h)",
+      "jours_depuis_dernieres_precipitations": 4,
+      "vent": "calme, du SE, rafale max 3,96 km/h",
       "pression_mb": 972.7
     },
     "bird_of_the_day": {
       "taxon_common": "Red-tailed Hawk",
       "taxon_scientific": "Buteo jamaicensis",
-      "count": 4,
-      "observed_at": "2026-11-02T14:15:37-05:00"
+      "observed_at": "2026-11-02T14:15:37-05:00",
+      "confidence": 0.88,
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261102-191533.flac"
     },
     "sky": {
+      "for_date": "2026-11-03",
       "moon_phase": "Dernier croissant",
       "moon_illumination_pct": 35,
+      "moon_set_local": "13:57",
       "cloud_cover_night_pct": 97,
-      "planet_notable": [
-        "Saturne (alt 15.5°)"
+      "planetes_notables": [
+        "Saturne (alt 15,5°, az 105,6°)"
       ]
     }
   },

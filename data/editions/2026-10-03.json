@@ -1,25 +1,29 @@
 {
   "entry_date": "2026-10-03",
-  "generated_at": "2026-10-04T10:31:43.975Z",
+  "generated_at": "2026-12-29T01:26:45.061Z",
+  "resynthesized_at": "2026-12-29T01:26:45.061Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Journée froide et claire sous un vent du NE presque absent — les bruants de passage ont pris possession du Val.",
-  "body_md": "Le thermomètre a touché le zéro cette nuit, puis le ciel s'est ouvert sur un après-midi qui a fini par atteindre 13 degrés. La pression remonte, le vent du nord-est n'a presque pas soufflé — un calme de fond propice aux mouvements de migrateurs. Cinq jours sans pluie ont laissé le sol sonner creux sous la litière, et la lumière d'octobre, oblique dès le début de l'après-midi, a dessiné des ombres longues sur le couvert.\n\nLa journée appartenait aux bruants. Le bruant hudsonien, venu du nord, dominait tous les comptages — 85 détections, loin devant les autres. Autour de lui se pressaient le bruant à gorge blanche, le bruant à couronne blanche, le bruant des prés : quatre espèces du même genre en un seul jour, chacune en transit vers ses quartiers d'hiver. Le geai bleu criaillait fort à mi-journée, le grand corbeau passait en ronflant au-dessus du Val en fin d'après-midi. Et au milieu de tout ce monde mobile, la mésange à tête noire tenait bon — présente à toute heure, fidèle au territoire comme si la migration des autres ne la regardait pas.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La lune, à demi-éclairée, se couchera à 15 h 41 heure locale, laissant la seconde moitié de la nuit sans clarté lunaire. Avec une couverture nuageuse d'environ 42 %, des trouées sont probables : Saturne sera visible à faible hauteur à l'est en début de soirée, tandis que Mercure rasera l'horizon ouest peu après le coucher du soleil — une fenêtre brève et serrée.",
+  "summary": "Un samedi frais et calme s'est installé sur le Val — les bruants arrivent du nord.",
+  "body_md": "La nuit a failli geler, à peine un demi-degré au-dessus de zéro à l'aube. La pression remontait doucement depuis le matin, le vent soufflait à peine du nord-est, et la journée a grimpé jusqu'à 13 °C sous un soleil qui a tenu bon jusqu'en début d'après-midi. Pas une goutte — la mesure vient d'une station météo de repli à quatorze kilomètres, la station du Val étant restée muette sept heures cette nuit-là, sa batterie épuisée avant le lever du soleil. La veille avait déjà été sèche, mais rien de plus n'est connu de la semaine passée.\n\nCe qui retient l'attention aujourd'hui, c'est la vague. Quatre-vingt-cinq détections de bruants hudsoniens, Spizelloides arborea, en tête de tous les oiseaux entendus ce jour-là — plus que les geais bleus, plus que les mésanges. Ces petits bruants nichent dans la toundra et ne descendent qu'à l'automne, portés par les mêmes nuits claires et froides qui ferment le sol là-haut. Ils arrivaient avec les bruants à gorge blanche, les bruants des prés, les bruants à couronne blanche — cinq espèces du même genre en un seul jour. Les mésanges à tête noire tenaient leur rang, fidèles, pendant que deux roitelets à couronne rubis passaient sans s'arrêter.",
+  "sky_narrative": "La lune, dernier croissant à 43 % de sa face éclairée, se couchera peu avant 15 h 41 heure locale — elle sera donc absente pour toute la seconde moitié de la nuit. Environ 42 % du ciel sera voilé, laissant de bonnes fenêtres. Saturne sera visible en début de nuit, bas à l'est, et Mercure rasera l'horizon ouest au crépuscule. Mars et Jupiter seront sous l'horizon ce soir.",
   "theme_tags": [
     "migration",
     "bruants",
+    "automne",
     "froid",
-    "calme",
-    "automne"
+    "mésange"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": 0.5,
       "temp_max_c": 13.2,
       "ecart_normale_c": -2.9,
-      "pluie_jour_mm": 0,
-      "vent": "calme, NE, rafale max 20 km/h",
-      "pression": "982.9 mb, hausse"
+      "precipitations_jour_mm": 0,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "pression_tendance": "up",
+      "vent_direction": "NE",
+      "vent_qualificatif": "calme"
     },
     "bird_of_the_day": {
       "taxon_common": "Black-capped Chickadee",
@@ -29,12 +33,12 @@
     },
     "sky": {
       "moon_phase": "Dernier croissant",
-      "moon_illumination_pct": 43,
-      "moon_set_local": "15:41",
-      "cloud_cover_night_pct": 42,
-      "planets_notable": [
-        "Mercure",
-        "Saturne"
+      "moon_illumination": 0.432,
+      "moon_set": "2026-10-04T19:41:15.875Z",
+      "cloud_cover_night_pct": 42.2,
+      "notable_planets": [
+        "Saturne",
+        "Mercure"
       ]
     }
   },

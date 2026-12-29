@@ -1,28 +1,27 @@
 {
   "entry_date": "2026-12-22",
-  "generated_at": "2026-12-29T01:18:29.417Z",
-  "resynthesized_from": "Froid sec et calme plat sur le Val — le lendemain du solstice, trois espèces tiennent la forêt.",
-  "resynthesized_at": "2026-12-29T01:18:29.417Z",
+  "generated_at": "2026-12-29T01:54:09.129Z",
+  "resynthesized_at": "2026-12-29T01:54:09.129Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
-  "title": "Le jour le plus court, le froid le plus vif",
-  "summary": "Froid sec et calme plat sur le Val — le solstice est passé, les mésanges tiennent.",
-  "body_md": "La nuit du solstice a laissé le thermomètre à −10 °C, et la journée n'a guère tempéré : un maximum de −2,6 °C relevé à quatorze kilomètres, 7,4 degrés au-dessus de la normale pour ce tournant de l'année qui reste pourtant bien hivernal. Le vent ne soufflait presque pas — un calme plat toute la journée, rafale maximale de 14 km/h en matinée —, et la pression remontait doucement sous un ciel qui laissait filtrer trente-neuf watts par mètre carré : juste assez pour qu'on sache que le soleil était là.\n\nTrois espèces seulement ont signé la journée, et l'une d'elles dominait presque tout : 310 détections sur 320, c'était la mésange à tête noire. Elle est partout et nulle part, discrète en apparence, mais sa voix est ce qui maintient un semblant de vie dans la forêt quand le froid la contracte. Le geai bleu a crié par intermittence, et le pic chevelu a frappé quelque part dans le bois. Huit centimètres de neige au sol, relevés à quatorze kilomètres. Le Val retenait son souffle — ou peut-être respirait-il simplement à ce rythme-là, lent et régulier, qui est le sien en décembre.",
-  "sky_narrative": "La nuit qui s'ouvre sera presque entièrement bouchée — 95 % de couverture nuageuse —, ce qui voilera la superlune de décembre : la pleine lune la plus proche de la Terre cette année (à 356 641 km, à sept heures à peine de son périgée) se lèvera en fin de soirée, mais les nuages en masqueront l'éclat. Les Ursides, pluie d'étoiles dont le pic était hier soir, ne seront pas visibles davantage. Des aurores restent possibles — un indice Kp de 5 est attendu vers 3 h du matin —, mais le même voile nuageux les dérobera sans doute au regard.",
+  "title": "Le lendemain du solstice",
+  "summary": "Froid sec et vent quasi nul sur le Val — le solstice d'hier a cédé la place à une journée blanche et silencieuse.",
+  "body_md": "La pression montait, le vent se tenait à rien — rafale maximale de 14 km/h en matinée, puis calme plat. La station du Val s'est tue douze heures cette nuit, sa batterie à bout dès que le soleil disparaît ; la mesure de précipitations vient d'une station de repli à quatorze kilomètres, et elle confirme ce que l'air disait déjà : zéro. Huit centimètres de neige tiennent au sol depuis la semaine passée, et le froid a maintenu le tout bien en place — le mercure n'a pas dépassé −2,6 °C dans l'après-midi, soit 7,4 degrés au-dessus des normales de décembre. Court, le jour. La lumière a plafonné à 27 700 lux vers dix heures du matin avant de filer, et vers seize heures il faisait nuit noire.\n\nTrois espèces seulement ont signé la journée, et l'une d'elles a presque tout dit : la mésange à tête noire dominait les 320 détections du micro, sa voix reconnaissable entre toutes, ce sifflement descendant à deux notes qu'elle lance même par grand froid. Le geai bleu a crié sept fois — bref, tranchant, sans explication — et le pic chevelu a tambouriné trois fois dans l'après-midi, cherchant sous l'écorce les larves que le froid ralentit mais n'endort pas. C'est le propre de ces trois-là : ils ne partent pas. Décembre leur appartient autant que juin.",
+  "sky_narrative": "La nuit qui s'ouvre sera presque entièrement bouchée — 95 % de couverture nuageuse — et la Lune, à deux jours de sa pleine phase et à sept heures seulement de son périgée, brillera à 98,7 % d'illumination derrière ces nuages : une superlune que le ciel de décembre cache presque entièrement. Les Ursides, dont le pic est passé hier soir, ne seront guère plus visibles — ni la Lune ni les nuages ne leur laissent de chance. Des aurores sont possibles en fin de nuit, le Kp pouvant atteindre 5 vers 3 h du matin, mais sous ce plafond de nuages, les chances d'en voir quelque chose au Val sont minces.",
   "theme_tags": [
     "hiver",
-    "solstice",
     "froid",
+    "solstice",
     "mésange",
     "calme",
-    "oiseaux"
+    "neige",
+    "superlune"
   ],
   "highlights": {
     "weather": {
-      "temp_min_c": -10.3,
       "temp_max_c": -2.6,
+      "temp_min_c": -10.3,
       "ecart_normale_c": 7.4,
       "precipitations_jour_mm": 0,
-      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
       "neige_au_sol_cm": 8,
       "vent": "calme plat",
       "pression_tendance": "hausse"
@@ -31,15 +30,16 @@
       "taxon_common": "Black-capped Chickadee",
       "taxon_scientific": "Poecile atricapillus",
       "count": 310,
-      "observed_at": "2026-12-22T11:10:07-05:00"
+      "total_species": 3
     },
     "sky": {
+      "moon_phase": "Lune gibbeuse croissante (98,7 %)",
       "supermoon": true,
       "cloud_cover_night_pct": 95,
-      "aurora_kp_max": 5,
-      "meteor_shower": "Ursides (pic passé)"
+      "aurora_possible": true,
+      "kp_max": 5
     }
   },
-  "fragment_quote_id": "john-muir-my-6",
-  "fragment_translation_fr": "Lorsque nous essayons d'isoler quoi que ce soit, nous le trouvons attaché à tout le reste de l'univers."
+  "fragment_quote_id": "henry-david-thoreau-walden-4",
+  "fragment_translation_fr": "Le temps n'est que le ruisseau où je vais à la pêche. J'y bois ; mais en buvant je vois le fond de sable et je mesure combien il est peu profond. Son mince courant fuit, mais l'éternité demeure."
 }

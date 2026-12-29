@@ -1,53 +1,37 @@
 {
   "entry_date": "2026-12-24",
-  "generated_at": "2026-12-29T01:18:52.326Z",
-  "resynthesized_from": "Un déluge de décembre s'est abattu sur la région — 119,9 mm relevés à quatorze kilomètres — et la station du Val est restée muette toute la journée.",
-  "resynthesized_at": "2026-12-29T01:18:52.326Z",
+  "generated_at": "2026-12-29T01:46:37.152Z",
+  "resynthesized_at": "2026-12-29T01:46:37.152Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
-  "title": "Le Val sous le déluge de Noël",
-  "summary": "Un déluge de veille de Noël a traversé la région — 119,9 mm relevés à quatorze kilomètres, le plus fort des dix-huit années mesurées — laissant le Val muet et quatre centimètres de neige au sol.",
-  "body_md": "La station du Val a gardé silence toute la journée : pas une mesure sortie de ses capteurs, rien d'autre que ce qui venait d'ailleurs. C'est à quatorze kilomètres que le total a été relevé — 119,9 mm de précipitations en une seule journée, le plus fort des dix-huit années consignées à la station de référence, loin devant les 34,9 mm de 2020. La température a aussi battu tous ses seuils : 8,5 °C, record sur trente ans, contre 5,9 °C en 2015. Ce n'est pas un 24 décembre ordinaire ; c'est le genre de journée qu'on date.\n\nAucun oiseau n'a été entendu. Le silence des capteurs et celui des espèces se sont rejoints, complets. Il reste quatre centimètres de neige au sol — relevé lui aussi à distance, le Val ne mesure jamais l'enneigement — assez pour blanchir ce qui dépasse, pas assez pour tenir longtemps sous une telle douceur. La forêt a reçu son déluge de Noël ; ce soir, elle s'égoutte.",
-  "sky_narrative": "La nuit de Noël sera entièrement bouchée — couverture nuageuse à cent pour cent — et la lune, gibbeuse à près de 98 % d'illumination, ne se lèvera de toute façon qu'après 23 h. Saturne sera la seule planète notable au-dessus de l'horizon en début de soirée, perchée à quarante degrés vers le sud, mais les nuages ne laisseront rien passer.",
+  "title": "24 décembre 2026 — La veille de Noël sous le déluge",
+  "summary": "Un déluge de décembre s'est abattu sur le Val — 119,9 mm en une journée, le plus fort des dix-huit années mesurées à la station de référence.",
+  "body_md": "La station du Val s'est tue pendant vingt-quatre heures, sa batterie à plat depuis la nuit : c'est une station météo de repli située à quatorze kilomètres qui a mesuré ce que le Val a subi. Et le chiffre est sans équivoque — 119,9 mm de précipitations en une seule journée, le plus fort des dix-huit années consignées à cette station, loin devant les 34,9 mm de décembre 2020. La normale de la veille de Noël tourne autour de −12 °C ; le thermomètre a tenu à 8,5 °C, lui aussi un record sur trente ans. Deux records le même jour. La forêt n'a pas eu froid — elle a eu l'eau.\n\nAucun oiseau ne s'est fait entendre. Aucune détection, aucune voix, rien. Quand il tombe autant en si peu de temps, les passereaux se terrent, les pics restent dans leur cavité, et le Val devient un bruit blanc — eau sur les branches, eau sur la litière, eau partout. Il reste quatre centimètres de neige au sol selon la station de repli, vestige têtu d'avant le redoux. Ce silence n'est pas un manque : c'est la journée telle qu'elle a été, brute et saturée, une parenthèse entre deux froids.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit qui s'ouvre sera entièrement couverte — la couverture nuageuse atteint cent pour cent — et la lune gibbeuse décroissante, éclairée à près de quatre-vingt-dix-huit pour cent, se lèvera de toute façon après minuit, à 22 h 58 (heure locale), pour ne se coucher qu'en milieu de journée demain. Saturne sera la seule planète au-dessus de l'horizon en début de soirée, perchée à quarante degrés dans le ciel du sud, mais les nuages feront écran à tout cela sans exception.",
   "theme_tags": [
-    "pluie",
+    "météo-extrême",
     "record",
-    "hiver",
     "silence",
-    "decembre"
+    "hiver",
+    "pluie",
+    "décembre"
   ],
   "highlights": {
     "weather": {
-      "precip_mm": 119.9,
-      "precip_source": "eccc:CHARLEVOIX (MRC)",
-      "precip_note": "Relevé à 14 km — station du Val muette 24 h.",
-      "snow_on_ground_cm": 4,
+      "precipitations_mm": 119.9,
+      "source": "station de repli à 14 km (station du Val muette 24 h)",
+      "record": "rang 1 sur 18 ans (précédent : 34,9 mm en 2020)",
       "temp_max_c": 8.5,
-      "records": {
-        "precip": {
-          "rank": 1,
-          "of_years": 18,
-          "previous_best": 34.9,
-          "previous_year": 2020
-        },
-        "temp_max": {
-          "rank": 1,
-          "of_years": 30,
-          "previous_best": 5.9,
-          "previous_year": 2015
-        }
-      }
+      "record_temp": "rang 1 sur 30 ans (précédent : 5,9 °C en 2015)",
+      "neige_au_sol_cm": 4,
+      "precipitations_7j_mm": 127
     },
     "bird_of_the_day": null,
     "sky": {
-      "moon_phase": "Gibbeuse décroissante",
-      "moon_illumination_pct": 97.9,
-      "moon_rise": "2026-12-25T22:58:37Z",
-      "cloud_cover_pct": 100,
-      "notable_planets": [
-        "Saturne (alt 39,9°)"
-      ]
+      "lune": "Gibbeuse décroissante, 97,9 % éclairée, lever à 22 h 58",
+      "planete_notable": "Saturne — az. 151°, altitude 40°",
+      "couverture_nuageuse_pct": 100
     }
   },
   "fragment_quote_id": "henry-david-thoreau-walden-4",
-  "fragment_translation_fr": "Le temps n'est que le ruisseau où je vais pêcher. J'y bois ; mais en buvant je vois le fond de sable et je mesure combien il est peu profond. Son mince courant s'écoule et disparaît, mais l'éternité demeure."
+  "fragment_translation_fr": "Le temps n'est que le ruisseau où je vais pêcher. J'y bois ; mais en buvant, je vois le fond sableux et mesure combien il est peu profond. Son mince courant file et disparaît, mais l'éternité demeure."
 }

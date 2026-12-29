@@ -116,5 +116,32 @@
     "qualifier": "calme plat"
   },
   "rain_week_total_mm": 0,
-  "rain_days_since": 10
+  "rain_days_since": 10,
+  "station_silent_hours": 0,
+  "precip_day_mm": 0,
+  "precip_source": "station",
+  "precip_note": null,
+  "records": {
+    "precip": {
+      "rank": 21,
+      "of_years": 21,
+      "previous_best": 57.6,
+      "previous_year": 2023,
+      "value": 0
+    },
+    "temp_max": {
+      "rank": 8,
+      "of_years": 29,
+      "previous_best": 17.3,
+      "previous_year": 2024,
+      "value": 9.7
+    },
+    "source": "eccc:CHARLEVOIX (MRC)",
+    "span": [
+      1998,
+      2026
+    ]
+  },
+  "precip_week_total_mm": 18,
+  "precip_days_since": 5
 }

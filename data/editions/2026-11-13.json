@@ -1,45 +1,45 @@
 {
   "entry_date": "2026-11-13",
-  "generated_at": "2026-11-14T11:22:29.347Z",
+  "generated_at": "2026-12-29T01:32:46.202Z",
+  "resynthesized_at": "2026-12-29T01:32:46.202Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Froid sec et calme au Val — quinze jours sans pluie, et les hivernants tiennent bon.",
-  "body_md": "L'air est resté immobile toute la journée, presque sans vent, posé sur un ciel qui a laissé passer juste assez de lumière pour tiédir légèrement l'après-midi — le thermomètre a frôlé les trois degrés avant de redescendre sous zéro au crépuscule. La pression stagne, basse, sans bouger d'un souffle. Depuis quinze jours, pas une goutte. Le sol est dur, la litière craque sous le gel, et cette sécheresse hivernale donne au Val un air d'attente tranquille, comme si la forêt avait retenu son souffle.\n\nLes mésanges à tête noire ont dominé la journée, omniprésentes du lever au milieu de l'avant-midi, fouillant l'écorce et les brindilles avec cette énergie précise qui ne leur fait jamais défaut même dans le froid. Les geais bleus ont suivi, bruyants et vigilants. Deux pics ont travaillé en parallèle — le mineur et le chevelu — cherchant les larves dans le bois mort. Un grand corbeau a lancé son cri rauque vers midi, bref et sans réponse. Deux bruants à couronne blanche ont signalé leur présence, discrets, et un junco ardoisé a complété la liste. Sept espèces, pas une de plus — l'hiver distille.",
-  "sky_narrative": "La nuit qui s'ouvre sera presque entièrement voilée — la couverture nuageuse frise les cent pour cent — et le ciel profond restera fermé. Un croissant de lune représentant environ vingt et un pour cent de sa surface éclairée se couchera peu après deux heures du matin, sans percer grand-chose à travers les nuages. Dans trois jours, les Léonides atteindront leur pic : avec un taux zénithal horaire prévu à quinze météores et cette couverture nuageuse persistante, la nuit de ce soir ne sera pas propice à les guetter — il faudra miser sur l'amélioration d'ici le 17.",
+  "summary": "Journée froide et presque sans vent au Val — les sédentaires tenaient la forêt à eux seuls.",
+  "body_md": "La station du Val s'est tue pendant dix heures cette nuit-là, sa batterie à plat faute de soleil ; c'est une station météo de repli à quatorze kilomètres qui a mesuré les 0,5 mm de précipitations du jour. Le froid s'est installé progressivement : la nuit a touché -2,3 °C, et le mercure n'a atteint que 3,1 °C en après-midi — pourtant de 4,4 degrés au-dessus de la normale pour ce mois. Le vent du nord soufflait à peine, et la lumière de novembre a plafonné tôt, vers dix heures, avant de s'effacer vers seize heures. Le baromètre tenait, bas et stable, à 957,7 mb.\n\nSept espèces, pas une de plus — la liste courte de novembre. La mésange à tête noire dominait sans partage : 199 détections sur 310, sa voix petite et ferme dans le sous-bois froid. Elle n'attend pas la douceur pour chercher, elle gratte l'écorce et les recoins à longueur de journée, même sous zéro. Le geai bleu suivait de loin, bruyant et intermittent. Les deux pics — le mineur et le chevelu — travaillaient quelque part dans le bois mort. Un bruant à couronne blanche s'est signalé deux fois en début de matinée, retardataire parmi les retardataires ; un junco ardoisé, une seule fois l'après-midi. Le grand corbeau a crié quatre fois, à mi-journée, avant de disparaître vers le nord.",
+  "sky_narrative": "La nuit qui s'ouvre sera presque entièrement fermée — 99 % de couverture nuageuse — et le croissant de lune (21 % illuminé) se couchera aux alentours de 20 h 06, heure locale, sans avoir eu la chance de percer. Dans trois jours, les Léonides atteindront leur pic, avec un taux horaire espéré de 15 météores ; cette nuit encore, quelques Léonides précoces traversent peut-être les couches hautes, mais sous ce plafond épais, aucune ne sera visible au Val.",
   "theme_tags": [
     "hiver",
-    "secheresse",
-    "oiseaux-hivernants",
-    "calme",
-    "froid"
+    "oiseaux-residents",
+    "froid",
+    "silence",
+    "novembre"
   ],
   "highlights": {
     "weather": {
-      "temp_max_c": 3.1,
       "temp_min_c": -2.3,
+      "temp_max_c": 3.1,
       "ecart_normale_c": 4.4,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 15,
-      "vent": "calme",
-      "pression": "basse, stable"
+      "precip_mm": 0.5,
+      "precip_source": "station de repli à 14 km (station du Val muette 10 h)",
+      "pression_mb": 957.7,
+      "pression_tendance": "stable",
+      "vent": "calme, du N, rafale max 12,96 km/h"
     },
     "bird_of_the_day": {
       "taxon_common": "Black-capped Chickadee",
       "taxon_scientific": "Poecile atricapillus",
       "count": 199,
-      "confidence": 0.9703715443611145
+      "total_species": 7,
+      "total_detections": 310
     },
     "sky": {
       "moon_phase": "Premier croissant",
       "moon_illumination_pct": 21,
-      "moon_set": "2026-11-15T01:06:29Z",
+      "moon_set_local": "20h06",
       "cloud_cover_pct": 99,
-      "meteor_shower": "Léonides — pic dans 3 j (17 nov.)",
-      "planetes_notables": [
-        "Vénus (sous horizon)",
-        "Jupiter (sous horizon)"
-      ]
+      "meteor_shower": "Léonides — pic dans 3 jours (17 novembre), ZHR 15"
     }
   },
-  "fragment_quote_id": "henry-david-thoreau-walden-3",
-  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je dis : que vos affaires se réduisent à deux ou trois, et non à cent ou à mille."
+  "fragment_quote_id": "henry-david-thoreau-walden-1",
+  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne faire face qu'aux faits essentiels de la vie, et voir si je ne pouvais apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
 }

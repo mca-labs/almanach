@@ -1,49 +1,47 @@
 {
   "entry_date": "2026-12-01",
-  "generated_at": "2026-12-29T01:15:34.631Z",
-  "resynthesized_from": "Froid sec et calme du nord — trois espèces tiennent le Val, et la mésange domine tout.",
-  "resynthesized_at": "2026-12-29T01:15:34.631Z",
+  "generated_at": "2026-12-29T01:37:54.483Z",
+  "resynthesized_at": "2026-12-29T01:37:54.483Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Froid sec et calme sur le Val — trois fidèles tiennent la forêt en décembre.",
-  "body_md": "Le premier décembre a tenu ses promesses de saison : froid tranchant, vent presque nul venant du nord, ciel haut. Le thermomètre est descendu à −13,6 °C avant l'aube, puis remonté brièvement autour de −2 °C en milieu de journée avant de replonger au crépuscule. Quinze centimètres de neige au sol, relevés à quatorze kilomètres. La pression restait stable à 976 mb — ce calme barométrique, ce n'est pas rien en début décembre.\n\nTrois espèces seulement, et c'est une forêt. Les mésanges à tête noire ont dominé la journée — 191 détections, presque toutes entre neuf heures et quinze heures, dans la lumière grise du solstice qui approche. Elles cherchent comme elles savent : graines, larves cachées sous l'écorce, réserves mises de côté en automne et retrouvées à quelques millimètres près dans la neige. Le pic chevelu a signalé sa présence trois fois, creusant son bois mort quelque part dans la cime. Et une seule fois, en fin d'après-midi, la voix mince d'un roitelet à couronne dorée — une note, comme une vérification rapide, puis plus rien.",
-  "sky_narrative": "La nuit qui s'ouvre sera à moitié voilée — environ 45 % de couverture nuageuse — ce qui laissera des fenêtres. La lune, croissant décroissant éclairé à 40 %, se couchera à 12 h 36 heure locale, libérant la seconde moitié de la nuit à l'obscurité. Saturne sera visible en soirée, à 29° de hauteur vers le sud-est ; Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon à l'heure de la carte du ciel.",
+  "summary": "Froid sec et vent calme sur la forêt enneigée — les mésanges ont tenu compagnie toute la journée.",
+  "body_md": "La journée a été la plus froide depuis un moment : un minimum de −13,6 °C avant l'aube, et le mercure qui n'a jamais vraiment décidé de remonter, s'attardant sous les −2 °C même à son meilleur. Le vent soufflait du nord, calme presque tout le temps, avec une rafale brève vers dix heures. La pression tient, le ciel a livré une lumière pâle aux alentours de midi — 36 000 lux au pic, assez pour faire briller les quinze centimètres de neige au sol. Aucune précipitation ici ; la station de repli à quatorze kilomètres confirme, elle aussi, un total nul — la station du Val s'était tue pendant sept heures en raison d'une panne d'alimentation nocturne, sa batterie ne tenant plus avant le soleil levé.\n\nTrois espèces seulement, et l'une d'elles dominait tout : 191 détections pour la mésange à tête noire (Poecile atricapillus), contre trois pour le pic chevelu (Dryobates villosus) et une seule pour le roitelet à couronne dorée (Regulus satrapa). La mésange a cet avantage sur le froid : elle cache des graines à l'automne et s'en souvient l'hiver, petit à petit, cache par cache. Le pic travaillait sans doute un arbre mort quelque part, à la recherche de larves nichées sous l'écorce. Le roitelet, minuscule, passe si vite qu'une seule détection suffisait à dire qu'il était là.",
+  "sky_narrative": "La lune, dernier croissant à 40 % d'illumination, se couchera à 12 h 36 heure locale — elle aura disparu bien avant la nuit profonde. Avec environ 45 % de couverture nuageuse, le ciel sera partiellement dégagé : Saturne, déjà bien placée au sud-est avec une altitude de près de 30°, sera la planète la plus accessible de la soirée.",
   "theme_tags": [
     "hiver",
     "froid",
     "oiseaux",
     "mésange",
-    "pic",
-    "roitelet",
     "neige",
-    "calme"
+    "silence"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -13.6,
       "temp_max_c": -2.2,
       "ecart_normale_c": -2.8,
-      "precipitations_mm": 0,
-      "neige_au_sol_cm": 15,
-      "vent": "calme, rafale max 25,2 km/h",
-      "pression_mb": 976,
-      "pression_tendance": "stable"
+      "snow_on_ground_cm": 15,
+      "precip_mm": 0,
+      "wind_qualifier": "calme",
+      "wind_direction": "du N",
+      "pression_tendance": "flat"
     },
     "bird_of_the_day": {
       "taxon_common": "Black-capped Chickadee",
       "taxon_scientific": "Poecile atricapillus",
-      "detections": 191,
+      "count": 191,
       "total_species": 3
     },
     "sky": {
-      "moon_phase": "Dernier croissant (40 %)",
+      "moon_phase": "Dernier croissant",
+      "moon_illumination_pct": 40,
       "moon_set_local": "12:36",
-      "cloud_cover_pct": 45,
-      "planets_visible": [
-        "Saturne (29° SE)"
+      "cloud_cover_night_pct": 45,
+      "notable_planets": [
+        "Saturne"
       ]
     }
   },
-  "fragment_quote_id": "jules-renard-histoires-naturelles-ver-luisant",
-  "fragment_translation_fr": null
+  "fragment_quote_id": "john-muir-my-6",
+  "fragment_translation_fr": "Lorsque nous essayons d'isoler quoi que ce soit, nous le trouvons attaché à tout le reste dans l'univers."
 }

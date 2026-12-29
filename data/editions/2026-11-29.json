@@ -1,46 +1,47 @@
 {
   "entry_date": "2026-11-29",
-  "generated_at": "2026-11-30T15:11:54.822Z",
+  "generated_at": "2026-12-29T01:37:32.183Z",
+  "resynthesized_at": "2026-12-29T01:37:32.183Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Gel léger et calme plat sur le Val — l'hiver s'installe sans bruit, avec 31 jours sans pluie.",
-  "body_md": "La journée a tenu dans un souffle. Le vent était si faible qu'on aurait pu dire qu'il n'y avait pas de vent du tout — trois virgule six kilomètres à la rafale maximale, vers treize heures, puis plus rien. La température a à peine franchi le zéro, montant jusqu'à un maigre degré neuf en après-midi avant de redescendre en territoire négatif dès la mi-journée passée. La lumière, elle, s'était retirée tôt : le pic d'ensoleillement à six mille cinq cents lux vers midi dit une chose simple — nous sommes au fond de novembre, et les jours ne gagnent pas encore.\n\nQuatre espèces seulement ont animé le Val, mais elles ont fait le travail. Les mésanges à tête noire ont dominé la matinée avec leur constance habituelle, fouillant l'écorce et les brindilles dans la forêt alentour. Les geais bleus se sont manifestés en milieu d'après-midi, bruyants et délibérés comme à leur ordinaire. Le pic mineur a lancé son cri bref en début d'après-midi, cherchant sans doute des larves dans un arbre mort quelque part dans le sous-bois. Et puis, vers quinze heures vingt, une bernache du Canada a traversé — une seule détection, une seule voix venue du ciel, indifférente à ce que pensait l'observateur en bas.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La lune gibbeuse décroissante se couchera peu après seize heures locales, laissant la nuit entière à l'obscurité. Saturne sera la planète la mieux placée, déjà à vingt-huit degrés de hauteur en début de soirée ; Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon et ne se montreront pas.",
+  "summary": "Journée calme et douce au seuil de décembre — quelques millimètres de précipitations, un vent presque absent, et les mésanges pour tenir compagnie.",
+  "body_md": "La station du Val s'est tue pendant quatorze heures, sa batterie à plat faute de soleil suffisant ; c'est une station météo de repli à quatorze kilomètres qui a mesuré 1,2 mm de précipitations ce jour-là. Le mercure a flirté avec le zéro — maximum de 1,9 °C, minimum de −0,5 °C —, soit près de neuf degrés au-dessus des normales de fin novembre. Le vent était un calme plat, rafale maximale de 3,6 km/h en début d'après-midi. Onze centimètres de neige recouvrent le sol, selon les relevés d'Environnement Canada pour la région.\n\nQuatre espèces seulement ont animé les micros aujourd'hui, et la mésange à tête noire dominait sans partage : soixante-quatre détections sur quatre-vingt-sept. Elle connaît l'hiver, la mésange — elle l'accueille sans protester, fourrageant dans l'écorce et les cônes avec la même application qu'en octobre. Le geai bleu a lancé ses cris rauques à quelques reprises ; le pic mineur a tambouriné dans un bois mort. Et puis, en fin de journée, une bernache du Canada — une seule détection, à peine audible. Elle passait, quelque part dans la grisaille, sans s'arrêter.",
+  "sky_narrative": "La lune gibbeuse décroissante se couchera à 12 h 02 (heure locale) demain après-midi, bien avant la nuit ; elle n'occupera donc pas le ciel nocturne, ce qui laissera l'obscurité entière aux étoiles si les nuages se dissipent. Saturne sera la planète la mieux placée, à 28° de hauteur vers le sud-est dès la tombée du jour ; Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon à la tombée de la nuit. L'activité géomagnétique sera faible, Kp prévu à 1,67 — bien en dessous du seuil d'aurore visible.",
   "theme_tags": [
     "hiver",
-    "silence",
-    "oiseaux-residents",
-    "gel",
-    "secheresse",
-    "calme"
+    "oiseaux",
+    "neige",
+    "calme",
+    "mésange",
+    "bernache"
   ],
   "highlights": {
     "weather": {
-      "temp_min_c": -0.5,
       "temp_max_c": 1.9,
+      "temp_min_c": -0.5,
       "ecart_normale_c": 8.6,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 31,
-      "vent": "calme plat",
+      "precipitations_jour_mm": 1.2,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "neige_au_sol_cm": 11,
+      "vent_qualificatif": "calme plat",
+      "rafale_max_kmh": 3.6,
       "pression_tendance": "up"
     },
     "bird_of_the_day": {
       "taxon_common": "Canada Goose",
       "taxon_scientific": "Branta canadensis",
       "count": 1,
+      "confidence": 0.5304402709007263,
       "observed_at": "2026-11-29T15:22:22-05:00"
     },
     "sky": {
       "moon_phase": "Lune gibbeuse décroissante",
       "moon_illumination_pct": 62,
       "moon_set_local": "12:02",
-      "planet_notable": [
-        "Saturne (visible, alt 28°)",
-        "Mercure (sous l'horizon)",
-        "Vénus (sous l'horizon)",
-        "Jupiter (sous l'horizon)"
-      ]
+      "planet_notable": "Saturne (alt +28°, az 124°)",
+      "kp_max": 1.67
     }
   },
-  "fragment_quote_id": "henry-david-thoreau-walden-3",
-  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je dis : que vos affaires se réduisent à deux ou trois, et non à cent ou à mille."
+  "fragment_quote_id": "john-burroughs-wake-robin-9",
+  "fragment_translation_fr": "Le pissenlit me dit quand guetter l'hirondelle, la dent-de-chien violette quand attendre la grive des bois ; et quand j'ai trouvé le trille en fleur, je sais que la saison est véritablement ouverte."
 }

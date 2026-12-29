@@ -46,6 +46,9 @@ const emptyQuote = entry === null ? await randomQuote() : null;
 const TZ = config.location.timezone;
 // Distance de la station de repli — affichée dès qu'une mesure ne vient pas du Val.
 const FALLBACK_KM = config.fallback.eccc_station_distance_km;
+// Nombre de tuiles météo réellement rendues — sert à compléter la dernière
+// ligne de la grille (cf. cellules muettes plus bas).
+const STAT_COUNT = 4 + (weather?.snow_on_ground_cm != null ? 1 : 0);
 function frenchDateLine(iso: string): { hier: string; ed: string } {
   const d = new Date(`${iso}T12:00:00Z`);
   const long = new Intl.DateTimeFormat('fr-CA', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' }).format(d);
@@ -511,7 +514,10 @@ const LUX_PEAK_PCT: number = LUX_PEAK_VALUE !== null ? Math.max(0, Math.min(100,
       <section class="blk rv" style="animation-delay:.44s">
         <div class="rubric">
           <h2>Météo</h2><span class="line"></span>
-          <span class="src"><a href={tempestUrl} target="_blank" rel="noopener">Station météo Tempest</a></span>
+          <span class="src">
+            <a href={tempestUrl} target="_blank" rel="noopener">Station météo Tempest</a>
+            {weather?.precip_source && weather.precip_source !== 'station' && <> · Environnement Canada</>}
+          </span>
         </div>
         <div class="stats">
           <div class="stat">
@@ -552,17 +558,17 @@ const LUX_PEAK_PCT: number = LUX_PEAK_VALUE !== null ? Math.max(0, Math.min(100,
             ) : (
               weather?.precip_day_mm == null && <div class="sub">station muette&nbsp;; relevé en attente</div>
             )}
-          </div>
-          {weather?.precip_source && weather.precip_source !== 'station' && (
-            <div class="stat">
-              <div class="k">Relevé de repli</div>
-              <div class="v"><small>{weather.precip_source.replace(/^eccc:/, '')}</small></div>
+            {/* La provenance appartient à la mesure, pas à une tuile voisine :
+                ce n'est pas une grandeur mesurée, c'est une précision sur une
+                grandeur mesurée. En faire une tuile ajoutait un cinquième
+                élément à une grille de quatre colonnes, et la ligne incomplète
+                laissait voir le fond du conteneur. */}
+            {weather?.precip_source && weather.precip_source !== 'station' && (
               <div class="sub">
-                mesure prise à {FALLBACK_KM}&nbsp;km, pas au Val
-                {weather.station_silent_hours ? ` — station muette ${weather.station_silent_hours}\u00a0h` : ''}
+                station de repli à {FALLBACK_KM}&nbsp;km{weather.station_silent_hours ? ` — station du Val muette ${weather.station_silent_hours}\u00a0h` : ''}
               </div>
-            </div>
-          )}
+            )}
+          </div>
           {weather?.snow_on_ground_cm != null && (
             <div class="stat">
               <div class="k">Neige au sol</div>
@@ -597,11 +603,11 @@ const LUX_PEAK_PCT: number = LUX_PEAK_VALUE !== null ? Math.max(0, Math.min(100,
             <div class="k">Dernier orage</div>
             {weather?.lightning.last_storm ? (
               <>
-                <div class="v">
-                  {weather.lightning.last_storm.count}&nbsp;<small>éclair{weather.lightning.last_storm.count === 1 ? '' : 's'}</small>
-                </div>
+                {/* La tuile demande « quand », pas « combien » : l'ancienneté
+                    est la donnée principale, le nombre d'éclairs la précise. */}
+                <div class="v">{stormAgeLabel(weather.lightning.last_storm.days_ago)}</div>
                 <div class="sub">
-                  {stormAgeLabel(weather.lightning.last_storm.days_ago)}{stormDistanceLabel(weather.lightning.last_storm.days_ago, weather.lightning.last_storm.avg_distance_km)}
+                  {weather.lightning.last_storm.count}&nbsp;éclair{weather.lightning.last_storm.count === 1 ? '' : 's'}{stormDistanceLabel(weather.lightning.last_storm.days_ago, weather.lightning.last_storm.avg_distance_km)}
                 </div>
               </>
             ) : weather?.lightning.count_total ? (
@@ -617,6 +623,10 @@ const LUX_PEAK_PCT: number = LUX_PEAK_VALUE !== null ? Math.max(0, Math.min(100,
               </>
             )}
           </div>
+          {/* Cellules muettes : `.stats` est une grille de 4 colonnes dont le
+              fond dessine les filets par les interstices. Une dernière ligne
+              incomplète laissait donc apparaître une plage de fond nue. */}
+          {Array.from({ length: (4 - (STAT_COUNT % 4)) % 4 }).map(() => <div class="stat" aria-hidden="true"></div>)}
         </div>
 
         <figure class="plate">

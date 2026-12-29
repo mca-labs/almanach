@@ -1,15 +1,18 @@
 {
   "entry_date": "2026-11-28",
-  "generated_at": "2026-11-29T13:11:48.144Z",
-  "title": "Deux voix pour tout l'hiver",
-  "summary": "Froid de saison, ciel blanc et vent mort — le Val tient le cap avec deux espèces pour tout témoins.",
-  "body_md": "La pression montait lentement depuis le matin, 2,6 millibars en trois heures, et le vent ne s'est jamais levé — rafale maximale de moins de quatre kilomètres à l'heure, à dix heures, puis plus rien. Le thermomètre a plafonné à 1,2 °C en milieu de journée avant de glisser sous zéro vers seize heures. La lumière, déjà courte à cette date, a tenu un pic d'à peine 3 230 lux au plus fort de la journée. Depuis trente jours, pas une goutte de pluie au Val — le sol est sec, l'air est sec, et ce silence hydrique a quelque chose d'absolu.\n\nDeux espèces, et pas une de plus. Les mésanges à tête noire ont dominé la matinée en rafales denses — vingt-cinq détections d'un coup à huit heures, puis un creux, puis elles sont revenues à onze heures avec les geais bleus. Ces derniers ont tenu bon jusqu'en fin d'après-midi, leur voix rauque et assurée tranchant sur le calme du sous-bois. Le geai bleu n'est pas un oiseau discret : il annonce, il insiste, il repart. En novembre, quand la forêt réduit son personnel au strict minimum, ce genre d'exubérance a presque valeur de luxe.",
-  "sky_narrative": "La lune gibbeuse, éclairée à 72 %, se couchera en début de soirée — vers 11 h 40, heure locale — laissant théoriquement la nuit à elle-même, mais une couverture nuageuse de 99 % fermera le ciel de bout en bout : ni Saturne, seule planète au-dessus de l'horizon en soirée avec une altitude de 27°, ni la moindre étoile ne seront visibles depuis le Val cette nuit.",
+  "generated_at": "2026-12-29T01:37:06.681Z",
+  "resynthesized_at": "2026-12-29T01:37:06.681Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": null,
+  "summary": "Journée grise et presque immobile, entre zéro et un degré, avec neuf centimètres de neige au sol et 6,5 mm de précipitations relevés à la station de repli.",
+  "body_md": "La pression remontait lentement ce matin — 2,6 mb en trois heures — mais le ciel n'en a rien laissé paraître. Les températures ont flotté autour de zéro toute la journée, le vent si calme qu'on ne pouvait pas lui donner de direction. La lumière a plafonné à 3 230 lux vers onze heures, l'équivalent d'un couloir bien éclairé, et elle est retombée avant seize heures. Le capteur du Val s'est tu pendant seize heures cette nuit-là, sa batterie à bout sans soleil pour la recharger ; les 6,5 mm de précipitations viennent d'une station météo de repli à quatorze kilomètres, et les neuf centimètres de neige au sol sont mesurés là-bas aussi — le Val ne les mesure pas.\n\nDeux espèces, quatre-vingt-quatorze détections : la journée se résumait à une mésange à tête noire et un geai bleu qui se partageaient le sous-bois. La mésange, Poecile atricapillus, tenait le premier rang avec cinquante et une détections — elle est faite pour ce froid, elle cache des graines depuis des semaines et les retrouve une à une. Le geai bleu, Cyanocitta cristata, lui répondait avec quarante-trois détections et cette voix qui porte même dans l'air épais de novembre. Les deux ensemble, et rien d'autre. C'est suffisant.",
+  "sky_narrative": "La nuit qui s'ouvre sera presque entièrement bouchée — couverture nuageuse à 99 % —, et la lune gibbeuse décroissante, éclairée à 72 %, se couchera dès 11 h 40 (heure locale) avant que l'obscurité complète s'installe ; Saturne sera la seule planète à tenir au-dessus de l'horizon en soirée, vers le sud-est, mais les nuages lui laisseront peu de chance.",
   "theme_tags": [
     "hiver",
-    "silence",
+    "neige",
     "oiseaux",
-    "secheresse",
+    "calme",
+    "couverture-nuageuse",
     "pression"
   ],
   "highlights": {
@@ -17,24 +20,29 @@
       "temp_min_c": -0.1,
       "temp_max_c": 1.2,
       "ecart_normale_c": 5.4,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 30,
+      "precipitations_jour_mm": 6.5,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "neige_au_sol_cm": 9,
+      "pression_mb": 954.9,
+      "pression_tendance": "up",
       "vent": "calme plat",
-      "pression_tendance": "hausse"
+      "station_du_val_muette_h": 16
     },
     "bird_of_the_day": {
       "taxon_common": "Blue Jay",
       "taxon_scientific": "Cyanocitta cristata",
       "count": 43,
-      "confidence": 0.9858842492103577
+      "confidence": 0.9858842492103577,
+      "observed_at": "2026-11-28T11:11:10-05:00"
     },
     "sky": {
+      "cloud_cover_night_pct": 99.33,
       "moon_phase": "Lune gibbeuse décroissante",
       "moon_illumination_pct": 72,
-      "cloud_cover_night_pct": 99,
-      "planete_notable": "Saturne (alt. 27°)"
+      "moon_set_local": "11:40",
+      "planete_notable": "Saturne (alt 27.7°)"
     }
   },
-  "fragment_quote_id": "henry-david-thoreau-walden-2",
-  "fragment_translation_fr": "La masse des hommes mène une vie de désespoir tranquille."
+  "fragment_quote_id": "henry-david-thoreau-walden-3",
+  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je dis : que vos affaires se réduisent à deux ou trois, et non à cent ou mille."
 }

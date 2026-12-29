@@ -1,16 +1,17 @@
 {
   "entry_date": "2026-10-07",
-  "generated_at": "2026-10-08T11:17:03.241Z",
-  "title": "Le passage des bruants",
-  "summary": "Journée froide et calme sous un ciel voilé, la pression en baisse — les bruants à gorge blanche tiennent la forêt.",
-  "body_md": "L'air n'a pas dépassé 9 °C de la matinée au soir, soit quatre degrés sous la normale, et le vent est resté si calme qu'on aurait pu entendre une feuille tomber entre deux rafales. Le baromètre glissait lentement vers le bas depuis le milieu du jour — rien de brutal, mais assez pour que la forêt semble peser sur elle-même, comme avant une décision. Depuis deux jours, pas une goutte de pluie ; la litière est sèche sous le couvert.\n\nOn a recensé dix-huit espèces en tout, mais la journée appartenait surtout aux bruants à gorge blanche. Plus de deux cents détections pour eux seuls : ils cherchaient dans les broussailles, grattaient le sol feuille après feuille, leur sifflement doux et traînant posé partout comme une nappe sonore. Les bruants hudsoniens étaient là aussi, signe que la migration descend déjà de plus loin au nord. Les geais bleus lançaient leurs cris par-dessus tout cela, et les bernaches passaient en grand bruit d'ailes et de voix — une journée de transit, au fond, où chacun semblait avoir une direction sauf l'observateur.",
-  "sky_narrative": "La nuit s'ouvrira avec deux tiers du ciel couverts et un mince croissant de lune — à peine 7 % illuminé — qui se couchera avant 17 h, heure locale, laissant l'obscurité presque entière. Dans cette fenêtre, une activité géomagnétique notable est attendue : un indice Kp maximal de 5,67 est prévu vers la fin de la nuit, ce qui pourrait produire des aurores boréales visibles à cette latitude ; la couverture nuageuse partielle ménagera peut-être quelques trouées pour les guetter vers le nord.",
-  "sky_date": "2026-10-08",
+  "generated_at": "2026-12-29T01:27:10.522Z",
+  "resynthesized_at": "2026-12-29T01:27:10.522Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": null,
+  "summary": "Journée froide et pluvieuse sur le Val — le passage des bruants tient bon malgré le fond d'air hivernal.",
+  "body_md": "La pression a continué de glisser vers le bas toute la journée, calme de vent, ciel bas. Il est tombé 6,4 mm selon la station de repli à quatorze kilomètres — la station du Val s'est tue pendant vingt heures, sa batterie épuisée avant que le soleil ne la relève. Les températures n'ont guère dépassé 9 °C, soit près de quatre degrés et demi sous la normale : un air qui sentait déjà novembre, dense et humide, posé sur les épinettes.\n\nMalgré cela, les bruants à gorge blanche ont dominé la journée avec fracas — 236 détections, l'espèce la plus entendue de loin. Leur sifflement traînant, ce refrain que l'on reconnaît avant même de l'identifier, montait par vagues du sous-bois dès l'aube. Les juncos ardoisés les accompagnaient fidèlement, les mésanges à tête noire tenaient leur propre registre dans les branches basses. Et parmi tout ce monde en transit, une bernache du Canada criait quelque part au-dessus de la vallée — ce son qui ne demande rien, qui traverse.",
+  "sky_narrative": "La nuit qui s'ouvre sera voilée aux deux tiers — une couverture nuageuse de près de 67 % — mais un événement mérite qu'on guette le nord dans les éclaircies : une activité aurorale est attendue, avec un indice Kp maximal de 5,67 prévu vers 5 h du matin, heure locale. La lune, un mince croissant à 7 % d'illumination, se couchera peu après 17 h, heure locale, et ne gênera pas l'observation ; ce sont les nuages seuls qui décideront de ce qu'on verra.",
   "theme_tags": [
     "migration",
     "bruants",
-    "automne",
     "froid",
+    "pluie",
     "aurore"
   ],
   "highlights": {
@@ -18,29 +19,31 @@
       "temp_min_c": 7.7,
       "temp_max_c": 9.3,
       "ecart_normale_c": -4.4,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 2,
-      "pression_tendance": "down",
+      "precipitations_mm": 6.4,
+      "precipitations_source": "Station de repli à 14 km (ECCC : CHARLEVOIX MRC) — station du Val muette 20 h",
       "pression_mb": 959.8,
-      "vent_qualificatif": "calme"
+      "pression_tendance": "en baisse",
+      "vent": "calme, rafales max 11 km/h du SE"
     },
     "bird_of_the_day": {
       "taxon_common": "White-throated Sparrow",
       "taxon_scientific": "Zonotrichia albicollis",
       "count": 236,
-      "confidence": 0.9806
+      "confidence": 0.9806,
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261007-160048.flac"
     },
     "sky": {
       "for_date": "2026-10-08",
       "moon_phase": "Dernier croissant",
       "moon_illumination_pct": 7,
-      "cloud_cover_night_pct": 67,
+      "moon_set_utc": "2026-10-08T21:07:33Z",
       "aurora": {
         "kp_max": 5.67,
         "notable": true
-      }
+      },
+      "cloud_cover_night_pct": 67
     }
   },
   "fragment_quote_id": "john-burroughs-wake-robin-9",
-  "fragment_translation_fr": "Le pissenlit me dit quand guetter l'hirondelle, la dent-de-chien quand attendre la grive des bois, et lorsque j'ai trouvé le trille en fleur, je sais que la saison est bel et bien commencée."
+  "fragment_translation_fr": "Le pissenlit me dit quand guetter l'hirondelle, la dent-de-chien quand attendre la grive des bois ; et quand j'ai trouvé la trille en fleur, je sais que la saison est bien commencée."
 }

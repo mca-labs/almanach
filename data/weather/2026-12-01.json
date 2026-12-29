@@ -123,8 +123,8 @@
   "precip_note": "Station du Val muette 7 h ce jour-là ; mesure relevée à 14 km.",
   "snow_on_ground_cm": 15,
   "snow_source": "eccc:CHARLEVOIX (MRC)",
-  "precip_week_total_mm": null,
-  "precip_days_since": null,
+  "precip_week_total_mm": 48.4,
+  "precip_days_since": 1,
   "records": {
     "precip": {
       "rank": 17,

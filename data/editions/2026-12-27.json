@@ -1,56 +1,41 @@
 {
   "entry_date": "2026-12-27",
-  "generated_at": "2026-12-29T01:11:50.556Z",
-  "resynthesized_from": "Journée sèche et presque immobile sous un ciel d'hiver, avec 10 degrés de douceur au-dessus des normales.",
-  "resynthesized_at": "2026-12-29T01:11:50.556Z",
+  "generated_at": "2026-12-29T01:47:45.580Z",
+  "resynthesized_at": "2026-12-29T01:47:45.580Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Calme plat sur le Val, baromètre en hausse et températures de part et d'autre du zéro — une journée de décembre suspendue entre gel et dégel.",
-  "body_md": "La pression montait lentement depuis le matin, et le vent ne s'est presque pas senti : rafale maximale à neuf kilomètres à l'heure en milieu de journée, puis plus rien. Le thermomètre a frôlé les deux degrés en début d'après-midi avant de redescendre sous le point de congélation à la tombée du soir. Pas de précipitations au Val — le relevé vient d'une station à quatorze kilomètres — mais les 130,1 mm tombés sur la semaine ont saturé le sol, et la forêt garde encore cette lourdeur tranquille des lendemains de grand mouillé.\n\nLa mésange à tête noire a dominé la journée de bout en bout, 635 détections entre l'aube et le début d'après-midi. Dans ce cortège familier, deux passages de grand corbeau ont tranchét autrement : la voix grave et roulée de Corvus corax ne ressemble à rien d'autre ici en hiver. Le pic mineur a pointé quelques fois, cherchant sous l'écorce ce que la saison lui laisse, et un bruant hudsonien isolé a complété la liste. Quatre espèces pour une journée de fin décembre — l'essentiel, sans manque.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La lune gibbeuse décroissante, éclairée à 77 %, se couchera en début d'après-midi avant que l'obscurité s'installe vraiment — les heures creuses de la nuit seront donc relativement sombres. Avec une couverture nuageuse autour de 52 %, le ciel sera partiellement voilé : Saturne, bien placée au sud à 41 degrés de hauteur, aura ses chances dans les éclaircies, tandis que Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon à la tombée du soir.",
+  "summary": "Le froid est revenu sur le Val après le dégel des derniers jours — calme plat, pression qui remonte, hiver qui reprend ses droits.",
+  "body_md": "La journée s'est installée dans une douceur trompeuse : le thermomètre a flirté avec le zéro en matinée, montant jusqu'à 2,2 °C avant de replonger sous la barre dès le milieu de l'après-midi. Dix degrés au-dessus de la normale pour la date — un écart qui rend le paysage de décembre difficile à lire. Le vent n'existait presque pas, les rafales les plus fortes n'ont pas dépassé 9 km/h, et la pression remontait lentement depuis le matin. La station du Val s'est tue pendant dix heures cette nuit-là, batterie à plat ; c'est une station météo de repli à quatorze kilomètres qui a confirmé l'absence de précipitations. Les 130 mm tombés en sept jours semblent appartenir à une autre semaine.\n\nQuatre espèces seulement ont fait entendre leur voix aujourd'hui, et l'une d'elles a retenu l'attention. Deux grands corbeaux ont traversé l'après-midi de leurs cris rauques — deux passages brefs, inscrits dans les données comme une parenthèse. Corvus corax est un oiseau des longues distances et des hivers francs ; il prospère dans le froid, parcourt de grands territoires à la recherche de carcasses et de tout ce que la forêt laisse traîner. Le reste de la journée appartenait aux mésanges à tête noire — 635 détections, une présence presque continue de l'aube à la mi-journée — et à quelques coups de bec d'un pic mineur dans un arbre mort. Un bruant hudsonien a complété le tableau, seul représentant des passereaux de terrain.",
+  "sky_narrative": "La nuit qui s'ouvre sera à moitié voilée — environ la moitié du ciel sous les nuages. La lune gibbeuse décroissante, éclairée à 77 %, se couchera à 10 h 24 heure locale demain matin, ce qui laissera les heures d'avant minuit sous son éclairage diffus ; Saturne, lui, sera bien placé vers le sud à 41 degrés de hauteur et restera la planète la plus accessible si une éclaircie se présente.",
   "theme_tags": [
     "hiver",
-    "calme",
+    "douceur",
     "oiseaux",
-    "pression-en-hausse",
-    "degel"
+    "corvides",
+    "calme"
   ],
   "highlights": {
     "weather": {
-      "temp_min_c": -4.5,
       "temp_max_c": 2.2,
+      "temp_min_c": -4.5,
       "ecart_normale_c": 10.1,
-      "precipitations_jour_mm": 0,
-      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
-      "precipitations_7j_total_mm": 130.1,
-      "jours_depuis_dernieres_precipitations": 2,
-      "pression_mb": 982.7,
-      "pression_tendance": "up",
-      "vent_qualificatif": "calme plat",
-      "rafale_max_kmh": 9
+      "precipitations_mm": 0,
+      "precipitations_source": "Station météo de repli à 14 km (station du Val muette 10 h)",
+      "vent": "calme plat",
+      "pression_tendance": "hausse"
     },
     "bird_of_the_day": {
-      "taxon_common": "Common Raven",
+      "taxon_common": "Grand Corbeau",
       "taxon_scientific": "Corvus corax",
       "count": 2,
-      "observed_at": "2026-12-27T10:58:25-05:00",
-      "confidence": 0.7552357912063599
+      "confidence": 0.755
     },
     "sky": {
-      "for_date": "2026-12-28",
-      "moon_phase": "Lune gibbeuse décroissante",
-      "moon_illumination_pct": 77,
-      "moon_set": "2026-12-28T15:24:22.416Z",
-      "cloud_cover_night_pct": 52,
-      "saturn_alt_deg": 41,
-      "notable_planets_below_horizon": [
-        "Mercure",
-        "Vénus",
-        "Mars",
-        "Jupiter"
-      ]
+      "lune": "Gibbeuse décroissante, 77 % éclairée, coucher à 10 h 24 (heure locale)",
+      "couverture_nuageuse_nuit_pct": 52,
+      "planete_notable": "Saturne — altitude 41°, au sud"
     }
   },
-  "fragment_quote_id": "marie-victorin-croquis-laurentiens-corneilles",
-  "fragment_translation_fr": null
+  "fragment_quote_id": "john-muir-my-6",
+  "fragment_translation_fr": "Quand on essaie d'isoler quelque chose en particulier, on le trouve accroché à tout le reste de l'univers."
 }

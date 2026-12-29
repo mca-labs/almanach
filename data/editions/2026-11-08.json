@@ -1,44 +1,44 @@
 {
   "entry_date": "2026-11-08",
-  "generated_at": "2026-11-09T12:44:42.206Z",
-  "title": "Geais et bruants par grand calme",
-  "summary": "Froid sec et vent nul sur le Val — novembre s'installe sans fracas, et les oiseaux hivernants tiennent la forêt à eux seuls.",
-  "body_md": "Depuis dix jours, pas une goutte. L'air ce dimanche était presque immobile — rafale maximale à peine perceptible en début d'après-midi — et le thermomètre a tenu entre 1,8 et 2,1 degrés, à peine sous la normale de saison. La pression, basse et sans tendance lisible, posait sur la vallée une sorte de calme épais, ni menaçant ni prometteur. Le pic de lumière, à 13 h, n'atteignait que 22 000 lux : un soleil d'automne qui rase plutôt qu'il n'éclaire.\n\nDans ce silence, les geais bleus ont dominé la journée comme s'ils en avaient reçu mandat — 225 détections sur 361, un quorum que rien ne contestait. Les mésanges à tête noire tenaient leur rang derrière eux, fidèles. Mais l'oiseau du jour, entendu dès tôt le matin, était le bruant hudsonien : venu du nord pour l'hiver, il hiverne ici en troupes légères, fouillant les tiges sèches à la recherche de graines oubliées. Un roitelet à couronne dorée a paru une fois, en fin de matinée — une seule détection, le genre de présence qui ne s'annonce pas.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit qui s'ouvre sera presque sans lune : nouvelle lune ce soir, le croissant se couchera avant 21 h (heure locale), laissant le ciel entier à l'obscurité. Saturne sera la planète la plus accessible, à une altitude convenable dans le secteur est-sud-est ; avec seulement 34 % de couverture nuageuse prévue, les trouées seront nombreuses et les étoiles d'automne traverseront la forêt sans rival lumineux pour les effacer.",
+  "generated_at": "2026-12-29T01:31:09.003Z",
+  "resynthesized_at": "2026-12-29T01:31:09.003Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": null,
+  "summary": "Journée froide et presque immobile, entre zéro et deux degrés, avec 4 mm de précipitations relevés à la station de repli — les geais et les bruants donnent le ton de novembre.",
+  "body_md": "La station du Val s'est tue pendant vingt-deux heures, sa batterie épuisée avant le soleil : c'est une station météo de repli située à quatorze kilomètres qui a mesuré les 4 mm tombés dans la journée. Ici, l'air était calme plat — une rafale de 3,6 km/h en tout et pour tout, vers 13 h — et le thermomètre n'a quasiment pas bougé, coincé entre 1,8 et 2,1 degrés sous un ciel qui laissait passer juste assez de lumière pour que le pic de lux atteigne 22 000 lux à la même heure. Novembre avance à sa manière : sans éclat, les bords arrondis par le froid mou.\n\nLe geai bleu a dominé la journée de très loin — 225 détections sur 361 — mais c'est le bruant hudsonien qui mérite qu'on s'arrête. Trente et une fois noté entre 7 h et la mi-journée, il vient de loin au nord, où il a niché tout l'été dans les épinettes et les tourbières de la taïga ; à cette date, sa présence ici signale que la migration d'automne est encore en cours, même discrète. La mésange à tête noire et le junco ardoisé ont tenu leurs postes tout au long du jour. Les becs-croisés à ailes blanches ont lancé leurs cris en vol — six passages — sans s'attarder, fidèles à leur habitude de ne jamais rester quand les cônes ne les retiennent pas.",
+  "sky_narrative": "La nouvelle lune se lèvera et se couchera presque avec le soleil, laissant le ciel de nuit sans aucun éclairage lunaire ; avec seulement 34 % de couverture nuageuse prévue, Saturne sera visible dans le secteur est, et les étoiles d'automne se détacheront franchement dans les éclaircies.",
   "theme_tags": [
-    "hiver",
-    "oiseaux",
-    "calme",
-    "secheresse",
+    "novembre",
+    "migration",
+    "froid",
+    "geai-bleu",
+    "bruant-hudsonien",
+    "station-de-repli",
     "nouvelle-lune"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": 1.8,
       "temp_max_c": 2.1,
-      "ecart_normale_c": 0.2,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 10,
+      "precip_mm": 4,
+      "precip_source": "station de repli à 14 km (station du Val muette 22 h)",
       "vent": "calme plat",
-      "pression": "basse"
+      "pression_mb": 957.5
     },
     "bird_of_the_day": {
       "taxon_common": "American Tree Sparrow",
       "taxon_scientific": "Spizelloides arborea",
       "count": 31,
-      "confidence": 0.978,
-      "observed_at": "2026-11-08T07:53:47-05:00"
+      "confidence": 0.978
     },
     "sky": {
-      "for_date": "2026-11-09",
       "moon_phase": "Nouvelle lune",
-      "moon_illumination_pct": 0.19,
       "cloud_cover_pct": 34,
       "planetes_notables": [
-        "Saturne"
+        "Saturne (alt +18°)"
       ]
     }
   },
-  "fragment_quote_id": "john-burroughs-wake-robin-10",
-  "fragment_translation_fr": "C'est cette période qui marque le retour des oiseaux — une ou deux espèces plus rustiques ou semi-apprivoisées, comme le bruant chanteur et le merle bleu, arrivent généralement en mars, tandis que les oiseaux des bois plus rares et plus brillants ferment la procession en juin."
+  "fragment_quote_id": "jules-renard-histoires-naturelles-ver-luisant",
+  "fragment_translation_fr": null
 }

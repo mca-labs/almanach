@@ -1,27 +1,28 @@
 {
   "entry_date": "2026-12-05",
-  "generated_at": "2026-12-29T01:16:51.233Z",
-  "resynthesized_from": "Journée froide et presque sans vent au Val — le mercure a à peine effleuré le point de congélation en fin d'après-midi.",
-  "resynthesized_at": "2026-12-29T01:16:51.233Z",
+  "generated_at": "2026-12-29T01:39:15.189Z",
+  "resynthesized_at": "2026-12-29T01:39:15.189Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Le thermomètre flirte avec le zéro sous un ciel qui se referme — un samedi de début décembre qui ressemble davantage à un soir d'automne attardé qu'à l'hiver qui vient.",
-  "body_md": "La pression montait lentement en fin de journée, mais la matinée avait été douce pour la saison — 0,7 °C au plus chaud, avec un écart de presque neuf degrés au-dessus de la normale. Le vent ne soufflait presque pas, calme plat d'une journée à mi-chemin entre deux saisons. Les 3,7 mm relevés à quatorze kilomètres ont atterri sur 17 cm de neige au sol, sans qu'on puisse dire sous quelle forme ils sont tombés ici.\n\nTrois espèces seulement se sont fait entendre aujourd'hui — le geai bleu, le pic mineur, le pic chevelu. Le geai bleu dominait tout, quarante-six détections sur cinquante-cinq, bruyant et remuant comme à son habitude même en décembre. Le pic mineur, lui, s'est montré peu après neuf heures : il sonde le bois mort à coups mesurés, cherchant sous l'écorce les larves que le froid immobilise mais ne détruit pas. C'est un travail de patience, et l'hiver ne l'en détourne jamais.",
-  "sky_narrative": "Ce soir, c'est le coucher du soleil le plus hâtif de l'année — 15 h 51 — un rendez-vous d'almanach qui marque le tournant de l'obscurité avant même le solstice. La lune, dernier croissant à peine éclairé (8 % de surface illuminée), se couchera peu avant 14 h, laissant la nuit entière sans elle. Saturne sera visible au sud-est, à bonne hauteur, pendant que Mercure, Vénus, Mars et Jupiter resteront sous l'horizon. La couverture nuageuse s'annonce partielle, aux alentours de 44 %, laissant des fenêtres sur un ciel sombre.",
+  "summary": "Un samedi doux et calme pour décembre — le mercure frôle le zéro sous un ciel d'hiver pâle, et les pics tiennent compagnie au geai.",
+  "body_md": "La journée s'est ouverte dans le froid ordinaire de décembre, moins quatre au plus bas, puis une lente remontée vers le zéro — huit degrés au-dessus de la normale, ce qui est beaucoup pour ce coin du calendrier. Le vent était presque inexistant, quelques rafales légères en après-midi, rien pour balayer la neige. La station du Val s'est tue pendant seize heures, sa batterie à plat dès la nuit venue ; c'est une station météo de repli à quatorze kilomètres qui a mesuré les précipitations — 3,7 mm pour la journée. La pression remontait doucement en fin d'après-midi, signe que le temps se stabilisait.\n\nTrois espèces seulement, et pourtant la matinée n'a pas manqué de vie. Les geais bleus dominaient, bruyants et présents, tandis que deux pics travaillaient dans le sous-bois. Le pic mineur cherchait ses larves sous l'écorce avec cette régularité têtue qui lui est propre, coups secs et brefs, méthodiques. Le pic chevelu faisait de même, mais plus fort, plus profond dans le bois mort. Ces deux-là passent l'hiver ici sans hésiter — pour eux, décembre n'est qu'une saison de travail de plus.",
+  "sky_narrative": "Ce soir marque le coucher du soleil le plus hâtif de l'année : à 15 h 51, le soleil disparaîtra à l'horizon — c'est le moment le plus court entre midi et la nuit, avant que les journées recommencent, imperceptiblement, à s'allonger. La nuit sera partiellement couverte, aux alentours de 44 % de nuages, ce qui laissera des éclaircies ; le croissant de lune déclinant — illuminé à peine 8 % — se couchera en soirée et ne gênera pas l'obscurité. Saturne sera visible en début de nuit, bien posé à 31 degrés au-dessus de l'horizon.",
   "theme_tags": [
     "hiver",
     "pics",
-    "douceur-anomale",
-    "coucher-precoce",
-    "calme"
+    "neige",
+    "douceur",
+    "geai",
+    "station-de-repli",
+    "coucher-precoce"
   ],
   "highlights": {
     "weather": {
-      "temp_max_c": 0.7,
       "temp_min_c": -3.9,
+      "temp_max_c": 0.7,
       "ecart_normale_c": 8.7,
       "precipitations_mm": 3.7,
-      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "precipitations_source": "Station de repli ECCC (Charlevoix MRC), à 14 km — station du Val muette 16 h",
       "neige_au_sol_cm": 17,
       "vent": "calme plat",
       "pression_tendance": "hausse"
@@ -29,20 +30,20 @@
     "bird_of_the_day": {
       "taxon_common": "Downy Woodpecker",
       "taxon_scientific": "Dryobates pubescens",
+      "nom_fr": "Pic mineur",
+      "detections": 5,
       "observed_at": "2026-12-05T09:51:31-05:00",
-      "count": 5
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261205-145125.flac"
     },
     "sky": {
-      "moon_phase": "Dernier croissant",
-      "moon_illumination_pct": 7.5,
-      "moon_set": "2026-12-06T18:55:35.775Z",
-      "sun_extreme": "Coucher du soleil le plus hâtif de l'année (15 h 51)",
-      "cloud_cover_night_pct": 43.6,
-      "planets_visible": [
-        "Saturne"
-      ]
+      "for_date": "2026-12-06",
+      "phase_lune": "Dernier croissant",
+      "illumination_pct": 7.5,
+      "couverture_nuageuse_pct": 44,
+      "evenement_notable": "Coucher du soleil le plus hâtif de l'année (15 h 51)",
+      "planete_visible": "Saturne (alt. 31°)"
     }
   },
-  "fragment_quote_id": "john-muir-my-6",
-  "fragment_translation_fr": "Quand on essaie d'isoler quelque chose en particulier, on le trouve relié à tout le reste de l'univers."
+  "fragment_quote_id": "jules-renard-histoires-naturelles-ver-luisant",
+  "fragment_translation_fr": null
 }

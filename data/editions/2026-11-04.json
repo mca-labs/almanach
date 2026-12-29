@@ -1,36 +1,42 @@
 {
   "entry_date": "2026-11-04",
-  "generated_at": "2026-11-05T12:09:01.859Z",
+  "generated_at": "2026-12-29T01:29:37.262Z",
+  "resynthesized_at": "2026-12-29T01:29:37.262Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Début novembre sec et calme au Val — sept espèces fidèles au poste, menées par le geai bleu.",
-  "body_md": "Six jours sans pluie, et l'air porte cette sécheresse légère propre à l'arrière-automne : pas de gel mentionné, pas de vent noté, juste le silence d'une forêt qui s'est dépouillée et attend. L'activité s'est concentrée en deux poussées — une brève à l'aube, une longue entre neuf heures et midi — puis s'est tue l'après-midi comme si la lumière déclinante avait tiré un rideau. Sept espèces, pas une de plus : c'est la liste d'hiver qui s'installe, celle des sédentaires.\n\nLe junco ardoisé dominait en nombre, ses petits cliquetis répandus partout dans les broussailles, mais c'est le geai bleu qui a imposé sa présence. Bruyant, imprévisible, il sait aussi se taire — et quand il se tait, on le remarque autant que quand il crie. Le pic mineur et le pic chevelu travaillaient l'écorce chacun de leur côté, méthodiques, indifférents au calendrier. La mésange à tête noire et le bruant à gorge blanche complétaient ce cercle restreint de fidèles. Une forêt de novembre avec exactement les oiseaux qu'il lui faut.",
-  "sky_narrative": "La nuit qui vient s'ouvre sur un ciel à moitié voilé — environ 55 % de couverture nuageuse, assez pour brouiller les étoiles sans les effacer tout à fait. Un croissant déclinant se lèvera peu après 2 h 30 heure locale et se couchera vers 14 h 30, si bien que les premières heures de la nuit seront les plus sombres. Saturne sera la planète la mieux placée, encore perchée à l'est en début de soirée ; Vénus, Jupiter et Mars seront déjà sous l'horizon à ce moment-là.",
+  "summary": "Un mercredi de novembre sous la pluie — les résidents du Val tenaient le coup, menés par un geai bleu sonore.",
+  "body_md": "La station du Val s'est tue toute la journée, sa batterie à plat faute de soleil ; c'est une station météo de repli à quatorze kilomètres qui a mesuré les 10,6 mm tombés sur la région. Ce chiffre se situe au deuxième rang des 4 novembre les plus arrosés depuis 1998, derrière les 16,7 mm de 2010 — pas un record, mais une journée qui s'en souvient. La température, elle aussi empruntée à la même station, aurait atteint 12,7 °C : là encore le deuxième rang en vingt-huit ans, sans toucher au 13,7 °C de 2022. Novembre qui hésite, bref, entre sa douceur et ses devoirs.\n\nSept espèces seulement ont fait entendre leur voix, et l'un d'eux dominait sans discussion : le geai bleu a cumulé 65 détections, loin devant les autres. Le junco ardoisé a tenu sa place, fidèle à sa réputation de passereau de novembre — il représentait à lui seul la moitié des 270 détections du jour. Le pic mineur cherchait par intervalles, le mésange à tête noire et le bruant à gorge blanche complétaient la garde. Le grand corbeau est passé une poignée de fois, grave, indifférent à la pluie. Ces espèces-là ne migrent pas plus loin ; elles vont rester.",
+  "sky_narrative": "Le croissant de lune déclinant — éclairé à 17 % — se couchera peu avant 14 h 30 (heure locale), laissant la nuit entièrement libre avant l'aube. Mais la moitié du ciel sera couverte, environ 55 % de nuages selon les prévisions ; Saturne, posée à 16° de hauteur vers le sud-est en début de soirée, sera la seule planète à portée du regard si une éclaircie s'ouvre — Vénus, Mars et Jupiter demeurent sous l'horizon cette nuit-là.",
   "theme_tags": [
+    "pluie",
+    "novembre",
+    "résidents",
     "oiseaux",
-    "automne",
-    "sédentaires",
-    "silence",
-    "sécheresse"
+    "station-repli"
   ],
   "highlights": {
     "weather": {
-      "note": "Sixième jour sans pluie ; aucune donnée de température ni de vent disponible."
+      "precip_mm": 10.6,
+      "source": "station de repli à 14 km (station du Val muette 24 h)",
+      "temp_max_c": 12.7,
+      "note": "Rang 2/20 pour les précipitations (record : 16,7 mm en 2010) ; rang 2/28 pour la température max (record : 13,7 °C en 2022)"
     },
     "bird_of_the_day": {
       "taxon_common": "Blue Jay",
       "taxon_scientific": "Cyanocitta cristata",
       "count": 65,
-      "max_confidence": 0.9904807209968567
+      "confidence": 0.99
     },
     "sky": {
       "moon_phase": "Dernier croissant",
       "moon_illumination_pct": 17,
+      "moon_set_local": "14h30",
       "cloud_cover_pct": 55,
       "notable_planets": [
-        "Saturne"
+        "Saturne (alt. 16°, visible en début de soirée)"
       ]
     }
   },
-  "fragment_quote_id": "john-burroughs-wake-robin-9",
-  "fragment_translation_fr": "Le pissenlit me dit quand guetter l'hirondelle, la violette fausse-dent quand attendre la grive des bois ; et lorsque j'ai trouvé le trille en fleur, je sais que la saison est bien commencée."
+  "fragment_quote_id": "marie-victorin-croquis-laurentiens-corneilles",
+  "fragment_translation_fr": null
 }

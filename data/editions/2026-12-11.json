@@ -1,22 +1,20 @@
 {
   "entry_date": "2026-12-11",
-  "generated_at": "2026-12-29T01:05:55.353Z",
-  "resynthesized_from": "Journée sèche et presque sans vent, entre -5 et 0 °C — le froid de décembre s'installe tranquillement sur le Val.",
-  "resynthesized_at": "2026-12-29T01:05:55.353Z",
+  "generated_at": "2026-12-29T01:40:55.539Z",
+  "resynthesized_at": "2026-12-29T01:40:55.540Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
-  "title": null,
-  "summary": "Journée calme et sèche sous un froid modéré — le Val hiverne dans le silence.",
-  "body_md": "La pression montait doucement depuis le matin, et le vent ne s'est pas vraiment présenté — les rafales n'ont pas dépassé sept kilomètres à l'heure, à l'heure de pointe. Sous ce calme, le froid s'est tenu entre moins cinq et zéro, plus doux que la normale de près de quatre degrés. Dix-huit centimètres de neige au sol, relevés à quatorze kilomètres du Val, posaient un fond blanc sur tout ce que la lumière du midi — brève et oblique — parvenait à atteindre avant de s'éteindre à quinze heures.\n\nLes quatre espèces du jour ont fourni l'essentiel de l'animation. La mésange à tête noire, Poecile atricapillus, a dominé la journée sans partage, avec deux cents détections concentrées surtout en matinée — ce pic d'activité tôt dans la journée est typique : elles explorent méthodiquement les branches et les écorces pour retrouver les cachettes où elles ont mis les graines en réserve. Deux pics ont complété le tableau : le pic mineur, Dryobates pubescens, et le pic chevelu, Dryobates villosus, ce dernier entendu en après-midi avec une belle assurance. Entre les deux, quelques geais bleus, Cyanocitta cristata, ont lancé leurs appels brefs, puis le silence est revenu.",
-  "sky_narrative": "La nuit qui s'ouvre sera dégagée presque partout — dix-huit pour cent de couverture nuageuse seulement —, et le premier croissant de Lune, éclairé à neuf pour cent, se couchera peu après minuit, laissant le ciel profond et libre. Les Géminides approchent de leur pic, prévu dans deux jours : avec un taux potentiel de cent cinquante filantes à l'heure et cette obscurité, les premières traînées brillantes seront déjà bien visibles cette nuit, rayonnant depuis la constellation des Gémeaux.",
+  "title": "Calme plat, dix-huit centimètres de neige",
+  "summary": "Froid sec et vent quasi absent sur le Val — une journée d'hiver posée, sans excès.",
+  "body_md": "La station du Val s'est tue pendant neuf heures cette nuit : sa batterie n'a pas tenu dans le froid, et c'est une station de repli à quatorze kilomètres qui a fourni le relevé de précipitations. Zéro millimètre — rien n'est tombé, quatre jours de suite déjà. Le mercure n'a pas dépassé 0,1 °C, avec une moyenne autour de −2 °C, soit presque quatre degrés au-dessus de la normale pour ce jour de décembre. Le vent était un calme plat toute la journée, la rafale maximale à peine perceptible en matinée. Dix-huit centimètres de neige au sol, relevés à la station régionale : la forêt porte encore le manteau de la semaine passée.\n\nQuatre espèces seulement, et deux cents détections sur les deux cent treize viennent d'une seule : la mésange à tête noire, Poecile atricapillus, qui a tenu le haut du jour de l'aube jusqu'au milieu de l'après-midi. Les deux pics — le mineur, Dryobates pubescens, et le chevelu, Dryobates villosus — ont répondu chacun à leur tour, le chevelu encore entendu en fin d'après-midi, cherchant sous les écorces les larves que le gel a figées là depuis des semaines. Le geai bleu, Cyanocitta cristata, a lancé ses cinq cris stridents quelque part entre midi et treize heures, puis s'est tu. C'est tout — un hiver qui se tient.",
+  "sky_narrative": "La nuit qui s'ouvre sera dégagée aux neuf dixièmes : la couverture nuageuse annoncée ne dépasse pas 19 %, et le premier croissant de Lune — à peine 9 % illuminé — se couchera peu après 19 h, heure locale, laissant le ciel presque entièrement noir. C'est dans ce contexte que les Géminides approchent de leur pic, prévu dans deux jours : avec un radiant haut dans la nuit et une Lune absente, cette nuit sera l'une des meilleures pour guetter les premières filantes de la pluie d'étoiles — jusqu'à 150 par heure sont attendues au maximum le 14 décembre. Saturne sera visible dans la soirée, perché à plus de 34° au-dessus de l'horizon.",
   "theme_tags": [
     "hiver",
-    "silence",
-    "oiseaux",
     "froid",
-    "pic",
-    "mésange",
-    "ciel-dégagé",
-    "géminides"
+    "neige",
+    "oiseaux",
+    "calme",
+    "géminides",
+    "ciel"
   ],
   "highlights": {
     "weather": {
@@ -24,26 +22,38 @@
       "temp_max_c": 0.1,
       "ecart_normale_c": 3.8,
       "precipitations_jour_mm": 0,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "station_du_val_muette_h": 9,
+      "station_repli_distance_km": 14,
       "neige_au_sol_cm": 18,
-      "vent": "calme plat",
-      "pression_tendance": "hausse"
+      "vent_qualificatif": "calme plat",
+      "pression_tendance": "up",
+      "jours_depuis_dernieres_precipitations": 4
     },
     "bird_of_the_day": {
       "taxon_common": "Hairy Woodpecker",
       "taxon_scientific": "Dryobates villosus",
       "count": 3,
+      "confidence": 0.96271812915802,
       "observed_at": "2026-12-11T14:03:31-05:00"
     },
     "sky": {
       "for_date": "2026-12-12",
       "moon_phase": "Premier croissant",
-      "moon_illumination_pct": 9,
-      "moon_set": "2026-12-13T00:03:41Z",
-      "cloud_cover_pct": 18.6,
-      "meteor_shower": "Géminides — pic dans 2 j",
-      "meteor_shower_zhr": 150
+      "moon_illumination_pct": 8.8,
+      "moon_set_utc": "2026-12-13T00:03:41.852Z",
+      "cloud_cover_night_pct": 18.6,
+      "meteor_shower": {
+        "title": "Géminides",
+        "peak_date": "2026-12-14",
+        "days_to_peak": 2,
+        "zhr": 150
+      },
+      "planets_notable": [
+        "Saturne"
+      ]
     }
   },
-  "fragment_quote_id": "jules-renard-histoires-naturelles-ver-luisant",
-  "fragment_translation_fr": null
+  "fragment_quote_id": "john-burroughs-wake-robin-9",
+  "fragment_translation_fr": "Le pissenlit me dit quand guetter l'hirondelle, la violette dentée quand attendre la grive des bois, et quand j'ai trouvé le trille en fleur, je sais que la saison est véritablement ouverte."
 }

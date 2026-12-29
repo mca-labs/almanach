@@ -1,44 +1,48 @@
 {
   "entry_date": "2026-10-17",
-  "generated_at": "2026-10-18T08:47:14.190Z",
-  "title": null,
-  "summary": "Journée de gel en octobre, vent du nord calme et ciel dégagé — les bruants et les pics ont tenu le Val sous des températures qui n'ont pas dépassé 2 °C.",
-  "body_md": "Le thermomètre n'a pas quitté le négatif avant midi, et il y est retourné dès la mi-après-midi. Un vent du nord à peine perceptible — trois kilomètres à l'heure en moyenne — n'a rien adouci ; il a seulement rappelé d'où venait le froid. La pression montait doucement, 978 millibars en remontée, et la lumière du jour, rasante déjà à cette saison, ne dépassait pas 77 000 lux à son pic de treize heures. Six jours sans pluie. La forêt était sèche, figée, sonore.\n\nLes bruants ont dominé la journée — juncos en tête, bruants à gorge blanche bien présents, deux ou trois couronnes blanches venues s'y mêler. C'est une faune de transit et de seuil, des oiseaux qui vivent entre deux saisons sans tout à fait appartenir à l'une. Le pic mineur, lui, ne transite pas : il est d'ici, il restera. On l'entendait marteler méthodiquement dans un arbre mort, cherchant sous l'écorce les larves que le gel n'a pas encore atteintes. Geai bleu, mésange à tête noire, sitelle — les résidents d'hiver prenaient leurs positions. La bernache du Canada a lancé quelques cris en passant au-dessus, sans s'arrêter. — l'observateur du Val des Loups",
-  "sky_narrative": "La nuit qui s'ouvre sera presque sans nuages — 13 % de couverture — et le croissant de lune, illuminé à 45 %, se couchera vers 23 h 20 (heure locale), laissant plusieurs heures d'obscurité franche avant l'aube. Saturne sera visible en soirée, bas à l'est. Les Orionides approchent de leur pic dans trois jours, avec un zénith horaire attendu d'une vingtaine de filantes : cette nuit, elles commencent à se faire sentir, et la lune couchée tôt laissera le ciel libre pour qui veut guetter vers Orion.",
+  "generated_at": "2026-12-29T01:28:26.008Z",
+  "resynthesized_at": "2026-12-29T01:28:26.008Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": "Premier gel sous un ciel qui se dégage",
+  "summary": "Le froid s'est installé pour de bon, le baromètre remonte du nord, et le Val tient son premier vrai gel de saison.",
+  "body_md": "La nuit a glissé sous zéro sans crier gare — moins 2,4 au plus creux — et le jour n'a guère fait mieux : un dixième de degré au-dessus de zéro pour le sommet de la courbe, vers treize heures, quand la lumière a réussi à percer. Presque sept degrés sous la normale de saison. La station du Val s'est tue pendant sept heures cette nuit, sa batterie à plat faute de soleil ; c'est une station météo de repli à quatorze kilomètres qui a fourni le total des précipitations — rien, ce jour-là. Un centimètre de neige au sol, relevé à la même source, donnait à la litière une teinte grise entre les troncs. Le baromètre, lui, remontait doucement depuis le nord, promettant un ciel moins chargé pour la nuit.\n\nLes pics étaient dehors malgré le froid. Le pic mineur dominait la journée en nombre et en constance, tapotant dans les branches mortes de l'avant-midi jusqu'au milieu de l'après-midi, à la recherche des larves que le gel d'automne n'a pas encore chassées en profondeur. Le junco ardoisé tenait la tête du décompte avec 172 détections — ces bruants hivernants qui annoncent plus sûrement la saison froide que n'importe quel calendrier. Un geai bleu criaillait par intervalles, et le bruant à gorge blanche s'est fait entendre tard en soirée, encore là, encore fidèle à son passage. Dix-sept espèces en tout ce jour-là : peu, mais les bonnes.",
+  "sky_narrative": "Le croissant de lune se couchera peu après trois heures du matin, laissant la seconde moitié de la nuit dans une obscurité presque complète sous un ciel dégagé à près de quatre-vingt-sept pour cent. Les Orionides approchent de leur pic — dans trois jours, le 21 octobre — et quelques filantes pourront déjà traverser le champ de vision après le crépuscule astronomique ; avec seulement 13 % de couverture nuageuse prévue, les conditions seront parmi les meilleures de la semaine pour les guetter. Saturne sera visible en début de nuit, bas à l'est.",
   "theme_tags": [
     "gel",
+    "hiver-precoce",
     "migration",
     "bruants",
-    "hiver-precoce",
-    "vent-nord",
-    "pic-mineur"
+    "pic-mineur",
+    "barometre",
+    "neige"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -2.4,
       "temp_max_c": 1.9,
       "ecart_normale_c": -6.9,
-      "pression_mb": 978.1,
+      "precipitations_jour_mm": 0,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "station_du_val_muette_h": 7,
+      "neige_au_sol_cm": 1,
       "pression_tendance": "up",
-      "vent": "calme, du N, 3 km/h",
-      "pluie_mm": 0,
-      "jours_sans_pluie": 6
+      "vent_direction": "N",
+      "vent_qualificatif": "calme"
     },
     "bird_of_the_day": {
       "taxon_common": "Downy Woodpecker",
       "taxon_scientific": "Dryobates pubescens",
       "count": 66,
-      "confidence": 0.983
+      "confidence": 0.9826672673225403
     },
     "sky": {
-      "for_date": "2026-10-18",
       "moon_phase": "Premier croissant",
-      "moon_illumination_pct": 45,
-      "moon_set_utc": "2026-10-19T03:19:48Z",
-      "cloud_cover_pct": 13,
-      "meteor_shower": "Orionides — pic dans 3 jours (21 oct.), ZHR 20",
-      "planets_notable": [
-        "Saturne (alt. 8,9°, est)"
+      "moon_illumination": 0.453,
+      "moon_set": "2026-10-19T03:19:48.754Z",
+      "cloud_cover_night_pct": 13.1,
+      "meteor_shower": "Orionides — pic dans 3 j (21 octobre)",
+      "notable_planets": [
+        "Saturne"
       ]
     }
   },

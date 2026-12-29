@@ -116,5 +116,34 @@
     "qualifier": "calme plat"
   },
   "rain_week_total_mm": 0.0872,
-  "rain_days_since": 30
+  "rain_days_since": 30,
+  "station_silent_hours": 16,
+  "snow_on_ground_cm": 9,
+  "snow_source": "eccc:CHARLEVOIX (MRC)",
+  "precip_day_mm": 6.5,
+  "precip_source": "eccc:CHARLEVOIX (MRC)",
+  "precip_note": "Station du Val muette 16 h ce jour-là ; mesure relevée à 14 km.",
+  "records": {
+    "precip": {
+      "rank": 5,
+      "of_years": 19,
+      "previous_best": 31,
+      "previous_year": 2018,
+      "value": 6.5
+    },
+    "temp_max": {
+      "rank": 11,
+      "of_years": 30,
+      "previous_best": 6.3,
+      "previous_year": 2011,
+      "value": -1.3
+    },
+    "source": "eccc:CHARLEVOIX (MRC)",
+    "span": [
+      1997,
+      2026
+    ]
+  },
+  "precip_week_total_mm": 26,
+  "precip_days_since": 0
 }

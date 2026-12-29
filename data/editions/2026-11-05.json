@@ -1,26 +1,29 @@
 {
   "entry_date": "2026-11-05",
-  "generated_at": "2026-11-06T11:59:27.313Z",
+  "generated_at": "2026-12-29T01:30:01.376Z",
+  "resynthesized_at": "2026-12-29T01:30:01.376Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Journée douce et presque sans vent sous un ciel qui s'est dégagé en matinée — cinq degrés au-dessus des normales, et les mésanges partout.",
-  "body_md": "L'air est resté calme toute la journée, à peine troublé par une brise du nord en fin d'après-midi. Le mercure a grimpé jusqu'à 14,4 degrés — cinq degrés au-dessus de ce qu'on attend début novembre — et la lumière de midi, filtrée mais franche, a tenu bon jusqu'à ce que le ciel se referme vers 14 h. Sept jours sans pluie digne de ce nom : le sol sonne creux sous les feuilles mortes, et l'on marche dans un bruit de papier froissé.\n\nLes mésanges à tête noire ont mené la journée de bout en bout, dès l'aube, comme si elles portaient l'agenda de tout le Val. Les geais bleus se sont fait entendre bruyamment, les juncos ardoisés grappillaient dans la litière, et un pic chevelu tambourinait par intermittence sur un tronc mort quelque part dans le sous-bois. Plus discret, le grimpereau brun a fait ses allers-retours le long des écorces dans l'après-midi. Et puis, fugace, un bruant à gorge blanche — une seule détection, tard en soirée, comme une signature posée au bas d'une longue journée ordinaire.",
-  "sky_narrative": "La nuit s'ouvre sur un ciel à moitié couvert — environ 45 % de nuages — ce qui laissera des fenêtres, et c'est heureux : un indice Kp de 5 est prévu aux alentours de minuit, ce qui pourrait porter des aurores boréales au nord de l'horizon si les éclaircies tiennent. Le croissant de lune, à peine 10 % illuminé, se couchera vers 14 h 46, heure locale, et ne gênera pas l'observation ; Saturne brillera dans le secteur est-sud-est, seule planète bien placée cette nuit.",
+  "summary": "Un avant-novembre doux et calme s'est posé sur le Val — les mésanges tenaient la forêt, et le nord promettait des aurores pour la nuit.",
+  "body_md": "La journée a tenu sa douceur jusqu'au soir. Le mercure a touché 14,4 °C en début d'après-midi — cinq degrés au-dessus de la normale pour un 5 novembre — pendant que le vent soufflait à peine, presque nul, du nord. La pression est restée plate, stable, indifférente. La station du Val s'était tue depuis la nuit : sa batterie ne tient plus, et c'est une station météo de repli à quatorze kilomètres qui a mesuré 1,5 mm de précipitations pour la journée. Peu de chose. Juste assez pour rappeler que l'automne n'est pas terminé.\n\nLes mésanges à tête noire ont mené les débats — 163 détections sur 400, une présence constante depuis l'aube jusqu'en début de soirée. Les geais bleus suivaient, bruyants et décidés, avec leur façon bien à eux d'occuper l'espace. Plus discrets, les grimpereaux bruns longeaient les troncs en spirale, méthodiques comme toujours. Un pic à tête rouge a signalé sa présence une fois, en milieu d'après-midi. Et vers le soir, une voix insolite : un bruant à couronne blanche, espèce qui ne fait que traverser à cette saison, a lancé une note depuis le sous-bois.",
+  "sky_narrative": "La lune ne sera qu'un mince croissant à 10 % — elle se couchera avant 15 h 47, heure locale, laissant le ciel presque libre dès le crépuscule astronomique. Cette nuit, l'indice Kp pourrait atteindre 5 en début de nuit : des aurores boréales seront possibles au nord, si les nuages — couvrant environ 45 % du ciel — consentent à s'écarter. Saturne sera visible en soirée à l'est-sud-est, seule planète bien placée au-dessus de l'horizon.",
   "theme_tags": [
     "oiseaux",
+    "douceur",
     "automne",
-    "chaleur",
-    "silence",
-    "aurore"
+    "aurores",
+    "mésange",
+    "calme"
   ],
   "highlights": {
     "weather": {
       "temp_max_c": 14.4,
       "temp_min_c": 3.7,
       "ecart_normale_c": 5.2,
-      "pluie_jour_mm": 0.1,
-      "vent": "calme, du N, rafale max 14,4 km/h",
-      "pression_mb": 960.2,
-      "pression_tendance": "stable"
+      "precipitations_mm": 1.5,
+      "precip_source": "Station météo de repli à 14 km (station du Val muette 13 h)",
+      "vent": "calme, du nord",
+      "pression": "stable"
     },
     "bird_of_the_day": {
       "taxon_common": "Black-capped Chickadee",
@@ -29,15 +32,13 @@
       "confidence": 0.9553476572036743
     },
     "sky": {
-      "for_date": "2026-11-06",
       "moon_phase": "Dernier croissant",
       "moon_illumination_pct": 9.7,
-      "moon_set_local": "14:46",
       "aurora_kp_max": 5,
       "cloud_cover_night_pct": 44.8,
-      "planete_notable": "Saturne (est-sud-est, alt. 16,8°)"
+      "planete_notable": "Saturne (est-sud-est, alt. +16,8°)"
     }
   },
-  "fragment_quote_id": "jules-renard-histoires-naturelles-ver-luisant",
-  "fragment_translation_fr": null
+  "fragment_quote_id": "john-burroughs-wake-robin-9",
+  "fragment_translation_fr": "Le pissenlit me dit quand guetter l'hirondelle, la violette fausse-dent quand attendre la grive des bois ; et quand j'ai trouvé le trille en fleur, je sais que la saison est bel et bien ouverte."
 }

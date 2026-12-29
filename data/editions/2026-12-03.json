@@ -1,22 +1,19 @@
 {
   "entry_date": "2026-12-03",
-  "generated_at": "2026-12-29T01:16:02.369Z",
-  "resynthesized_from": "Une pluie légère a traversé le Val en début de journée, laissant l'air doux et presque immobile — dix degrés au-dessus des normales pour ce début décembre.",
-  "resynthesized_at": "2026-12-29T01:16:02.369Z",
+  "generated_at": "2026-12-29T01:38:22.352Z",
+  "resynthesized_at": "2026-12-29T01:38:22.352Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Un jeudi de dégel insolite sous un ciel qui remonte — la forêt mouillée et douce, avec quinze centimètres de neige au sol qui tiennent bon.",
-  "body_md": "La journée a commencé sous le zéro — à peine, un dixième de degré à peine sous le point de gel — avant de glisser vers le doux, portée par un vent du sud si calme qu'on l'a à peine senti : 2,8 km/h en moyenne, rafale maximale en milieu d'après-midi. Les 7,3 mm tombés ont été relevés à quatorze kilomètres d'ici, la station du Val étant muette une bonne partie du jour ; ce qu'on sait, c'est que la neige au sol tenait encore à quinze centimètres ce matin, malgré la douceur. Pour un 3 décembre, la température maximale de 5,1 °C flottait près de dix degrés au-dessus de la normale — une journée qu'on attendrait plutôt en novembre, et qui s'est glissée dans le calendrier de décembre sans prévenir.\n\nLes oiseaux ont répondu dès l'aube : 213 détections en matinée, presque toutes avant onze heures, puis le silence. Les mésanges à tête noire dominaient sans surprise, omniprésentes dans les arbres avec leur note sèche et nette. Les geais bleus, plus discrets, se faisaient entendre par éclats. Un vol de bernaches du Canada a traversé en fin d'après-midi — onze passages captés, à l'heure où la lumière baissait déjà. L'oiseau du jour, c'est le pic chevelu, entendu vers midi et demi : il forait dans le bois mort à la recherche de larves, comme il fait tout l'hiver, indifférent au dégel ou au gel, fidèle à sa logique d'extraction.",
-  "sky_narrative": "Le croissant de lune — 21 % illuminé — se couchera vers 13 h 10, heure locale, laissant la nuit entière aux étoiles si les nuages le permettent ; la couverture sera proche de la moitié du ciel, environ 44 %, ce qui ménagera des fenêtres. Saturne sera visible en soirée, à 30 degrés de hauteur vers le sud-est — la planète la plus accessible cette nuit —, tandis que Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon et ne se montreront pas.",
+  "summary": "Journée douce et humide sous un ciel qui se dégage en fin d'après-midi — le pic chevelu a cogné dans les arbres morts pendant que les mésanges tenaient la forêt à bout de voix.",
+  "body_md": "La température a tenu au-dessus de zéro toute la journée, flottant entre −1 °C et 5 °C, soit près de dix degrés au-dessus de la normale pour un 3 décembre. La station du Val s'est tue pendant huit heures cette nuit-là, batterie à plat ; c'est une station météo de repli à quatorze kilomètres qui a mesuré les 7,3 mm tombés, sur les quinze centimètres de neige au sol que la MRC confirme. Vent du sud, calme — rafales à peine à 24 km/h en milieu d'après-midi, baromètre qui remontait doucement vers le soir.\n\nQuatre espèces seulement, et c'est la mésange à tête noire qui a porté la journée : 168 détections, omniprésente du lever au milieu de la matinée, puis silence. Le geai bleu et les bernaches du Canada ont complété le tableau, mais c'est le pic chevelu qu'on retient — signalé à 12 h 37, discret, têtu, forant dans le bois mort à la recherche des larves qui hibernent sous l'écorce. C'est son affaire depuis toujours, ce travail lent et patient au creux de l'hiver.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La lune en dernier croissant, éclairée à 21 %, se couchera à 13 h 10 heure locale — elle aura disparu bien avant la nuit, laissant le ciel aux étoiles. La couverture nuageuse prévue autour de 44 % offrira des fenêtres ; Saturne, à 30 degrés de hauteur vers le sud-est, sera la planète la plus accessible. L'activité géomagnétique atteindra un Kp de 4,67 vers 22 h UTC, juste sous le seuil d'une aurore franche à cette latitude — une lueur diffuse au nord n'est pas exclue si les nuages s'écartent.",
   "theme_tags": [
-    "dégel",
     "hiver",
-    "oiseaux-résidents",
-    "pic",
-    "mésange",
-    "bernache",
     "douceur-anormale",
-    "neige-au-sol"
+    "neige",
+    "pic-chevelu",
+    "mésange",
+    "calme"
   ],
   "highlights": {
     "weather": {
@@ -24,25 +21,29 @@
       "temp_min_c": -1.1,
       "ecart_normale_c": 9.6,
       "precipitations_mm": 7.3,
-      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "precipitations_source": "station de repli à 14 km (station du Val muette 8 h)",
       "neige_au_sol_cm": 15,
-      "vent": "calme, du S",
+      "vent": "calme, du S, rafales à 24 km/h",
       "pression_tendance": "hausse"
     },
     "bird_of_the_day": {
       "taxon_common": "Hairy Woodpecker",
       "taxon_scientific": "Dryobates villosus",
+      "nom_fr": "Pic chevelu",
+      "detections": 8,
       "observed_at": "2026-12-03T12:37:21-05:00",
-      "detections": 8
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261203-173715.flac"
     },
     "sky": {
-      "moon_phase": "Dernier croissant",
-      "moon_illumination_pct": 21,
-      "moon_set_local": "13h10",
-      "cloud_cover_night_pct": 44,
-      "planete_visible": "Saturne (alt. 30°, SE)"
+      "lune_phase": "Dernier croissant",
+      "lune_illumination_pct": 21,
+      "lune_coucher": "13h10 (locale)",
+      "planete_notable": "Saturne (alt. 30°, SE)",
+      "couverture_nuageuse_nuit_pct": 44,
+      "aurora_kp_max": 4.67,
+      "aurora_notable": false
     }
   },
-  "fragment_quote_id": "john-burroughs-wake-robin-9",
-  "fragment_translation_fr": "Le pissenlit me dit quand guetter l'hirondelle, la dent-de-chien quand attendre la grive des bois, et lorsque j'ai trouvé l'arum en fleur, je sais que la saison est bien commencée."
+  "fragment_quote_id": "john-muir-my-7",
+  "fragment_translation_fr": "Comme profond fut notre sommeil cette nuit dans le cœur de la montagne, sous les arbres et les étoiles, bercés par le bruit solennel des chutes et les mille petites voix apaisantes qui chuchotaient la paix en doux accord !"
 }

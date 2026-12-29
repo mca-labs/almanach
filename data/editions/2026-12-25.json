@@ -1,21 +1,19 @@
 {
   "entry_date": "2026-12-25",
-  "generated_at": "2026-12-29T01:19:16.521Z",
-  "resynthesized_from": "Journée de Noël couverte et douce pour la saison — deux espèces tiennent compagnie au Val.",
-  "resynthesized_at": "2026-12-29T01:19:16.521Z",
+  "generated_at": "2026-12-29T01:46:58.271Z",
+  "resynthesized_at": "2026-12-29T01:46:58.271Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": "Noël doux et humide",
-  "summary": "Un 25 décembre inhabituellement doux, avec des précipitations relevées à quatorze kilomètres — les mésanges ont tenu la journée.",
-  "body_md": "La station du Val est restée muette presque toute la journée, mais le thermomètre a parlé : entre −2 °C et −0,6 °C, soit près de neuf degrés au-dessus de la normale pour ce jour de l'année. Un doux bizarre, sans vent — la rafale maximale a à peine effleuré les 11 km/h en début d'après-midi, du SE. La pression restait basse, le ciel couvert, et les quelques heures de lumière enregistrées entre 11 h et 15 h n'ont guère dépassé les 18 000 lux au pic. Noël plat, presque cotonneux.\n\nDeux espèces seulement ont fait signe. Les mésanges à tête noire dominaient sans partage : vingt-cinq détections, réparties en trois vagues — tôt le matin, puis autour de midi, puis une présence en soirée vers 20 h. Ce sont elles qui tiennent le Val l'hiver, fidèles à leurs caches de graines dispersées à l'automne, indifférentes au calendrier des humains. Le pic chevelu est passé une fois, en début de soirée, cherchant probablement des larves sous une écorce quelque part dans le sous-bois. Deux espèces, vingt-six détections : un Noël tranquille.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit qui s'ouvre sera dégagée aux trois quarts — couverture nuageuse autour de 29 % — et la Lune, gibbeuse décroissante à 93 % d'illumination, se couchera peu après 9 h 30 du matin, heure locale, ce qui laissera la seconde moitié de la nuit dans une obscurité presque complète. Saturne sera la planète la mieux placée, haute dans le ciel vers le SE à une altitude de 40 degrés ; les autres planètes notables — Vénus, Mars, Jupiter, Mercure — seront toutes sous l'horizon à l'heure de référence.",
+  "summary": "Un 25 décembre inhabituellement doux pour le Val — la mésange a tenu compagnie toute la journée.",
+  "body_md": "La station du Val s'est tue pendant vingt heures : sa batterie ne tient plus les nuits longues de décembre, et c'est une station météo de repli située à quatorze kilomètres qui a mesuré les 7,8 mm tombés ce jour-là. Le thermomètre, lui, était là : entre -2 °C et -0,6 °C, soit près de neuf degrés au-dessus de la normale pour un 25 décembre. Calme plat, pression basse à 950,9 mb, vent du SE à peine perceptible — le genre de journée d'hiver qui ne ressemble pas à l'hiver.\n\nSur vingt-six détections, vingt-cinq revenaient à la mésange à tête noire, Poecile atricapillus. Elle est partout en décembre, et c'est heureux : sans elle, le sous-bois serait silencieux. Une seule fois, un pic chevelu, Dryobates villosus, s'est signalé — probablement à la recherche de larves dans une écorce morte, comme il en a l'habitude à cette saison. Deux espèces pour toute la journée. C'est peu, et c'est juste.",
+  "sky_narrative": "La lune gibbeuse décroissante, éclairée à 93 %, se couchera à 9 h 40 (heure locale) et ne se lèvera de nouveau qu'après minuit — la nuit offrira donc quelques heures d'obscurité réelle avant son retour. Avec seulement 29 % de couverture nuageuse prévue, Saturne sera bien placé dans le ciel du soir, haut à 40° d'altitude ; les autres planètes notables seront sous l'horizon et invisibles depuis le Val.",
   "theme_tags": [
     "hiver",
     "douceur-anormale",
     "oiseaux",
     "mésange",
-    "pic",
     "précipitations",
-    "nuit-claire"
+    "station-repli"
   ],
   "highlights": {
     "weather": {
@@ -23,22 +21,22 @@
       "temp_min_c": -2,
       "ecart_normale_c": 9.1,
       "precipitations_mm": 7.8,
-      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
-      "vent": "calme, rafale max 10,8 km/h du SE",
-      "pression": "basse (950,9 mb)"
+      "precipitations_source": "station météo de repli à 14 km (station du Val muette 20 h)",
+      "pression_mb": 950.9,
+      "vent": "calme, du SE"
     },
     "bird_of_the_day": {
       "taxon_common": "Black-capped Chickadee",
       "taxon_scientific": "Poecile atricapillus",
-      "count": 25,
-      "note": "Espèce dominante, 25 détections sur 26 au total."
+      "detections": 25,
+      "note": "25 des 26 détections de la journée"
     },
     "sky": {
-      "lune": "Gibbeuse décroissante, 93 % illuminée, coucher vers 9 h 30 (heure locale)",
-      "planete_notable": "Saturne, altitude 40°",
-      "couverture_nuageuse_pct": 29
+      "lune": "Gibbeuse décroissante, 93 % illuminée, coucher à 9 h 40 heure locale",
+      "saturne": "Visible, altitude 40°",
+      "couverture_nuageuse_nuit_pct": 29
     }
   },
   "fragment_quote_id": "henry-david-thoreau-walden-3",
-  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je dis : que vos affaires se réduisent à deux ou trois, et non à cent ou à mille."
+  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je dis : que vos affaires soient au nombre de deux ou trois, et non de cent ou de mille."
 }

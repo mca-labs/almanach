@@ -1,14 +1,19 @@
 {
   "entry_date": "2026-11-25",
-  "generated_at": "2026-11-26T13:45:02.690Z",
+  "generated_at": "2026-12-29T01:36:18.656Z",
+  "resynthesized_at": "2026-12-29T01:36:18.656Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Froid sec et calme plat sur la vallée — vingt-sept jours sans pluie, et l'hiver qui s'installe sans bruit.",
-  "body_md": "La journée a tenu dans un silence presque parfait : vent nul, baromètre stable à 992 mb, ciel dégagé qui a laissé le froid mordre jusqu'à moins dix au petit matin. Le mercure n'a remonté qu'à deux degrés sous zéro en fin d'avant-midi, soit près de trois degrés sous la normale de saison. Vingt-sept jours depuis la dernière pluie — l'air est sec comme une planche de sapin, et la forêt craque doucement sous ce gel qui ne relâche pas.\n\nCinq espèces seulement, mais elles ont rempli la journée. Les geais bleus et les mésanges à tête noire ont dominé le compteur, agités et bruyants dès l'aube — c'est leur façon de tenir le territoire quand les autres sont partis. Le pic mineur, désigné oiseau du jour, s'est fait entendre vers neuf heures trente : petits coups secs sur l'écorce, méthodiques, le propre d'une espèce qui cherche ses larves dans le bois mort même par grand froid. Une buse à queue rousse a crié une seule fois, quelque part avant le midi. Puis le silence est revenu.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit qui s'ouvre sera partiellement voilée — environ 44 % de couverture nuageuse — mais une fenêtre de ciel clair restera possible. L'événement à surveiller : une activité aurorale est attendue, avec un indice Kp qui devrait atteindre 5 vers 22 h (heure locale), ce qui place les aurores boréales à portée des latitudes du Val. La lune gibbeuse décroissante, éclairée à 96 %, ne se lèvera qu'après 17 h 39 (heure locale), laissant quelques heures de noirceur relative en début de nuit pour guetter le nord.",
+  "summary": "Froid sec et calme plat sur le Val — dix jours sans précipitations, et cinq fidèles qui tiennent la forêt.",
+  "body_md": "Le gel s'est installé pour de bon. La station de repli, à quatorze kilomètres — la nôtre s'est tue huit heures cette nuit, sa batterie n'ayant plus tenu dans le froid —, a relevé un minimum de −10,6 °C avant l'aube, et le mercure n'a jamais grimpé au-dessus de −2,3 °C. Le vent était inexistant, presque incroyable pour une fin novembre : la rafale maximale n'a pas dépassé 7,5 km/h, en milieu de journée. La pression tient, haute et plate. Dix jours sans une goutte, selon la station d'Environnement Canada à quatorze kilomètres — le sol est dur, l'air sec.\n\nCinq espèces seulement ont fait signe aujourd'hui, mais elles ont bien parlé. Les geais bleus (Cyanocitta cristata) et les mésanges à tête noire (Poecile atricapillus) ont dominé l'acoustique du matin, l'une criarde et alerte, l'autre persévérante. L'oiseau du jour, c'est le pic mineur (Dryobates pubescens) : détecté en milieu d'avant-midi, il sondait l'écorce avec la patience propre à son espèce, cherchant les larves logées sous la surface. Deux pics chevelu (Dryobates villosus) sont passés en fin d'après-midi. Et une seule détection, presque anecdotique — une buse à queue rousse (Buteo jamaicensis), à 14 h 15, qui a traversé le ciel sans s'attarder.",
+  "sky_narrative": "La nuit qui s'ouvre sera partagée entre nuages et éclaircies — environ 44 % de couverture — et la lune gibbeuse décroissante, éclairée à 96 %, ne se lèvera qu'après 17 h 39 (heure locale) pour se coucher vers 9 h 46 demain matin, inondant les heures claires d'une lumière presque pleine. Ce soir, cependant, une perturbation géomagnétique de niveau Kp 5 est attendue vers 22 h (heure locale) : des aurores boréales seront possibles au nord dans les déchirures du ciel, si les nuages consentent à s'écarter.",
   "theme_tags": [
     "froid",
     "secheresse",
-    "oiseaux-residents",
+    "pics",
+    "geai-bleu",
+    "mesange",
+    "calme",
     "hiver",
     "aurore"
   ],
@@ -17,31 +22,28 @@
       "temp_min_c": -10.6,
       "temp_max_c": -2.3,
       "ecart_normale_c": -2.9,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 27,
+      "precipitations_jour_mm": 0,
+      "jours_depuis_dernieres_precipitations": 10,
       "vent": "calme plat",
-      "pression_mb": 992.6,
-      "pression_tendance": "stable"
+      "pression_tendance": "flat",
+      "source_note": "Station du Val muette 8 h ; mesure de précipitations relevée à une station météo de repli à 14 km."
     },
     "bird_of_the_day": {
       "taxon_common": "Downy Woodpecker",
       "taxon_scientific": "Dryobates pubescens",
-      "observed_at": "2026-11-25T09:39:13-05:00",
       "count": 12,
-      "confidence": 0.9855786561965942
+      "observed_at": "2026-11-25T09:39:13-05:00",
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261125-143910.flac"
     },
     "sky": {
       "for_date": "2026-11-26",
       "moon_phase": "Lune gibbeuse décroissante",
       "moon_illumination_pct": 96,
-      "moon_rise_local": "17:39",
-      "cloud_cover_pct": 44,
-      "aurora": {
-        "kp_max": 5,
-        "peak_utc": "2026-11-27T03:00:00"
-      }
+      "cloud_cover_night_pct": 44,
+      "aurora_kp_max": 5,
+      "aurora_notable": true
     }
   },
-  "fragment_quote_id": "marie-victorin-croquis-laurentiens-capes-raides",
-  "fragment_translation_fr": null
+  "fragment_quote_id": "henry-david-thoreau-walden-1",
+  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne me confronter qu'aux faits essentiels de la vie, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
 }

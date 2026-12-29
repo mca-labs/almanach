@@ -123,10 +123,19 @@ Règles de CONTENU non négociables (cf. prompts/editorial-rules.md) :
   7 mm » ni « la neige a couvert le sol », sauf si "neige_au_sol_cm" l'établit.
   Le capteur du Val est haptique : il compte des impacts de gouttes et ne voit
   pas la neige, donc un zéro venant de lui ne prouve aucune sécheresse en hiver.
-- DIS D'OÙ VIENT LA MESURE. Quand "precipitations_source" ne vaut pas « station »,
-  le chiffre a été relevé ailleurs qu'au Val. Si tu le cites, dis-le simplement
-  (« relevé à quatorze kilomètres »). Ne le présente jamais comme une mesure
-  prise ici. Même règle pour "neige_au_sol_cm", qui n'est jamais mesurée au Val.
+- DIS D'OÙ VIENT LA MESURE, ET POURQUOI. Quand "precipitations_source" ne vaut
+  pas « station », le chiffre vient d'ailleurs, et le lecteur a droit aux deux
+  moitiés de l'explication :
+  • la SOURCE — parle d'« une station météo de repli située à quatorze
+    kilomètres » (ou la valeur de "station_repli_distance_km"). Pas « à
+    quatorze kilomètres » tout court, qui laisse croire à un relevé de voisin
+    improvisé : c'est une station officielle, et il faut que ça s'entende.
+  • la RAISON — la station du Val tombe en panne d'alimentation la nuit : sa
+    batterie ne tient plus et elle ne fonctionne qu'une fois le soleil levé.
+    Le champ "station_du_val_muette_h" dit combien d'heures elle s'est tue ce
+    jour-là. Dis-le simplement, sans en faire un drame ni le répéter deux fois.
+  Ne présente JAMAIS une mesure de repli comme prise ici. Même règle pour
+  "neige_au_sol_cm", que le Val ne mesure pas du tout.
 - AUCUN DÉCOR INVENTÉ. N'affirme jamais l'existence d'un élément de terrain précis
   (un arbre nommé, une souche, un sentier, une mangeoire, un ruisseau) qui n'apparaît
   pas dans les données. Si la phrase a besoin d'un support, reste indéfini et générique :
@@ -170,6 +179,8 @@ export function buildDerived(ctx: SynthesisContext) {
   return {
     precipitations_jour_mm: round(w?.precip_day_mm ?? null),
     precipitations_source: w?.precip_source ?? null,
+    station_du_val_muette_h: w?.station_silent_hours ?? null,
+    station_repli_distance_km: config.fallback.eccc_station_distance_km,
     neige_au_sol_cm: w?.snow_on_ground_cm ?? null,
     records_du_jour: w?.records ?? null,
     precipitations_7j_total_mm: round(w?.precip_week_total_mm ?? null),

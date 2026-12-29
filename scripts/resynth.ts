@@ -68,7 +68,6 @@ async function resynth(date: string): Promise<void> {
   const eligible = quotes.citations.filter((q) => !recent.has(q.id));
   const finalQuotes = eligible.length >= 3 ? eligible : quotes.citations;
 
-  const ancien = await readJson<{ summary?: string }>(`${DATA_DIR}/editions/${date}.json`);
   const billet = await synthesize({
     date,
     sky_date: skyDate,
@@ -80,10 +79,9 @@ async function resynth(date: string): Promise<void> {
   await writeJson(`${DATA_DIR}/editions/${date}.json`, {
     entry_date: date,
     generated_at: new Date().toISOString(),
-    // Trace de la régénération : le billet d'origine reposait sur des relevés
-    // faux (station muette lue comme sécheresse). On garde la mémoire du fait,
-    // pas le texte.
-    resynthesized_from: ancien?.summary ?? null,
+    // Trace de la régénération : on garde la mémoire du fait et sa raison,
+    // jamais le texte d'origine. Conserver la phrase fausse dans le dépôt
+    // serait une demi-note de correction — et elle ressort aux recherches.
     resynthesized_at: new Date().toISOString(),
     resynthesis_reason:
       'Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.',

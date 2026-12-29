@@ -1,26 +1,26 @@
 {
   "entry_date": "2026-11-27",
-  "generated_at": "2026-11-28T12:52:17.910Z",
+  "generated_at": "2026-12-29T01:36:40.876Z",
+  "resynthesized_at": "2026-12-29T01:36:40.876Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Froid immobile et ciel étale — le Val tient sous les moins cinq depuis l'aube, sans vent, sans pluie, sans un souffle.",
-  "body_md": "Vingt-neuf jours sans pluie, et la journée s'est passée sous un même plafond de froid : la température n'a pas bougé d'un demi-degré entre l'aube et ce que la station a enregistré avant de se taire. Calme plat — aucune rafale, aucun mouvement d'air — et un rayonnement solaire nul, comme si le soleil avait renoncé avant même de tenter le versant. La pression se tient à 974 mégabars, sans tendance connue. C'est le genre de journée qui ne se raconte pas : elle est là, compacte, et elle dure.\n\nLes oiseaux ont quand même parlé. Vingt-deux détections de mésanges à tête noire — Poecile atricapillus — entre six heures et onze heures du matin, leur heure habituelle avant le silence de l'après-midi hivernal. Deux geais bleus ont traversé, bruyants et pressés, comme à leur ordinaire. Mais c'est le gros-bec errant qui a retenu l'attention : une seule détection, un peu après dix heures, ce sifflement montant et métallique qu'on reconnaît sans le chercher. L'espèce voyage en bandes irrégulières selon les hivers, s'arrêtant là où les graines abondent ; ce passage solitaire ne dit rien de ce que la saison réserve, mais il laisse une marque dans le registre.",
-  "sky_narrative": "La lune gibbeuse décroissante — éclairée à plus de 80 % — se couchera en milieu d'après-midi et ne sera plus visible quand la nuit tombera vraiment ; la portion de nuit qui suivra sera la plus sombre avant l'aube. Saturne sera la planète à chercher, posée au sud-est à une altitude confortable ; Mercure, Vénus et Jupiter auront déjà plongé sous l'horizon en début de soirée.",
+  "summary": "Froid immobile et précipitations venues d'ailleurs — le Val tient sous les nuages, trois espèces pour toute compagnie.",
+  "body_md": "La température n'a pratiquement pas bougé de la journée, coincée entre −5,7 et −5,1 °C, le vent au calme plat. La station du Val s'est tue pendant vingt et une heures, sa batterie épuisée avant le soleil ; c'est une station météo de repli à quatorze kilomètres qui a mesuré les 19,5 mm de précipitations tombées ce jour-là, quatrième total le plus élevé pour ce 27 novembre en dix-huit années de mesures. Le ciel bas a tenu la lumière à l'écart, et les capteurs du Val n'ont enregistré aucun rayonnement solaire pendant les heures où ils veillaient encore.\n\nTrois espèces seulement se sont manifestées, en vingt-cinq détections. Les mésanges à tête noire ont dominé sans partage, fidèles comme elles le sont aux jours les plus fermés, cherchant graines et larves dans les recoins d'écorce. Deux geais bleus ont traversé le secteur en milieu d'après-midi. Mais c'est le gros-bec errant — Coccothraustes vespertinus — qui a retenu l'attention, une seule fois, peu après dix heures du matin : son appel métallique et traînant, reconnaissable entre tous, signal que les errants de l'automne avancé rôdent encore par ici.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La lune gibbeuse décroissante, illuminée à plus de 82 %, se couchera en début de soirée — vers 11 h 13, heure locale — avant de se lever de nouveau après minuit, aux premières heures du 29 novembre ; sa lumière marquera la nuit dès son retour. Saturne sera la seule planète notable au-dessus de l'horizon en soirée, à une hauteur convenable vers le sud-est ; Mercure, Vénus et Jupiter seront sous l'horizon et invisibles du Val.",
   "theme_tags": [
     "hiver",
     "froid",
-    "silence",
     "oiseaux",
-    "gros-bec",
-    "mésange",
-    "sécheresse"
+    "precipitation",
+    "station-repli",
+    "gros-bec"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -5.7,
       "temp_max_c": -5.1,
-      "ecart_normale_c": -3.2,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 29,
+      "precip_mm": 19.5,
+      "precip_source": "Station de repli à 14 km (station du Val muette 21 h)",
       "vent": "calme plat",
       "pression_mb": 974.6
     },
@@ -31,13 +31,14 @@
       "observed_at": "2026-11-27T10:01:50-05:00"
     },
     "sky": {
-      "moon_phase": "Lune gibbeuse décroissante",
+      "moon_phase": "Gibbeuse décroissante",
       "moon_illumination_pct": 82,
-      "moon_set_utc": "2026-11-28T16:13:46Z",
-      "planet_notable": "Saturne (alt +27°)",
-      "cloud_cover_night_pct": null
+      "moon_set_local": "11h13",
+      "planets_visible": [
+        "Saturne"
+      ]
     }
   },
-  "fragment_quote_id": "henry-david-thoreau-walden-1",
-  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre de façon délibérée, ne faire face qu'aux faits essentiels de la vie, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
+  "fragment_quote_id": "henry-david-thoreau-walden-2",
+  "fragment_translation_fr": "La masse des hommes mène une vie de désespoir tranquille."
 }

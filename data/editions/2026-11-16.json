@@ -1,45 +1,53 @@
 {
   "entry_date": "2026-11-16",
-  "generated_at": "2026-11-17T13:05:26.428Z",
+  "generated_at": "2026-12-29T01:34:10.685Z",
+  "resynthesized_at": "2026-12-29T01:34:10.685Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Journée froide et sèche au Val — le calme plat installe un silence de novembre que les mésanges tiennent à bout de voix.",
-  "body_md": "La gelée a tenu toute la nuit, −4 °C au petit matin, et l'air n'a guère bougé de la journée : vent nul, pression stable à 978 mb, ciel qui s'est ouvert vers onze heures pour laisser passer un peu de lumière avant de se refermer l'après-midi. Dix-huit jours sans pluie — le sol est dur, la litière craque sous les pattes. L'automne finit en longue exhalaison sèche.\n\nLes mésanges à tête noire ont occupé la journée presque à elles seules : deux cent quatre-vingt-quatorze détections, un fond sonore permanent de mi-octobre à la tombée. Les geais bleus leur tenaient compagnie, bruyants et intermittents, et deux pics — le grand et le petit — travaillaient dans le sous-bois, forant l'écorce en silence. Mais l'oiseau du jour est arrivé sur un autre registre : un bruant à gorge blanche, sa note sifflée posée là comme une question sans réponse, curieux attardé de novembre. Un grimpereau brun a glissé le long d'un tronc en fin d'après-midi, presque invisible. Un roitelet à couronne dorée, une seule fois, à midi.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "Cette nuit, le pic des Léonides bat son plein — taux théorique d'une quinzaine de météores à l'heure — et le premier quartier de Lune, à 47 % illuminé, se couchera vers 23 h 32 (heure locale), laissant quelques heures de ciel réellement noir avant l'aube. La couverture nuageuse oscillera autour de 44 %, ce qui devrait laisser des fenêtres : avec de la patience et une exposition au nord-est après minuit, quelques filantes des Léonides passeront peut-être entre les nuages. Saturne sera visible en soirée, à 21° de hauteur vers le sud-est.",
+  "summary": "Journée sèche et calme sous un ciel qui s'est ouvert le matin, puis refermé — le froid revient au fil des heures.",
+  "body_md": "La station du Val s'est tue pendant huit heures cette nuit-là, sa batterie épuisée avant le lever du soleil ; c'est une station météo de repli à quatorze kilomètres qui a fourni le total de précipitations. Rien à noter : zéro millimètre. Cinq centimètres de neige tiennent encore au sol, relevés à la même source. Le thermomètre a touché −4,2 °C avant l'aube, puis remonté jusqu'à 6 °C vers midi avant de replonger sous zéro dès la fin d'après-midi — une journée en deux temps, froide à ses extrémités, avec une fenêtre lumineuse au centre. Le vent est resté presque inexistant toute la journée, calme plat, et la pression n'a guère bougé.\n\nDix espèces enregistrées, dix espèces hivernales : c'est la faune que novembre installe. La mésange à tête noire (Poecile atricapillus) a dominé la journée avec 294 détections, fidèle comme elle l'est toujours. Le geai bleu (Cyanocitta cristata) l'a talonnée à 107. Mais l'oiseau du jour, c'est le bruant à gorge blanche (Zonotrichia albicollis) — dix passages, une présence discrete qui étonne un peu à mi-novembre : il est en retard, ou il tient bon. Un roitelet à couronne dorée (Regulus satrapa), une seule détection en matinée — peut-être le dernier avant le silence complet.",
+  "sky_narrative": "Cette nuit, le pic des Léonides bat son plein : le radiant sera au zénith dans les heures qui suivent le crépuscule astronomique, et le taux horaire zénithal attendu est de quinze étoiles filantes. La Lune est au premier quartier — elle se couchera aux premières heures du matin, laissant la seconde moitié de la nuit plus sombre ; mais environ 44 % du ciel sera voilé, ce qui compromettra une partie du spectacle sans l'annuler. Saturne sera visible en début de soirée, à une vingtaine de degrés au-dessus de l'horizon.",
   "theme_tags": [
     "hiver",
     "oiseaux",
-    "secheresse",
+    "froid",
     "calme",
-    "novembre"
+    "neige",
+    "leonides"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -4.2,
       "temp_max_c": 6,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 18,
+      "precip_mm": 0,
+      "precip_source": "Station de repli à 14 km (station du Val muette 8 h)",
+      "neige_au_sol_cm": 5,
       "vent": "calme plat",
       "pression_mb": 978,
-      "tendance": "stable"
+      "pression_tendance": "stable"
     },
     "bird_of_the_day": {
       "taxon_common": "White-throated Sparrow",
       "taxon_scientific": "Zonotrichia albicollis",
       "count": 10,
-      "observed_at": "2026-11-16T10:07:12-05:00"
+      "observed_at": "2026-11-16T10:07:12-05:00",
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261116-150708.flac"
     },
     "sky": {
-      "for_date": "2026-11-17",
       "moon_phase": "Premier quartier",
       "moon_illumination_pct": 47,
-      "moon_set_local": "23:32",
+      "moon_set": "2026-11-18T04:32:24.756Z",
       "cloud_cover_pct": 44,
-      "meteor_shower": "Pic des Léonides (ZHR ~15)",
+      "meteor_shower": {
+        "name": "Léonides",
+        "peak_date": "2026-11-17",
+        "zhr": 15
+      },
       "planets_notable": [
-        "Saturne (visible, alt 21°)"
+        "Saturne"
       ]
     }
   },
-  "fragment_quote_id": "jules-renard-histoires-naturelles-ver-luisant",
-  "fragment_translation_fr": null
+  "fragment_quote_id": "henry-david-thoreau-walden-2",
+  "fragment_translation_fr": "La masse des hommes mènent des vies de désespoir tranquille."
 }

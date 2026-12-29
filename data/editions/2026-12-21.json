@@ -1,23 +1,21 @@
 {
   "entry_date": "2026-12-21",
-  "generated_at": "2026-12-29T01:10:17.121Z",
-  "resynthesized_from": "Froid sec et calme plat en ce solstice d'hiver — trois espèces seulement, et elles suffisent.",
-  "resynthesized_at": "2026-12-29T01:10:17.121Z",
+  "generated_at": "2026-12-29T01:45:23.142Z",
+  "resynthesized_at": "2026-12-29T01:45:23.142Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
-  "title": "Solstice d'hiver",
-  "summary": "Le jour le plus court de l'année se ferme sur un froid sec et calme, avec onze centimètres de neige au sol et trois espèces fidèles au poste.",
-  "body_md": "C'est le solstice aujourd'hui — le pivot de l'année, celui où la lumière touche le fond avant de remonter. La journée n'a guère dépassé sept heures d'ensoleillement utile, et encore : le pic de luminosité, à treize heures, n'a atteint que seize mille lux, bien loin d'un midi d'été. Le froid s'est tenu entre −8,6 et −6,5 degrés, sans vent ou presque — une rafale de six kilomètres-heure en fin d'après-midi, et c'est tout. La pression remonte. Onze centimètres de neige couvrent le sol, relevé à quatorze kilomètres d'ici. C'est une journée qui se tient immobile, comme si la forêt retenait son souffle.\n\nTrois espèces seulement, ce qui est peu, mais les trois tiennent bon. La mésange à tête noire dominait largement, avec soixante-treize détections en matinée — elle s'active tôt, puis disparaît quand la lumière baisse. Le geai bleu a crié par intermittence. Le grand pic chevelu, lui, s'est signalé en début d'après-midi : on l'entend frapper dans le bois mort, méthodique, à la recherche de larves tapies sous l'écorce. C'est lui, l'oiseau du jour — pas le plus voyant, mais le plus persistant dans le froid calme du solstice.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "Cette nuit s'ouvre sur le pic des Ursides — une pluie d'étoiles filantes dont le maximum tombe précisément cette nuit, avec un taux théorique d'une dizaine de filantes par heure. Mais la lune gibbeuse, illuminée à près de 95 %, se lèvera vers 14 h 06 (heure locale) et ne se couchera qu'en matinée : sa clarté écrasera la plupart des traînées. La couverture nuageuse, prévue à 70 %, réduira davantage les chances. La nuit sera longue — c'est le solstice — et Saturne brillera bien haut dans le ciel du sud. Dans deux jours, la pleine lune sera aussi une superlune, à 356 641 kilomètres de la Terre.",
+  "title": "Le solstice d'hiver",
+  "summary": "Le jour le plus court de l'année s'est refermé sur le Val dans un froid sec et calme, avec onze centimètres de neige au sol et trois espèces fidèles au poste.",
+  "body_md": "Le solstice d'hiver est arrivé aujourd'hui dans la discrétion qui lui convient. Le thermomètre n'a pas dépassé −6,5 °C, le vent a soufflé à peine — une rafale maximale de 6 km/h en fin d'après-midi, puis plus rien. La lumière a atteint son pic vers 13 h, timide, posée obliquement sur onze centimètres de neige : 16 488 lux, à peine de quoi faire lever les yeux. La pression monte depuis quelques heures, ce qui promet. La station du Val s'est tue pendant quinze heures cette nuit ; c'est une panne d'alimentation qui l'éteint dès que le soleil disparaît, sa batterie n'y suffit plus. Les 0,7 mm relevés ce jour viennent d'une station météo de repli à quatorze kilomètres.\n\nTrois espèces seulement ont occupé l'espace sonore, et elles ont suffi. La mésange à tête noire dominait, omniprésente de l'aube jusqu'à mi-journée — soixante-treize détections, une constance d'horloger. Le geai bleu a lancé ses cris par intermittence. Et vers midi, un pic chevelu a tambouriné quelque part dans le sous-bois : quatorze passages enregistrés, le dernier peu avant 17 h. C'est lui, l'oiseau du jour — Dryobates villosus au travail dans le bois mort, cherchant ses larves là où d'autres ne pensent pas à regarder. En plein solstice, avec trois espèces et presque pas de vent, c'est précisément ce qu'on est venu noter.",
+  "sky_narrative": "Cette nuit marquera le pic des Ursides, une pluie d'étoiles filantes dont le taux horaire zénithal atteint une dizaine de météores — mais avec 70 % de couverture nuageuse prévue et une lune gibbeuse à 95 % d'illumination qui se lèvera vers 14 h (heure locale), les conditions s'annoncent difficiles pour les observer. La pleine lune, elle, n'est plus qu'à un jour : c'est une superlune, dont le périgée ne sera qu'à sept heures de la plénitude le 23 décembre — sa lumière inonderait de toute façon le ciel si les nuages venaient à se déchirer. Saturne sera visible en soirée, à 38 degrés de hauteur dans la direction sud-est.",
   "theme_tags": [
     "solstice",
     "hiver",
     "froid",
-    "lumière",
-    "pic chevelu",
+    "calme",
+    "pic-chevelu",
     "mésange",
-    "geai bleu",
-    "pluie d'étoiles",
-    "superlune"
+    "geai-bleu",
+    "neige"
   ],
   "highlights": {
     "weather": {
@@ -27,8 +25,8 @@
       "precipitations_jour_mm": 0.7,
       "precipitations_source": "eccc:CHARLEVOIX (MRC)",
       "neige_au_sol_cm": 11,
-      "pression_tendance": "up",
-      "vent": "calme plat"
+      "vent_qualifier": "calme plat",
+      "pression_tendance": "up"
     },
     "bird_of_the_day": {
       "taxon_common": "Hairy Woodpecker",
@@ -37,14 +35,14 @@
       "observed_at": "2026-12-21T12:04:11-05:00"
     },
     "sky": {
-      "evenements": [
-        "Pic des Ursides (maximum cette nuit, ZHR ~10)",
-        "Superlune dans 1 jour (pleine lune le 23 décembre, périgée à 356 641 km)",
-        "Lune gibbeuse croissante à 95 % d'illumination"
-      ],
-      "couverture_nuageuse_pct": 70
+      "moon_phase": "Lune gibbeuse croissante",
+      "moon_illumination_pct": 94.7,
+      "supermoon_days_ahead": 1,
+      "meteor_shower": "Pic des Ursides",
+      "meteor_shower_peak_date": "2026-12-22",
+      "cloud_cover_night_pct": 70.1
     }
   },
-  "fragment_quote_id": "john-muir-my-7",
-  "fragment_translation_fr": "Quelle profondeur eut notre sommeil, cette nuit, au cœur de la montagne, sous les arbres et les étoiles, bercés par le chant solennel des chutes et les mille petites voix apaisantes qui murmuraient la paix en accord parfait !"
+  "fragment_quote_id": "henry-david-thoreau-walking-5",
+  "fragment_translation_fr": "…c'est dans la Sauvagerie que réside la préservation du Monde."
 }

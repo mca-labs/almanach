@@ -1,18 +1,18 @@
 {
   "entry_date": "2026-12-17",
-  "generated_at": "2026-12-29T01:08:28.655Z",
-  "resynthesized_from": "Froid sec et calme plat sur le Val — une journée d'hiver resserrée autour de quelques voix fidèles.",
-  "resynthesized_at": "2026-12-29T01:08:28.655Z",
+  "generated_at": "2026-12-29T01:43:32.822Z",
+  "resynthesized_at": "2026-12-29T01:43:32.822Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Froid vif et calme plat sur la vallée — la mésange à tête noire tient le Val à bout de voix.",
-  "body_md": "La journée a commencé dans le noir et le gel, le thermomètre à −10 °C avant l'aube, et n'a guère remonté : −2,6 °C au plus haut, en milieu d'après-midi, soit près de sept degrés sous la normale. Le vent était inexistant — une rafale à peine, 10 km/h vers 14 h, puis plus rien. La pression baisse doucement. Aucune précipitation ici ; la station du Val était muette une bonne partie de la journée, et le zéro vient d'un relevé fait à quatorze kilomètres. Le ciel a laissé passer assez de lumière pour que le luxmètre monte à 67 000 lux au zénith, ce qui, en décembre, n'est pas rien.\n\nQuatre espèces seulement, et l'une d'elles a tout dominé : la mésange à tête noire, Poecile atricapillus, avec 691 détections sur 747. Elle n'a pas arrêté de la matinée, pic d'activité entre 9 h et 11 h, voix fine et insistante dans le froid immobile. Le geai bleu est passé quelques fois, impérial et bruyant comme à son habitude. Le pic mineur a tambouriné dans un arbre mort — il cherchait des larves sous l'écorce, sa technique habituelle par grand froid. Et une seule détection de mésange à tête brune, Poecile hudsonicus, discrète, en début d'après-midi : une présence à peine, au seuil du détectable.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit qui s'ouvre sera presque entièrement voilée — près de 90 % de couverture nuageuse — et la lune gibbeuse croissante, éclairée à 60 %, se couchera tôt, vers 0 h 47 (heure locale). Saturne sera la planète la plus accessible, déjà haute dans le sud à la tombée de la nuit. Dans quatre jours, les Ursides atteindront leur pic — une pluie d'étoiles modeste, une dizaine par heure au maximum — mais cette nuit reste trop couverte pour en espérer quoi que ce soit ; et dans trois jours arrive le solstice d'hiver, le moment de l'année où la nuit est la plus longue au Val.",
+  "summary": "Froid sec et calme plat sur le Val — une journée d'hiver repliée sur elle-même, à six degrés sous la normale.",
+  "body_md": "La station du Val s'est tue pendant huit heures cette nuit-là, sa batterie épuisée avant l'aube ; c'est une station météo de repli à quatorze kilomètres qui a fourni le total de précipitations, et ce total est nul. Rien n'est tombé. L'air était calme — rafale maximale de dix kilomètres à l'heure en milieu d'après-midi, puis plus rien —, la pression descendait lentement, et le thermomètre n'a pas dépassé -2,6 °C, soit près de sept degrés sous la moyenne de saison. La semaine avait pourtant été généreuse : 68,5 mm de précipitations en sept jours, mais la journée d'hier les avait déjà interrompues depuis un jour.\n\nQuatre espèces seulement ont animé le sous-bois, et l'une d'elles tenait le haut du tableau avec une constance remarquable. La mésange à tête noire, Poecile atricapillus, a cumulé 691 détections sur la journée — ses petits appels secs ont traversé le froid sans faillir, de sept heures du matin jusqu'en début d'après-midi, avant que le silence s'installe. Le geai bleu est passé brièvement, le pic mineur a sondé quelques écorces, et une mésange à tête brune, Poecile hudsonicus, a été captée une seule fois en milieu d'après-midi — une présence discrète, à peine un souffle, comme une note de basse sous la voix claire des autres.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit sera couverte à près de 90 %, ce qui laisse peu d'espace au ciel. La lune gibbeuse croissante, éclairée à 60 %, se lèvera en soirée et se couchera avant l'aube ; derrière les nuages, Saturne sera le seul astre planétaire bien placé, à 37 degrés de hauteur vers le sud. Dans quatre jours, les Ursides atteindront leur pic — une pluie d'étoiles modeste, une dizaine par heure au mieux —, mais dans trois jours tombera d'abord le solstice d'hiver, le moment exact où la nuit cesse de s'allonger.",
   "theme_tags": [
-    "froid",
     "hiver",
-    "oiseaux",
+    "froid",
     "calme",
+    "mésange",
+    "silence",
     "solstice"
   ],
   "highlights": {
@@ -20,9 +20,11 @@
       "temp_min_c": -10.3,
       "temp_max_c": -2.6,
       "ecart_normale_c": -6.6,
-      "vent": "calme plat",
-      "precipitations_jour_mm": 0,
+      "precipitations_mm": 0,
       "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "station_du_val_muette_h": 8,
+      "station_repli_distance_km": 14,
+      "vent_qualifier": "calme plat",
       "pression_tendance": "down"
     },
     "bird_of_the_day": {
@@ -33,11 +35,11 @@
     },
     "sky": {
       "moon_phase": "Lune gibbeuse croissante",
-      "moon_illumination": 0.6,
-      "cloud_cover_pct": 89.9,
-      "events": [
-        "Ursides — pic dans 4 j",
-        "Solstice d'hiver dans 3 j"
+      "moon_illumination_pct": 60,
+      "cloud_cover_night_pct": 89.9,
+      "evenements": [
+        "Solstice d'hiver dans 3 j",
+        "Ursides — pic dans 4 j"
       ]
     }
   },

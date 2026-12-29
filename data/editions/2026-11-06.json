@@ -1,45 +1,46 @@
 {
   "entry_date": "2026-11-06",
-  "generated_at": "2026-11-07T10:58:59.307Z",
-  "title": "Pic mineur, pic majeur — les charpentiers du novembre doux",
-  "summary": "Un vendredi doux et presque sans vent sur le Val, la pression en hausse et l'air sec depuis huit jours.",
-  "body_md": "Huit jours sans pluie, et le sol sonne creux sous les feuilles mortes. La pression a continué de remonter tout au long du jour — 2,7 mb en trois heures — pendant que le vent du sud-est soufflait à peine, moins de deux kilomètres-heure en moyenne. Le mercure a grimpé jusqu'à 13,5 °C en milieu de matinée, soit près de six degrés au-dessus de la normale pour un 6 novembre : une journée presque clémente, posée comme un oubli de saison sur la forêt qui se prépare au froid.\n\nLes pics ont mené la journée. Dryobates villosus a dominé par les chiffres, mais c'est Dryobates pubescens — le pic mineur, plus petit que le poing — qui a retenu l'attention dès le matin. Ces deux espèces travaillent le bois mort différemment : le grand sonde les galeries profondes où les grosses larves hivernent ; le petit s'attaque aux tiges fines, aux rameaux desséchés, aux recoins que son cousin ne peut atteindre. Par un matin sans vent, leurs coups résonnent loin. Les juncos à calotte noire et les bruants à gorge blanche complètent le tableau, discrets parmi les débris de l'automne — quelques-uns, peut-être, en route vers le sud, profitant de ce répit chaud avant le retour du froid.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit qui s'ouvre sera largement voilée — près de 87 % de couverture nuageuse — et Saturne, seule planète au-dessus de l'horizon en début de soirée, se glissera entre les éclaircies si elles viennent. La lune, réduite à un mince croissant de 4,5 % d'illumination, se couchera avant la tombée de la nuit astronomique et ne gênera pas l'obscurité ; mais les nuages, eux, feront l'essentiel du travail.",
+  "generated_at": "2026-12-29T01:30:25.077Z",
+  "resynthesized_at": "2026-12-29T01:30:25.077Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": null,
+  "summary": "Une journée douce et calme de novembre, 5,8 °C au-dessus de la normale, avec 1,3 mm relevé à la station de repli — les pics dominent le Val.",
+  "body_md": "La pression remontait lentement depuis le matin, et l'air portait encore un peu d'humidité sans vraiment peser. Les températures ont tenu entre 8 et 13 °C toute la journée — cinq degrés et demi au-dessus de la normale pour un 6 novembre. Un vent calme du sud-est, presque imperceptible, et une lumière filtrée qui a plafonné à peine plus de 37 000 lux en milieu de matinée : pas un soleil franc, mais assez pour que le sous-bois reste actif. La station du Val s'est tue pendant quatorze heures, sa batterie épuisée avant le lever du soleil ; le 1,3 mm tombé ce jour-là vient d'une station météo de repli à quatorze kilomètres.\n\nAvec 186 détections, le Pic chevelu a tenu le haut du jour, suivi de près par le Junco ardoisé et le Geai bleu — trois espèces qui s'accommodent bien du froid qui s'annonce. C'est pourtant le Pic mineur qui a retenu l'attention ce matin-là, entendu peu avant neuf heures. Plus petit que son cousin, il cherche sa nourriture dans les branches fines, là où le Pic chevelu ne s'aventure guère : chacun sa niche, chacun son bois. Deux bruants à gorge blanche et un Bruant hudsonien complétaient la liste — nine espèces au total, le Val en novembre fidèle à lui-même.",
+  "sky_narrative": "La lune, un dernier croissant à peine éclairé à 4,5 %, se couchera avant 20 h 05 et laissera la nuit profonde — mais 87 % de couverture nuageuse effacera presque tout le ciel. Saturne sera la seule planète à tenir au-dessus de l'horizon en début de soirée, à environ 17° d'altitude vers le sud-est ; Vénus, Jupiter et Mars seront déjà sous l'horizon à la tombée du jour.",
   "theme_tags": [
-    "oiseaux",
-    "pic",
-    "automne",
-    "secheresse",
+    "pics",
+    "novembre",
     "douceur",
-    "novembre"
+    "migration",
+    "couvert"
   ],
   "highlights": {
     "weather": {
       "temp_max_c": 13.5,
       "temp_min_c": 8.3,
       "ecart_normale_c": 5.8,
-      "pression_tendance": "up",
-      "vent": "calme, du SE",
-      "pluie_mm": 0,
-      "jours_sans_pluie": 8
+      "precip_mm": 1.3,
+      "precip_source": "station de repli à 14 km (station du Val muette 14 h)",
+      "pression_tendance": "hausse",
+      "vent": "calme, SE"
     },
     "bird_of_the_day": {
       "taxon_common": "Downy Woodpecker",
       "taxon_scientific": "Dryobates pubescens",
-      "count": 3,
-      "confidence": 0.9777315258979797,
-      "observed_at": "2026-11-06T08:29:40-05:00"
+      "nom_fr": "Pic mineur",
+      "observed_at": "2026-11-06T08:29:40-05:00",
+      "confidence": 0.978
     },
     "sky": {
-      "for_date": "2026-11-07",
       "moon_phase": "Dernier croissant",
       "moon_illumination_pct": 4.5,
+      "moon_set": "2026-11-07T20:05Z",
       "cloud_cover_pct": 87,
-      "planetes_notables": [
-        "Saturne (visible, 17° alt)"
+      "planetes_visibles": [
+        "Saturne"
       ]
     }
   },
   "fragment_quote_id": "aldo-leopold-a-13",
-  "fragment_translation_fr": "Il est des gens qui peuvent vivre sans choses sauvages, et d'autres qui ne le peuvent pas."
+  "fragment_translation_fr": "Il y a ceux qui peuvent vivre sans les choses sauvages, et ceux qui ne le peuvent pas."
 }

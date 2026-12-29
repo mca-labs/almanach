@@ -1,29 +1,31 @@
 {
   "entry_date": "2026-12-19",
-  "generated_at": "2026-12-29T01:09:23.327Z",
-  "resynthesized_from": "Froid sec et calme au Val — quatre espèces tiennent la forêt à la veille du solstice.",
-  "resynthesized_at": "2026-12-29T01:09:23.327Z",
+  "generated_at": "2026-12-29T01:44:26.295Z",
+  "resynthesized_at": "2026-12-29T01:44:26.295Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
-  "title": null,
-  "summary": "Froid vif et calme plat sur le Val — une journée d'hiver repliée sur elle-même, à la veille du solstice.",
-  "body_md": "Le froid s'est installé proprement, sans brusquerie : −9,6 °C au plus creux de la nuit, −4,1 °C à la mi-journée, et presque pas de vent du tout — un souffle léger du nord-est, guère plus. La pression remonte doucement depuis le creux de la journée. Il est tombé 2,2 mm selon le relevé à quatorze kilomètres, et deux centimètres de neige tiennent au sol. La lumière, elle, s'est effondrée tôt : passé quinze heures, elle n'était plus qu'un résidu, et à seize heures la station ne comptait plus rien.\n\nQuatre espèces seulement, et l'une d'elles dominait tout le reste. La mésange à tête noire (Poecile atricapillus) a représenté l'essentiel des 369 détections du jour — 358 d'entre elles portaient sa voix ou son cri. Le geai bleu (Cyanocitta cristata) a lancé ses éclats depuis le couvert, sept fois noté. Mais c'est le bruant hudsonien (Spizelloides arborea) qui mérite l'attention ce soir : deux détections seulement, discrètes, en matinée — l'oiseau qui niche dans la toundra et descend passer l'hiver ici, dans les lisières et les friches, à gratter parmi les graminées sèches qui dépassent encore la neige. Le pic chevelu (Dryobates villosus) a complété la liste, deux passages, cherchant sous l'écorce ce que le froid ralentit mais n'efface pas.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit qui s'ouvre sera entièrement couverte — le ciel à cent pour cent de nuages ne laissera rien passer. Saturne sera la seule planète notable au-dessus de l'horizon, à l'azimut 145°, mais le plafond nuageux le dissimulera comme tout le reste. La pluie d'étoiles des Ursides approche de son pic dans deux jours, avec un taux prévu d'une dizaine d'étoiles filantes par heure, mais cette nuit-ci, sous cette couverture, elle passera sans témoins. Demain à la même heure, le solstice d'hiver aura eu lieu — le moment du retournement, 20 h 50 UTC le 21 décembre, quand la nuit cessera enfin de croître.",
+  "title": "Veille de solstice",
+  "summary": "Froid sec et calme sur la vallée — la lumière se couche tôt, et demain elle s'arrête avant de repartir.",
+  "body_md": "La journée a tenu dans un froid tranquille, entre −9,6 °C au plus bas et −4,1 °C en milieu de journée — légèrement sous les normales pour ce 19 décembre. Le vent soufflait à peine du nord-est, les rafales à peine perceptibles, et le baromètre remontait doucement. La station du Val s'est tue pendant huit heures cette nuit-là, batterie à plat avant le soleil ; c'est une station de repli à quatorze kilomètres qui a mesuré les 2,2 mm de précipitations relevées dans la journée, et qui confirme deux centimètres de neige au sol à l'échelle régionale. Le cumul des sept derniers jours s'élève à 72,4 mm — un mois de décembre qui ne retient pas ses eaux.\n\nQuatre espèces seulement ont animé le Val, et l'une d'elles dominait tout : la mésange à tête noire, Poecile atricapillus, était partout, 358 détections sur 369 au total — sa façon de remplir le silence de décembre sans effort apparent. Le geai bleu a crié par intermittence, le pic chevelu a tambouriné sur un support quelconque, et le bruant hudsonien, Spizelloides arborea, a pointé brièvement en matinée — oiseau de toundra en hivernage ici, posé le temps d'une escale dans la forêt froide. L'activité avait son pic entre midi et treize heures, puis s'est effacée avec la lumière.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "Le ciel sera couvert à cent pour cent cette nuit — rien ne passera. La lune gibbeuse, éclairée à près de quatre-vingts pour cent, se couchera tôt, et les Ursides approchent de leur pic dans deux jours, mais entre les nuages et la clarté lunaire, la pluie d'étoiles restera invisible. Demain, le solstice d'hiver aura lieu : la nuit la plus longue de l'année s'achèvera à 15 h 50 UTC le 21 décembre — après, la lumière recommencera, lentement, à regagner du terrain.",
   "theme_tags": [
     "hiver",
     "froid",
-    "oiseaux-residants",
+    "oiseaux",
     "solstice",
-    "calme"
+    "mésange",
+    "bruant"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -9.6,
       "temp_max_c": -4.1,
+      "ecart_normale_c": -1.1,
       "precipitations_mm": 2.2,
-      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "precipitations_source": "station de repli à 14 km (station du Val muette 8 h)",
       "neige_au_sol_cm": 2,
-      "vent": "calme, NE, rafale max 14 km/h",
-      "pression_tendance": "hausse"
+      "pression_tendance": "hausse",
+      "vent": "calme, rafales max 14 km/h (NE)",
+      "precipitations_7j_mm": 72.4
     },
     "bird_of_the_day": {
       "taxon_common": "American Tree Sparrow",
@@ -34,15 +36,15 @@
     },
     "sky": {
       "for_date": "2026-12-20",
-      "moon_phase": "Lune gibbeuse croissante",
-      "moon_illumination_pct": 80,
-      "cloud_cover_pct": 100,
-      "events": [
-        "Ursides — pic dans 2 j",
+      "cloud_cover_night_pct": 100,
+      "moon_phase": "Gibbeuse croissante (80 %)",
+      "moon_set": "2026-12-20T08:22:31Z",
+      "events_notables": [
+        "Ursides — pic dans 2 j (ZHR 10)",
         "Solstice d'hiver dans 1 j"
       ]
     }
   },
-  "fragment_quote_id": "henry-david-thoreau-walking-5",
-  "fragment_translation_fr": "…c'est dans le Sauvage que réside la préservation du Monde."
+  "fragment_quote_id": "john-muir-my-7",
+  "fragment_translation_fr": "Comme profond était notre sommeil, la nuit dernière, au cœur de la montagne, sous les arbres et les étoiles, bercé par le grondement solennel des chutes et par tant de petites voix apaisantes s'accordant en doux murmures de paix !"
 }

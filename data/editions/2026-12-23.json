@@ -1,21 +1,19 @@
 {
   "entry_date": "2026-12-23",
-  "generated_at": "2026-12-29T01:10:39.137Z",
-  "resynthesized_from": "Froid sec et calme plat sur le Val — vingt jours sans pluie, et la mésange qui tient la forêt à bout de voix.",
-  "resynthesized_at": "2026-12-29T01:10:39.137Z",
+  "generated_at": "2026-12-29T01:46:11.682Z",
+  "resynthesized_at": "2026-12-29T01:46:11.682Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": "Le calme de décembre",
-  "summary": "Journée froide et presque sans vent au Val — les mésanges tiennent compagnie à la forêt engourdie.",
-  "body_md": "L'air est resté figé toute la journée, à peine un souffle, les -3 °C vissés en place comme s'ils n'avaient nulle intention de bouger. Huit degrés au-dessus des normales selon les relevés — et pourtant, c'est bien l'hiver : six centimètres de neige au sol, les arbres sombres sous un ciel bas, et 1,7 mm relevés à quatorze kilomètres qui ont dû tomber discrètement, en début de nuit, sans faire de bruit. La pression tient, plate, indifférente.\n\nSix espèces seulement, et les mésanges à tête noire ont mené le bal avec une énergie tranquille — 346 détections pour Poecile atricapillus, soit presque toute la chorale du jour. Le pic mineur a tenu sa partie : Dryobates pubescens, oiseau du jour, creuse l'écorce morte avec méthode, cherchant les larves hivernantes là où les autres n'ont pas l'idée de regarder. Un grand corbeau est passé en fin de matinée, et c'est à peu près tout ce que décembre consent à offrir — quelques voix dans le silence, et la forêt qui fait semblant de dormir.",
-  "sky_narrative": "La nuit de Noël s'ouvrira sous une pleine lune à 99,9 % d'illumination, mais le ciel sera entièrement couvert — 100 % de nuages — et cette lumière lunaire ne percera pas. La lune se couchera à 8 h 23 (heure locale), bien après l'aube, et les planètes notables resteront sous l'horizon ou masquées ; ce sera une nuit opaque, sans fenêtre sur le ciel.",
+  "summary": "Froid sec et calme plat sur le Val — les mésanges tiennent compagnie à la forêt figée.",
+  "body_md": "La journée s'est déroulée dans un silence presque parfait : vent nul ou presque, pression stable à 979 mb, ciel couvert sans précipitations au Val — 1,7 mm ont été relevés à la station de repli située à quatorze kilomètres, la station du Val étant muette dix-huit heures durant, sa batterie à plat faute de soleil suffisant. Le thermomètre n'a pas bougé loin de −3 °C, et l'écart de plus de huit degrés au-dessus des normales rend ce gel de décembre presque doux. Six centimètres de neige au sol tiennent le Val dans sa robe d'hiver, sans excès ni manque.\n\nSix espèces seulement ont animé les micros aujourd'hui, et la mésange à tête noire dominait sans partage : 346 détections sur 374, soit presque toute la journée sonore. Le pic mineur a aussi fait sa ronde, grattant méthodiquement l'écorce des arbres morts à la recherche de larves cachées sous le bois tendre. Quelques croassements de grand corbeau ont traversé la mi-journée. Et puis, vers 14 h, une bernache du Canada — un seul passage, bref et discret, comme un rappel que le monde bouge encore loin d'ici.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit de Noël s'ouvrira sous un plafond nuageux complet — aucune éclaircie n'est à espérer, et la pleine lune, à 99,9 % illuminée, se lèvera peu après 16 h 30 (heure locale) pour se coucher vers 8 h 24 demain matin : même si le ciel se dégageait, sa clarté noierait tout le reste. Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon à l'heure de référence du ciel ; Saturne, lui, culminera à près de 40° de hauteur vers le sud, mais les nuages feront office de rideau. Une nuit blanche et fermée, au sens propre.",
   "theme_tags": [
     "hiver",
-    "froid",
-    "oiseaux",
     "calme",
-    "neige",
     "mésange",
-    "pic"
+    "pic",
+    "neige",
+    "pleine-lune"
   ],
   "highlights": {
     "weather": {
@@ -23,24 +21,32 @@
       "temp_max_c": -2.8,
       "ecart_normale_c": 8.4,
       "precipitations_jour_mm": 1.7,
-      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "precipitations_source": "Station de repli à 14 km (station du Val muette 18 h)",
       "neige_au_sol_cm": 6,
       "vent": "calme plat",
-      "pression_tendance": "flat"
+      "pression_mb": 979.1,
+      "pression_tendance": "stable"
     },
     "bird_of_the_day": {
       "taxon_common": "Downy Woodpecker",
       "taxon_scientific": "Dryobates pubescens",
       "count": 14,
-      "confidence": 0.991
+      "confidence": 0.991,
+      "observed_at": "2026-12-23T09:27:38-05:00"
     },
     "sky": {
       "for_date": "2026-12-24",
       "moon_phase": "Pleine lune",
       "moon_illumination_pct": 99.9,
-      "cloud_cover_night_pct": 100
+      "cloud_cover_night_pct": 100,
+      "planetes_notables": [
+        "Saturne (alt 39,5°)",
+        "Mercure (sous horizon)",
+        "Vénus (sous horizon)",
+        "Jupiter (sous horizon)"
+      ]
     }
   },
-  "fragment_quote_id": "henry-david-thoreau-walden-1",
-  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne faire face qu'aux faits essentiels de la vie, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
+  "fragment_quote_id": "marie-victorin-croquis-laurentiens-corneilles",
+  "fragment_translation_fr": null
 }

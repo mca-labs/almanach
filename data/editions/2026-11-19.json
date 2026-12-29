@@ -1,26 +1,29 @@
 {
   "entry_date": "2026-11-19",
-  "generated_at": "2026-11-20T12:43:39.897Z",
+  "generated_at": "2026-12-29T01:35:00.964Z",
+  "resynthesized_at": "2026-12-29T01:35:00.964Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Journée anormalement douce et sèche pour la mi-novembre — le Val sommeille dans une lumière basse et sans vent.",
-  "body_md": "Vingt et un jours sans pluie, et le sol continue de tenir. L'air était presque immobile ce matin — une brise du SE à peine, quelques degrés au-dessus du gel à l'aube, puis la douceur surprenante de l'avant-midi, dix degrés passés comme en octobre. Le baromètre ne bronche pas. La lumière de novembre, basse et latérale même à son pic, posait de longues ombres sur le sous-bois, mais elle était là — assez pour réchauffer qui s'y exposait.\n\nLes geais bleus ont dominé la journée, bruyants et souverains, avec leurs éclats de voix qui se répondaient d'un bout à l'autre du couvert. Les mésanges à tête noire s'affairaient dans leur sillage, moins nombreuses mais constantes. En milieu d'après-midi, quelques chardonneret jaunes ont traversé — plumage d'hiver, discret, loin de l'or de juillet. Un seul gros-bec errant a signalé sa présence, bref et décisif, comme s'il vérifiait quelque chose avant de repartir.",
-  "sky_narrative": "La nuit qui s'ouvre sera dégagée aux trois quarts — seulement 13 % de couverture nuageuse —, et la lune gibbeuse croissante, éclairée à 76 %, se couchera à 1 h 54 (heure locale), laissant quelques heures d'obscurité franche avant l'aube. Saturne sera la planète la mieux placée, à 23 degrés au-dessus de l'horizon vers le SE.",
+  "summary": "Une journée douce et calme de mi-novembre, avec un ciel qui a laissé passer plus de lumière qu'on n'en attendait.",
+  "body_md": "La station du Val s'est tue treize heures durant — sa batterie ne tient plus la nuit —, et c'est une station météo de repli à quatorze kilomètres qui a fourni les précipitations : zéro millimètre, pour la quatrième journée de suite sans apport mesurable. L'écart à la normale a atteint plus de dix degrés : des températures qui auraient passé pour douces à l'automne, en novembre, prennent presque la forme d'un cadeau. Le vent soufflait du SE, quasi absent, et le baromètre ne bougeait pas — une journée posée, sans intention.\n\nLes geais bleus ont dominé la journée comme ils dominent souvent ce mois-ci, bruyants et décidés, à l'affût de ce qu'ils peuvent cacher pour l'hiver. Les mésanges à tête noire les accompagnaient, fidèles à leur rôle de présence constante. Ce qui a retenu l'attention, en revanche, c'est un chardonneret jaune — l'espèce perd son or vif à cette saison, mais sa voix reste reconnaissable — entendu en matinée, seul, avant que le froid de la nuit ne soit tout à fait parti. Un grimpereau brun a aussi signé sa présence, discret comme à son habitude, spiralant probablement le long d'un tronc dans le sous-bois.",
+  "sky_narrative": "La nuit qui s'ouvre sera dégagée aux trois quarts — à peine 13 % de couverture nuageuse —, ce qui laissera Saturne bien visible, perché à 23 degrés au-dessus de l'horizon. La lune gibbeuse croissante, éclairée à 76 %, se couchera à 1 h 54 (heure locale), libérant ensuite quelques heures d'obscurité plus profonde avant l'aube.",
   "theme_tags": [
-    "secheresse",
-    "douceur-anormale",
+    "hiver-doux",
     "oiseaux-residents",
-    "novembre",
-    "calme"
+    "calme",
+    "station-repli",
+    "ciel-dégagé"
   ],
   "highlights": {
     "weather": {
       "temp_max_c": 10.6,
       "temp_min_c": 2.3,
       "ecart_normale_c": 10.7,
-      "pression_mb": 973.1,
-      "vent": "calme, SE",
-      "pluie_mm": 0,
-      "jours_sans_pluie": 21
+      "precipitations_mm": 0,
+      "precipitations_source": "station de repli à 14 km (station du Val muette 13 h)",
+      "jours_sans_precipitations": 4,
+      "vent": "calme, du SE",
+      "pression_tendance": "stable"
     },
     "bird_of_the_day": {
       "taxon_common": "American Goldfinch",
@@ -29,13 +32,16 @@
       "confidence": 0.85
     },
     "sky": {
+      "for_date": "2026-11-20",
       "moon_phase": "Gibbeuse croissante",
       "moon_illumination_pct": 76,
       "moon_set_local": "01:54",
       "cloud_cover_pct": 13,
-      "planete_notable": "Saturne (alt. 23°)"
+      "planetes_notables": [
+        "Saturne (alt 23°)"
+      ]
     }
   },
-  "fragment_quote_id": "henry-david-thoreau-walden-1",
-  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne faire face qu'aux faits essentiels de l'existence, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, au moment de mourir, que je n'avais pas vécu."
+  "fragment_quote_id": "henry-david-thoreau-walden-3",
+  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je dis : que vos affaires soient au nombre de deux ou trois, et non de cent ou de mille."
 }

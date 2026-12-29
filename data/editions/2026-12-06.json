@@ -1,45 +1,49 @@
 {
   "entry_date": "2026-12-06",
-  "generated_at": "2026-12-29T01:04:20.499Z",
-  "resynthesized_from": "Froid sec et calme plat sur la vallée — les hivernants tiennent leurs postes sans se presser.",
-  "resynthesized_at": "2026-12-29T01:04:20.499Z",
+  "generated_at": "2026-12-29T01:39:39.124Z",
+  "resynthesized_at": "2026-12-29T01:39:39.124Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Froid sec et calme plat sur le Val enneigé — les hivernants tiennent le fort.",
-  "body_md": "La journée s'est ouverte à −8 °C et n'a guère dépassé −3 °C, le tout sous un vent qui touchait à peine les branches — quelques rafales à peine à sept kilomètres à l'heure en matinée, puis rien. Le baromètre descend doucement, 972,8 mb ce soir, et les 17 cm de neige au sol (relevé à quatorze kilomètres) amortissaient chaque son. La lumière a culminé vers onze heures, pâle et rase, avant de céder le terrain en milieu d'après-midi — en décembre, elle ne s'attarde pas.\n\nSix espèces seulement ont signé la journée, mais elles l'ont signé avec constance. La mésange à tête noire dominait largement, omniprésente dès l'aurore, avec cette façon qu'elle a de battre le sous-bois en équipe, syllabe par syllabe. Deux pics — le mineur et le chevelu — travaillaient l'écorce chacun de leur côté. Puis, vers quatorze heures, un sizerin flammé a traversé le silence en criant — une note brève, presque anodine, mais qui rappelait que la forêt boréale n'est pas loin. Le chardonneret jaune, lui, était là dès le matin : en hiver, il troque ses couleurs pour un olive terne, mais sa voix garde quelque chose d'estival, hors saison et sans complexe.",
-  "sky_narrative": "La lune, dernier croissant à 3 % d'illumination, se couchera peu après le coucher du soleil et ne gênera pas l'obscurité. Saturne sera visible dans la première partie de la nuit, à trente degrés au-dessus de l'horizon sud-est. La couverture nuageuse prévue autour de 55 % rendra le ciel partiellement dégagé par intermittence — quelques fenêtres entre les nuages, sans garantie.",
+  "summary": "Froid sec et calme plat sur le Val — les hivernants tiennent bon sous dix-sept centimètres de neige.",
+  "body_md": "La journée s'est tenue entre −8 °C au petit matin et −3 °C en milieu de journée, soit près de quatre degrés au-dessus de la normale de décembre. Pas un souffle : la rafale maximale enregistrée en fin de matinée n'a pas dépassé sept kilomètres à l'heure. La lumière était courte et blanche, le soleil ras au-dessus de la ligne d'arbres. La station du Val s'est tue pendant dix heures, batterie à plat avant l'aube ; les précipitations — nulles ce jour-là — ont été relevées par une station météo de repli à quatorze kilomètres.\n\nSix espèces seulement, et l'essentiel de l'activité s'est concentré entre sept et dix heures. La mésange à tête noire dominait, omniprésente et bruyante comme à son habitude par temps froid — Poecile atricapillus sait que le mouvement produit de la chaleur. Le geai bleu est venu en second, impérial et sonore. Mais c'est le chardonneret jaune qui retient l'attention ce soir : Spinus tristis, en plumage hivernal terne, s'attarde encore au Val alors que l'espèce déserte largement le nord à cette saison. Un pic mineur, un pic chevelu, et un sizerin flammé aperçu brièvement — six voix pour tenir la forêt.",
+  "sky_narrative": "La lune est un mince croissant à trois pour cent illuminé ; elle se couchera peu après le coucher du soleil et n'éclairera pas la nuit. Avec une couverture nuageuse prévue autour de cinquante-cinq pour cent, le ciel sera partiellement ouvert — Saturne, bien placée au sud-est avec une altitude de près de trente-deux degrés, sera la planète la plus accessible si une éclaircie survient.",
   "theme_tags": [
     "hiver",
     "froid",
-    "oiseaux-residents",
-    "neige",
-    "calme"
+    "oiseaux",
+    "hivernants",
+    "calme",
+    "neige"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -8.2,
       "temp_max_c": -2.7,
       "ecart_normale_c": 3.8,
-      "neige_au_sol_cm": 17,
       "vent": "calme plat",
-      "pression_mb": 972.8,
-      "pression_tendance": "baisse"
+      "rafale_max_kmh": 6.84,
+      "neige_au_sol_cm": 17,
+      "precipitations_jour_mm": 0,
+      "precipitations_source": "Station météo de repli à 14 km (station du Val muette 10 h)",
+      "pression_tendance": "down"
     },
     "bird_of_the_day": {
       "taxon_common": "American Goldfinch",
       "taxon_scientific": "Spinus tristis",
       "count": 12,
-      "confidence": 0.956
+      "note": "Présence notable en décembre, espèce en partie migratrice qui se raréfie au nord à cette saison."
     },
     "sky": {
+      "for_date": "2026-12-07",
       "moon_phase": "Dernier croissant",
       "moon_illumination_pct": 3.3,
-      "cloud_cover_pct": 55,
+      "moon_set": "2026-12-07T19:26:34Z",
+      "cloud_cover_night_pct": 55,
       "planetes_notables": [
-        "Saturne (alt +31°)"
+        "Saturne (alt. 31,7°, mag. 0,6)"
       ]
     }
   },
-  "fragment_quote_id": "henry-david-thoreau-walden-1",
-  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne faire face qu'aux faits essentiels de la vie, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
+  "fragment_quote_id": "henry-david-thoreau-walden-2",
+  "fragment_translation_fr": "La masse des hommes mènent des vies de désespoir tranquille."
 }

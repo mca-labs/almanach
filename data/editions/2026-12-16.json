@@ -1,52 +1,45 @@
 {
   "entry_date": "2026-12-16",
-  "generated_at": "2026-12-29T01:08:02.434Z",
-  "resynthesized_from": "Le Val tient à zéro degré, calme et sec depuis treize jours — l'hiver s'est installé sans fracas.",
-  "resynthesized_at": "2026-12-29T01:08:02.434Z",
+  "generated_at": "2026-12-29T01:43:06.197Z",
+  "resynthesized_at": "2026-12-29T01:43:06.197Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
-  "title": null,
-  "summary": "Journée suspendue entre zéro et zéro — le thermomètre n'a pas bougé, la mésange a tenu la forêt à bout de voix.",
-  "body_md": "La station est restée muette presque toute la journée — vingt et une heures de silence — et les quelques relevés qui ont filtré disent l'essentiel : zéro virgule trois degrés au plus chaud, moins zéro trois au plus frais, un vent calme du nord-est qui n'a jamais dépassé dix kilomètres à l'heure. La pression se tenait basse, à 956 millibars, sans tendance affirmée. La mesure du jour — 0,9 mm de précipitations — vient d'une station à quatorze kilomètres : ici même, le capteur n'a rien enregistré. C'est le genre de journée qui ne se raconte pas par ses extrêmes, mais par sa densité tranquille.\n\nTrois espèces seulement, et l'une d'elles dominait tout : la mésange à tête noire, Poecile atricapillus, 641 détections sur 688. Elle a commencé à l'aube — un pic à 196 détections à sept heures — et n'a presque pas lâché jusqu'à la mi-journée. Le geai bleu s'est fait entendre quarante-six fois, et le pic mineur a pointé une seule fois, en tout début d'après-midi. En décembre, à ces températures frôlant le point de congélation, la mésange gratte l'écorce et les recoins du sous-bois pour débusquer larves et œufs d'insectes : elle ne chôme jamais, et ce jour-là, elle était seule à donner l'impression que la forêt vivait encore.",
-  "sky_narrative": "La nuit qui s'ouvre sera partagée presque à égalité entre ciel dégagé et nuages — couverture aux alentours de 53 %. La Lune est au premier quartier, à peine à moitié illuminée, et ne se couchera pas avant l'aube ; elle brouillera les fonds sombres, mais laissera tout de même de la place aux fenêtres claires. Les Ursides approchent : leur pic est prévu dans cinq jours, le 22 décembre, avec un taux d'environ dix filantes par heure au maximum — quelques-unes pourraient traverser les éclaircies cette nuit, à surveiller après la fin du crépuscule astronomique.",
+  "title": "Mésanges sous le dégel",
+  "summary": "Un dégel discret couvre la vallée — les mésanges occupent le silence.",
+  "body_md": "La journée a tenu dans un souffle : zéro virgule trois degré au plus chaud, le thermomètre qui n'a presque pas bougé de part et d'autre du point de congélation. La station du Val s'est tue pendant vingt et une heures, sa batterie à plat faute de soleil suffisant ; c'est une station de repli à quatorze kilomètres qui a mesuré les 0,9 mm de précipitations tombées sur la région. Le vent soufflait du NE, calme, à peine perceptible. La pression restait basse, le ciel fermé. Une journée de transition, sans tranchant.\n\nLes mésanges à tête noire ont rempli l'espace sonore de sept heures à quatorze heures, puis une seconde vague en après-midi — 641 détections, à elles seules, sur les 688 de la journée. Le geai bleu s'est manifesté quelques fois, bref et tonitruant. Et vers midi et quart, une seule détection du pic mineur : un coup sec quelque part dans un arbre mort, puis plus rien. Trois espèces pour tout le Val. En décembre, c'est suffisant.",
+  "sky_narrative": "La lune, au premier quartier, se lèvera en début de soirée et éclairera la moitié du ciel tant que la couverture nuageuse — prévue à environ 53 % — le permettra ; elle ne se couchera pas avant l'aube. Les Ursides approchent : leur pic est dans cinq jours, le 22 décembre, avec une cadence d'une dizaine de météores à l'heure au maximum — cette nuit, les premières filantes sont possibles après la fin du crépuscule astronomique, mais la demi-lune et les nuages en réduiront le nombre visible.",
   "theme_tags": [
     "hiver",
-    "gel",
+    "dégel",
     "mésange",
-    "silence",
-    "forêt",
-    "pression-basse"
+    "vent-calme",
+    "journée-ordinaire"
   ],
   "highlights": {
     "weather": {
-      "temp_min_c": -0.3,
       "temp_max_c": 0.3,
+      "temp_min_c": -0.3,
       "ecart_normale_c": 5,
-      "precipitations_jour_mm": 0.9,
-      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "precipitations_mm": 0.9,
+      "precipitations_source": "Station de repli ECCC (MRC de Charlevoix), à 14 km",
       "pression_mb": 956.8,
-      "vent_qualificatif": "calme",
-      "vent_direction": "NE"
+      "pression_categorie": "basse",
+      "vent": "calme, du NE, rafale max 10 km/h",
+      "note": "Station du Val muette 21 h (batterie déchargée)"
     },
     "bird_of_the_day": {
       "taxon_common": "Black-capped Chickadee",
       "taxon_scientific": "Poecile atricapillus",
       "count": 641,
-      "total_detections": 688,
-      "unique_species": 3
+      "total_species": 3,
+      "note": "Espèce dominante, 93 % des détections du jour"
     },
     "sky": {
-      "for_date": "2026-12-17",
-      "moon_phase": "Premier quartier",
-      "moon_illumination_pct": 50,
-      "cloud_cover_night_pct": 52.6,
-      "meteor_shower": {
-        "title": "Ursides",
-        "peak_date": "2026-12-22",
-        "days_to_peak": 5,
-        "zhr": 10
-      }
+      "moon_phase": "Premier quartier (50 % illuminée)",
+      "moon_rise": "16 h 42 (heure locale)",
+      "cloud_cover_pct": 53,
+      "meteor_shower": "Ursides — pic le 22 décembre, dans 5 jours (ZHR ~10)"
     }
   },
-  "fragment_quote_id": "jules-renard-histoires-naturelles-cafard",
+  "fragment_quote_id": "jules-renard-histoires-naturelles-ver-luisant",
   "fragment_translation_fr": null
 }

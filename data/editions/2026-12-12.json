@@ -1,20 +1,19 @@
 {
   "entry_date": "2026-12-12",
-  "generated_at": "2026-12-29T01:06:21.197Z",
-  "resynthesized_from": "Froid sec et calme du nord — la forêt tourne au ralenti, fidèle à ses quatre espèces d'hiver.",
-  "resynthesized_at": "2026-12-29T01:06:21.197Z",
+  "generated_at": "2026-12-29T01:41:25.954Z",
+  "resynthesized_at": "2026-12-29T01:41:25.954Z",
   "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Froid sec et calme sur la forêt — les mésanges tiennent le val depuis l'aube, et le baromètre monte.",
-  "body_md": "Cinq jours sans précipitations, dix-huit centimètres de neige au sol relevés à quatorze kilomètres, et ce matin un mercure qui n'a pas dépassé zéro virgule un : c'est l'hiver installé, sans discussion. Le vent est resté presque nul toute la journée, du nord, à peine perceptible. La pression monte. L'air était sec et clair, et la lumière de midi a touché les arbres avec cette qualité rasante propre aux jours courts — brève, précise, sans chaleur.\n\nLes oiseaux se sont fait entendre tôt, entre sept et onze heures, puis presque plus rien. Les mésanges à tête noire ont dominé sans partage : cent soixante-seize détections sur cent quatre-vingt-cinq. Parmi elles, une mésange à tête brune — une seule, en fin d'après-midi — a glissé une note différente dans le registre. Poecile hudsonicus descend rarement si bas dans la vallée en hiver ; elle préfère les pessières denses des hauteurs, où elle cache des graines sous l'écorce et les retrouve des semaines plus tard. Sa présence ici ce jour-là n'appelle aucune explication — c'est une visite, et ça suffit.",
-  "sky_narrative": "La nuit qui s'ouvre sera partagée : environ la moitié du ciel sous les nuages, l'autre dégagée. Un croissant de lune — à peine quinze pour cent éclairé — se couchera peu après deux heures du matin, laissant le fond du ciel sombre pour les heures qui suivent. C'est la veille du pic des Géminides, prévu le 14 décembre avec un taux théorique de cent cinquante météores à l'heure ; dès ce soir, les premières filantes seront déjà présentes, et la couverture nuageuse partielle en laissera peut-être passer quelques-unes entre les éclaircies. Saturne sera visible en début de nuit, bien posé à trente-cinq degrés au-dessus de l'horizon sud-est.",
+  "summary": "Cinq jours sans précipitations, dix-huit centimètres de neige au sol et un froid vif qui remonte lentement vers zéro — la mésange à tête brune a passé la tête hors du couvert.",
+  "body_md": "La station du Val s'est tue dix heures cette nuit-là, sa batterie à bout dans le froid : c'est une station météo de repli, à quatorze kilomètres, qui a fourni le chiffre du jour — rien, zéro millimètre. Le baromètre monte, le vent souffle du nord sans insister, moins de deux kilomètres à l'heure en moyenne. Le mercure est remonté de −10,1 °C au petit matin jusqu'à 0,1 °C en fin de matinée, puis a replongé tout l'après-midi. Dix-huit centimètres de neige tiennent au sol. C'est une journée d'hiver installé, sans nuance ni surprise — ce que décembre sait faire de mieux.\n\nQuatre espèces seulement, mais 185 détections : la mésange à tête noire dominait le sous-bois avec une constance remarquable, 176 signaux entre l'aube et midi. Puis les détections ont chuté brusquement à onze heures — le pic de lumière à midi, 85 765 lux, a peut-être redistribué les présences. L'oiseau du jour, lui, n'a parlé qu'une fois : Poecile hudsonicus, la mésange à tête brune, entendue peu avant seize heures. Elle est l'oiseau de la forêt boréale profonde, celle qui n'hésite pas devant le froid et les épinettes serrées. Une détection, une seule, à confiance modérée — mais le fait est là.",
+  "sky_narrative": "Les Géminides approchent de leur pic : il est dans une nuit, le 14 décembre, avec un taux horaire théorique de 150 filantes. Ce soir, le ciel sera à moitié couvert — 47 % de nuages —, ce qui compromettra une partie du spectacle, mais le croissant de lune ne représentera que 15 % d'illumination et se couchera peu après deux heures du matin, laissant le ciel s'obscurcir pour ce qui traversera les éclaircies. Saturne sera visible en soirée, à 35° de hauteur vers le sud-est, avant de s'incliner vers l'horizon.",
   "theme_tags": [
     "hiver",
     "froid",
-    "oiseaux",
-    "mésange",
-    "calme",
-    "météores"
+    "oiseaux-residents",
+    "neige",
+    "meteores",
+    "silence"
   ],
   "highlights": {
     "weather": {
@@ -25,25 +24,33 @@
       "precipitations_jour_mm": 0,
       "jours_depuis_dernieres_precipitations": 5,
       "pression_tendance": "up",
-      "vent": "calme, du N"
+      "vent_qualificatif": "calme",
+      "source_note": "Station du Val muette 10 h ; mesure relevée à 14 km (station ECCC CHARLEVOIX MRC)."
     },
     "bird_of_the_day": {
       "taxon_common": "Boreal Chickadee",
       "taxon_scientific": "Poecile hudsonicus",
       "count": 1,
-      "observed_at": "2026-12-12T10:32:05-05:00"
+      "confidence": 0.625,
+      "observed_at": "2026-12-12T10:32:05-05:00",
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261212-153201.flac"
     },
     "sky": {
       "moon_phase": "Premier croissant",
-      "moon_illumination_pct": 14.8,
+      "moon_illumination_pct": 15,
       "moon_set": "2026-12-14T01:11:41Z",
       "cloud_cover_night_pct": 47,
-      "meteor_shower": "Géminides — pic dans 1 j (ZHR 150)",
+      "meteor_shower": {
+        "name": "Géminides",
+        "peak_date": "2026-12-14",
+        "days_to_peak": 1,
+        "zhr": 150
+      },
       "planets_notable": [
-        "Saturne (alt 34.7°)"
+        "Saturne (alt 34.7°, sud-est)"
       ]
     }
   },
-  "fragment_quote_id": "john-burroughs-wake-robin-9",
-  "fragment_translation_fr": "Le pissenlit me dit quand guetter l'hirondelle, la violette dentée quand attendre la grive des bois ; et lorsque j'ai trouvé le trille en fleur, je sais que la saison est véritablement ouverte."
+  "fragment_quote_id": "henry-david-thoreau-walden-1",
+  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne faire face qu'aux faits essentiels de la vie, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
 }

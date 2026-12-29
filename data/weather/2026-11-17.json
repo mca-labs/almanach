@@ -116,5 +116,34 @@
     "qualifier": "calme"
   },
   "rain_week_total_mm": 0,
-  "rain_days_since": 19
+  "rain_days_since": 19,
+  "station_silent_hours": 5,
+  "snow_on_ground_cm": 5,
+  "snow_source": "eccc:CHARLEVOIX (MRC)",
+  "precip_day_mm": 0,
+  "precip_source": "station",
+  "precip_note": null,
+  "records": {
+    "precip": {
+      "rank": 18,
+      "of_years": 18,
+      "previous_best": 43.5,
+      "previous_year": 2010,
+      "value": 0
+    },
+    "temp_max": {
+      "rank": 7,
+      "of_years": 28,
+      "previous_best": 13.5,
+      "previous_year": 2006,
+      "value": 4.6
+    },
+    "source": "eccc:CHARLEVOIX (MRC)",
+    "span": [
+      1997,
+      2026
+    ]
+  },
+  "precip_week_total_mm": 11.5,
+  "precip_days_since": 2
 }
