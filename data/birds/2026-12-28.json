@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-28",
+  "total_detections": 400,
+  "unique_species": 3,
+  "top_species": [
+    {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 394,
+      "max_confidence": 0.9871635437011719,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261228-175948.flac"
+    },
+    {
+      "taxon_common": "Common Raven",
+      "taxon_scientific": "Corvus corax",
+      "count": 4,
+      "max_confidence": 0.9960740804672241,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261228-134149.flac"
+    },
+    {
+      "taxon_common": "American Tree Sparrow",
+      "taxon_scientific": "Spizelloides arborea",
+      "count": 2,
+      "max_confidence": 0.8633176684379578,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261228-163139.flac"
+    }
+  ],
+  "other_species": [],
+  "bird_of_the_day": {
+    "taxon_common": "American Tree Sparrow",
+    "taxon_scientific": "Spizelloides arborea",
+    "confidence": 0.8633176684379578,
+    "observed_at": "2026-12-28T11:31:40-05:00",
+    "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261228-163139.flac"
+  },
+  "hourly_detections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    65,
+    92,
+    49,
+    38,
+    14,
+    101,
+    41,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
