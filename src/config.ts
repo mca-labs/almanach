@@ -32,6 +32,13 @@ export interface AlmanachConfig {
     tempest_station_id: string;
     birdweather_station_id: string;
   };
+  fallback: {
+    eccc_station_name: string;
+    eccc_climate_id: string;
+    eccc_station_distance_km: number;
+    silent_hours_threshold: number;
+    backfill_days: number;
+  };
   prompts: {
     rules: string;
     voice: string;

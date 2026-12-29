@@ -116,5 +116,13 @@
     "qualifier": "calme plat"
   },
   "rain_week_total_mm": 0,
-  "rain_days_since": 7
+  "rain_days_since": 7,
+  "station_silent_hours": 4,
+  "snow_on_ground_cm": 18,
+  "snow_source": "eccc:CHARLEVOIX (MRC)",
+  "precip_day_mm": 0,
+  "precip_source": "station",
+  "precip_note": null,
+  "precip_week_total_mm": 41.300000000000004,
+  "precip_days_since": 3
 }

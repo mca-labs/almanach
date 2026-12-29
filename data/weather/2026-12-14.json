@@ -100,5 +100,13 @@
   "pressure": null,
   "wind": null,
   "rain_week_total_mm": 0,
-  "rain_days_since": 11
+  "rain_days_since": 11,
+  "station_silent_hours": 24,
+  "snow_on_ground_cm": 18,
+  "snow_source": "eccc:CHARLEVOIX (MRC)",
+  "precip_day_mm": 36.9,
+  "precip_source": "eccc:CHARLEVOIX (MRC)",
+  "precip_note": "Station du Val muette 24 h ce jour-là ; mesure relevée à 14 km.",
+  "precip_week_total_mm": 36.9,
+  "precip_days_since": 0
 }

@@ -96,15 +96,25 @@ Règles de CONTENU non négociables (cf. prompts/editorial-rules.md) :
 - N'invente AUCUNE donnée. Si une mesure ou une espèce manque, ne la mentionne pas.
 - AUCUNE DURÉE SANS CHAMP. Toute affirmation portant sur une période plus longue que
   la journée décrite doit venir d'un champ de "derived", cité tel quel :
-  • durée d'un temps sec → "jours_depuis_derniere_pluie" UNIQUEMENT ;
+  • durée d'un temps sec → "jours_depuis_dernieres_precipitations" UNIQUEMENT ;
   • durée depuis un orage → "jours_depuis_dernier_orage" UNIQUEMENT ;
-  • cumul de pluie sur la semaine → "pluie_7j_total_mm" UNIQUEMENT.
+  • cumul sur la semaine → "precipitations_7j_total_mm" UNIQUEMENT.
   Si le champ vaut null, la durée est inconnue : n'écris RIEN à son sujet.
-  "pluie_jour_mm" ne concerne QUE la journée décrite — un 0 ne dit rien de la veille
+  "precipitations_jour_mm" ne concerne QUE la journée décrite — un 0 ne dit rien de la veille
   et n'autorise jamais « depuis des jours », « depuis une semaine », « la semaine a
   été sèche » ni aucune formule équivalente. Ne transpose pas non plus la durée d'un
   champ à un autre phénomène (un ciel sans éclairs depuis trois jours ne dit rien
   de la pluie). Dans le doute, décris la journée seule.
+- PRÉCIPITATIONS, PAS PLUIE. La grandeur fournie est un total de précipitations
+  toutes formes confondues : sa forme (pluie, neige, grésil) n'est PAS connue.
+  Écris « il est tombé 7 mm », « 130 mm sur la semaine » — jamais « il a plu
+  7 mm » ni « la neige a couvert le sol », sauf si "neige_au_sol_cm" l'établit.
+  Le capteur du Val est haptique : il compte des impacts de gouttes et ne voit
+  pas la neige, donc un zéro venant de lui ne prouve aucune sécheresse en hiver.
+- DIS D'OÙ VIENT LA MESURE. Quand "precipitations_source" ne vaut pas « station »,
+  le chiffre a été relevé ailleurs qu'au Val. Si tu le cites, dis-le simplement
+  (« relevé à quatorze kilomètres »). Ne le présente jamais comme une mesure
+  prise ici. Même règle pour "neige_au_sol_cm", qui n'est jamais mesurée au Val.
 - AUCUN DÉCOR INVENTÉ. N'affirme jamais l'existence d'un élément de terrain précis
   (un arbre nommé, une souche, un sentier, une mangeoire, un ruisseau) qui n'apparaît
   pas dans les données. Si la phrase a besoin d'un support, reste indéfini et générique :
@@ -146,9 +156,11 @@ export function buildDerived(ctx: SynthesisContext) {
   const tempAvg = w?.air_temp_avg_c ?? mean(w?.hourly_temps_c);
   const normAvg = mean(w?.hourly_norm_c);
   return {
-    pluie_jour_mm: round(w?.rain_day_final_mm ?? null),
-    pluie_7j_total_mm: round(w?.rain_week_total_mm ?? null),
-    jours_depuis_derniere_pluie: w?.rain_days_since ?? null,
+    precipitations_jour_mm: round(w?.precip_day_mm ?? null),
+    precipitations_source: w?.precip_source ?? null,
+    neige_au_sol_cm: w?.snow_on_ground_cm ?? null,
+    precipitations_7j_total_mm: round(w?.precip_week_total_mm ?? null),
+    jours_depuis_dernieres_precipitations: w?.precip_days_since ?? null,
     jours_depuis_dernier_orage: w?.lightning?.last_storm?.days_ago ?? null,
     temp_min_c: round(w?.air_temp_min_c ?? null),
     temp_max_c: round(w?.air_temp_max_c ?? null),

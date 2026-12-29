@@ -67,7 +67,17 @@ export interface WeatherDaily {
       | null;
   } | null;
   rain_day_final_mm: number | null;
-  rain_week_total_mm?: number | null;
+  /** Précipitations du jour, toutes formes — la grandeur de référence. */
+  precip_day_mm?: number | null;
+  /** « station », « eccc:NOM », ou null quand la mesure est inconnue. */
+  precip_source?: string | null;
+  precip_note?: string | null;
+  precip_week_total_mm?: number | null;
+  precip_days_since?: number | null;
+  /** Neige au sol (cm) — jamais mesurée au Val, toujours une source externe. */
+  snow_on_ground_cm?: number | null;
+  snow_source?: string | null;
+  station_silent_hours?: number | null;
   solar_rad_avg_wm2: number | null;
   lux_peak: { hour: number; value_lux: number } | null;
   hourly_lux_avg?: (number | null)[];

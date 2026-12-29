@@ -1,0 +1,4 @@
+{
+  "_doc": "Corrections manuelles des précipitations. PRIORITAIRES sur le repli automatique ECCC : le dernier mot revient à l'observateur, qui était sur place. Chaque entrée doit porter sa source et sa raison — une valeur sans provenance serait une invention de plus.\n\nVide aujourd'hui, et c'est voulu : les onze jours de décembre 2026 (241 mm que la station n'avait pas vus) ont d'abord été corrigés ici à la main, puis la bascule automatique a été construite et recalcule exactement les mêmes valeurs. Garder les deux aurait créé deux sources de vérité qui peuvent diverger. Le mécanisme reste là pour les cas où ECCC a tort ou se tait, par exemple quand l'observateur a vu de la pluie là où les stations voisines ont relevé de la neige.\n\nFormat : \"YYYY-MM-DD\": { \"precip_day_mm\": 12.3, \"source\": \"observation sur place\", \"reason\": \"…\", \"applied_at\": \"YYYY-MM-DD\" }",
+  "days": {}
+}

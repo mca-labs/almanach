@@ -77,6 +77,15 @@ jobs:
           fi
           npm run daily -- $ARGS
 
+      - name: Rattrapage précipitations (ECCC publie avec ~24 h de retard)
+        env:
+          TZ: America/Toronto
+        # Non bloquant : si ECCC est indisponible, l'édition du jour reste
+        # publiée avec la précipitation à « inconnu », ce qui est honnête.
+        # La passe du lendemain comblera.
+        continue-on-error: true
+        run: npm run backfill:precip
+
       - name: Commit & push data/
         run: |
           git config user.name "github-actions[bot]"

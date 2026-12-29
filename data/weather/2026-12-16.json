@@ -116,5 +116,11 @@
     "qualifier": "calme"
   },
   "rain_week_total_mm": 0,
-  "rain_days_since": 13
+  "rain_days_since": 13,
+  "station_silent_hours": 21,
+  "precip_day_mm": 0.9,
+  "precip_source": "eccc:CHARLEVOIX (MRC)",
+  "precip_note": "Station du Val muette 21 h ce jour-là ; mesure relevée à 14 km.",
+  "precip_week_total_mm": 68.5,
+  "precip_days_since": 0
 }

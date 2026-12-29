@@ -10,6 +10,7 @@
   },
   "scripts": {
     "daily": "tsx src/cli.ts",
+    "backfill:precip": "tsx scripts/backfill-precip.ts",
     "site:dev": "astro dev --root site",
     "site:build": "astro build --root site",
     "site:check": "astro check --root site",

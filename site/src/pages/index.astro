@@ -44,6 +44,8 @@ const emptyQuote = entry === null ? await randomQuote() : null;
 
 // --- Helpers ---
 const TZ = config.location.timezone;
+// Distance de la station de repli — affichée dès qu'une mesure ne vient pas du Val.
+const FALLBACK_KM = config.fallback.eccc_station_distance_km;
 function frenchDateLine(iso: string): { hier: string; ed: string } {
   const d = new Date(`${iso}T12:00:00Z`);
   const long = new Intl.DateTimeFormat('fr-CA', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' }).format(d);
@@ -539,14 +541,35 @@ const LUX_PEAK_PCT: number = LUX_PEAK_VALUE !== null ? Math.max(0, Math.min(100,
             )}
           </div>
           <div class="stat">
-            <div class="k">Pluie 24&nbsp;h</div>
-            <div class="v">{fmtMm(weather?.rain_day_final_mm)}&nbsp;<small>mm</small></div>
-            {weather?.rain_week_total_mm != null ? (
-              <div class="sub">{weather.rain_week_total_mm.toFixed(1).replace('.', ',')}&nbsp;mm depuis une semaine</div>
+            <div class="k">Précipitations 24&nbsp;h</div>
+            <div class="v">
+              {weather?.precip_day_mm != null
+                ? <>{fmtMm(weather.precip_day_mm)}&nbsp;<small>mm</small></>
+                : <small>non mesuré</small>}
+            </div>
+            {weather?.precip_week_total_mm != null ? (
+              <div class="sub">{weather.precip_week_total_mm.toFixed(1).replace('.', ',')}&nbsp;mm depuis une semaine</div>
             ) : (
-              (weather?.rain_day_final_mm ?? 0) === 0 && <div class="sub">sec</div>
+              weather?.precip_day_mm == null && <div class="sub">station muette&nbsp;; relevé en attente</div>
             )}
           </div>
+          {weather?.precip_source && weather.precip_source !== 'station' && (
+            <div class="stat">
+              <div class="k">Relevé de repli</div>
+              <div class="v"><small>{weather.precip_source.replace(/^eccc:/, '')}</small></div>
+              <div class="sub">
+                mesure prise à {FALLBACK_KM}&nbsp;km, pas au Val
+                {weather.station_silent_hours ? ` — station muette ${weather.station_silent_hours}\u00a0h` : ''}
+              </div>
+            </div>
+          )}
+          {weather?.snow_on_ground_cm != null && (
+            <div class="stat">
+              <div class="k">Neige au sol</div>
+              <div class="v">{weather.snow_on_ground_cm}&nbsp;<small>cm</small></div>
+              <div class="sub">relevé à {FALLBACK_KM}&nbsp;km — la station du Val ne mesure pas la neige</div>
+            </div>
+          )}
           <div class="stat">
             <div class="k">Pression</div>
             {weather?.pressure?.mb_now != null ? (

@@ -13,7 +13,9 @@ import {
   type WeatherDaily,
 } from '../src/sources/tempest.js';
 import { readJson, writeJson } from '../src/util/json.js';
-import { daysSinceRain } from '../src/util/weather-history.js';
+import { daysSincePrecip, precipWeekTotal } from '../src/util/weather-history.js';
+import { resolvePrecip } from '../src/util/precip.js';
+import { fetchEcccPrecip } from '../src/sources/eccc.js';
 
 const DATA_DIR = 'data';
 
@@ -52,17 +54,13 @@ async function main(): Promise<void> {
   const n = await computeHistoricalNorm(date, `${DATA_DIR}/weather`);
   w.hourly_norm_c = n.hourly_norm_c;
   w.norm_years_used = n.norm_years_used;
-  // Total pluie semaine
-  let weekTotal = w.rain_day_final_mm ?? 0;
-  const base = new Date(`${date}T12:00:00Z`);
-  for (let d = 1; d <= 6; d++) {
-    const probe = new Date(base.getTime() - d * 86400000);
-    const ds = probe.toISOString().slice(0, 10);
-    const past = await readJson<{ rain_day_final_mm?: number | null }>(`${DATA_DIR}/weather/${ds}.json`);
-    weekTotal += past?.rain_day_final_mm ?? 0;
-  }
-  w.rain_week_total_mm = weekTotal;
-  w.rain_days_since = await daysSinceRain(date, w.rain_day_final_mm);
+  const eccc = await fetchEcccPrecip(date, date).catch(() => new Map());
+  await resolvePrecip(date, w, eccc);
+
+  // Dérivés : une seule implémentation, partagée avec daily.ts et la passe de
+  // rattrapage, pour que les trois chemins d'écriture ne puissent pas diverger.
+  w.precip_week_total_mm = await precipWeekTotal(date, w.precip_day_mm ?? null);
+  w.precip_days_since = await daysSincePrecip(date, w.precip_day_mm ?? null);
   if (w.lightning.count_total > 0) {
     w.lightning.last_storm = {
       count: w.lightning.count_total,

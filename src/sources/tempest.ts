@@ -56,15 +56,26 @@ export interface WeatherDaily {
       | null;
   } | null;
   rain_day_final_mm: number | null;
-  /** Total des précipitations sur 7 jours (incluant le jour courant). Calculé par daily.ts. */
-  rain_week_total_mm?: number | null;
   /**
-   * Jours écoulés depuis la dernière pluie mesurable (> 0,2 mm), jour courant
-   * inclus : 0 = il a plu aujourd'hui, 1 = hier. `null` si inconnaissable
-   * (aucune pluie sur l'historique disponible, ou trou dans les fichiers).
-   * Calculé par daily.ts — pendant de `lightning.last_storm.days_ago`.
+   * Précipitations du jour, toutes formes — la grandeur de référence de
+   * l'almanach. Vient de la station quand elle a veillé, d'Environnement Canada
+   * quand elle était muette, d'une correction manuelle quand l'observateur
+   * tranche. `null` = inconnu, jamais « sec ».
    */
-  rain_days_since?: number | null;
+  precip_day_mm?: number | null;
+  /** « station », « eccc:NOM », ou null quand la valeur est inconnue. Toujours renseigné sinon. */
+  precip_source?: string | null;
+  /** Pourquoi la mesure ne vient pas de la station, le cas échéant. */
+  precip_note?: string | null;
+  /** Heures sans aucune mesure dans la journée — signature des pannes de batterie. */
+  station_silent_hours?: number | null;
+  /** Neige au sol (cm). La station ne mesure pas la neige : toujours une source externe. */
+  snow_on_ground_cm?: number | null;
+  snow_source?: string | null;
+  /** Total de précipitations sur 7 jours. `null` si un jour de la fenêtre est inconnu. */
+  precip_week_total_mm?: number | null;
+  /** Jours depuis les dernières précipitations mesurables. `null` si inconnaissable. */
+  precip_days_since?: number | null;
   solar_rad_avg_wm2: number | null;
   /** Pic de luminosité du jour : heure locale (0..23) et valeur en lux (illuminance Tempest). */
   lux_peak: { hour: number; value_lux: number } | null;
