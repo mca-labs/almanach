@@ -105,6 +105,18 @@ Règles de CONTENU non négociables (cf. prompts/editorial-rules.md) :
   été sèche » ni aucune formule équivalente. Ne transpose pas non plus la durée d'un
   champ à un autre phénomène (un ciel sans éclairs depuis trois jours ne dit rien
   de la pluie). Dans le doute, décris la journée seule.
+- AUCUN SUPERLATIF SANS SÉRIE. « La journée la plus X », « un record », « du
+  jamais vu », « comme rarement » : ces jugements exigent un historique. Tu ne
+  peux les écrire QUE depuis "records_du_jour", jamais par intuition, même
+  quand le chiffre paraît spectaculaire.
+  Lis ce champ ainsi : "rank" vaut 1 pour un record, 2 pour un deuxième rang,
+  etc. ; "of_years" dit sur combien d'années mesurées ; "previous_best" et
+  "previous_year" donnent la marque précédente. Un rang 1 s'annonce comme un
+  record en nommant la série (« le plus fort des dix-huit années mesurées »).
+  Un rang 2 ou plus n'est PAS un record : ne le présente jamais comme tel —
+  tu peux le situer (« derrière les 48 mm de 2020 ») ou te taire.
+  Si "records_du_jour" vaut null, aucun superlatif n'est permis : le chiffre
+  brut suffit, « 119,9 mm en une journée » est déjà fort et reste vrai.
 - PRÉCIPITATIONS, PAS PLUIE. La grandeur fournie est un total de précipitations
   toutes formes confondues : sa forme (pluie, neige, grésil) n'est PAS connue.
   Écris « il est tombé 7 mm », « 130 mm sur la semaine » — jamais « il a plu
@@ -159,6 +171,7 @@ export function buildDerived(ctx: SynthesisContext) {
     precipitations_jour_mm: round(w?.precip_day_mm ?? null),
     precipitations_source: w?.precip_source ?? null,
     neige_au_sol_cm: w?.snow_on_ground_cm ?? null,
+    records_du_jour: w?.records ?? null,
     precipitations_7j_total_mm: round(w?.precip_week_total_mm ?? null),
     jours_depuis_dernieres_precipitations: w?.precip_days_since ?? null,
     jours_depuis_dernier_orage: w?.lightning?.last_storm?.days_ago ?? null,

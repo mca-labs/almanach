@@ -1,29 +1,31 @@
 {
   "entry_date": "2026-12-16",
-  "generated_at": "2026-12-17T10:53:32.686Z",
+  "generated_at": "2026-12-29T01:08:02.434Z",
+  "resynthesized_from": "Le Val tient à zéro degré, calme et sec depuis treize jours — l'hiver s'est installé sans fracas.",
+  "resynthesized_at": "2026-12-29T01:08:02.434Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Le Val tient à zéro degré, calme et sec depuis treize jours — l'hiver s'est installé sans fracas.",
-  "body_md": "Treize jours sans pluie, et le thermomètre qui flotte entre -0,3 et 0,3 degré comme s'il ne savait pas trancher : c'est un hiver qui hésite sur le seuil. La pression reste basse, à 956,8 mb, mais le vent du NE n'a guère soufflé — deux kilomètres à l'heure en moyenne, une rafale de dix kilomètres à midi, puis plus rien. La lumière de midi atteignait à peine 40 000 lux ; les journées sont courtes, déjà taillées à l'os.\n\nTrois espèces seulement ont tenu la forêt aujourd'hui, et c'est la mésange à tête noire qui a porté presque tout le poids du registre — 641 détections sur 688, du lever au coucher, à peine interrompues. Elle cherchait dans l'écorce, dans les crevasses des troncs morts, méthodique comme elle l'est toujours quand le froid dessine les frontières. Le geai bleu a lancé ses cris par intermittence, et le pic mineur a signé une seule apparition, discrète, en milieu d'après-midi. Le Val n'est pas silencieux — il est simplement réduit à l'essentiel.",
-  "sky_narrative": "La nuit qui s'ouvre sera partagée : un premier quartier de Lune illuminera la première moitié du ciel, avec une couverture nuageuse d'environ 53 % qui rendra les observations aléatoires. Saturne sera bien positionné, à 36 degrés de hauteur, offrant la cible la plus stable de la nuit. Dans cinq jours, les Ursides atteindront leur pic — dix météores à l'heure au maximum —, et cette nuit en marque l'approche silencieuse.",
+  "summary": "Journée suspendue entre zéro et zéro — le thermomètre n'a pas bougé, la mésange a tenu la forêt à bout de voix.",
+  "body_md": "La station est restée muette presque toute la journée — vingt et une heures de silence — et les quelques relevés qui ont filtré disent l'essentiel : zéro virgule trois degrés au plus chaud, moins zéro trois au plus frais, un vent calme du nord-est qui n'a jamais dépassé dix kilomètres à l'heure. La pression se tenait basse, à 956 millibars, sans tendance affirmée. La mesure du jour — 0,9 mm de précipitations — vient d'une station à quatorze kilomètres : ici même, le capteur n'a rien enregistré. C'est le genre de journée qui ne se raconte pas par ses extrêmes, mais par sa densité tranquille.\n\nTrois espèces seulement, et l'une d'elles dominait tout : la mésange à tête noire, Poecile atricapillus, 641 détections sur 688. Elle a commencé à l'aube — un pic à 196 détections à sept heures — et n'a presque pas lâché jusqu'à la mi-journée. Le geai bleu s'est fait entendre quarante-six fois, et le pic mineur a pointé une seule fois, en tout début d'après-midi. En décembre, à ces températures frôlant le point de congélation, la mésange gratte l'écorce et les recoins du sous-bois pour débusquer larves et œufs d'insectes : elle ne chôme jamais, et ce jour-là, elle était seule à donner l'impression que la forêt vivait encore.",
+  "sky_narrative": "La nuit qui s'ouvre sera partagée presque à égalité entre ciel dégagé et nuages — couverture aux alentours de 53 %. La Lune est au premier quartier, à peine à moitié illuminée, et ne se couchera pas avant l'aube ; elle brouillera les fonds sombres, mais laissera tout de même de la place aux fenêtres claires. Les Ursides approchent : leur pic est prévu dans cinq jours, le 22 décembre, avec un taux d'environ dix filantes par heure au maximum — quelques-unes pourraient traverser les éclaircies cette nuit, à surveiller après la fin du crépuscule astronomique.",
   "theme_tags": [
     "hiver",
-    "froid",
-    "oiseaux",
+    "gel",
     "mésange",
     "silence",
-    "sécheresse"
+    "forêt",
+    "pression-basse"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -0.3,
       "temp_max_c": 0.3,
       "ecart_normale_c": 5,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 13,
-      "wind_label": "calme",
-      "wind_direction": "du NE",
+      "precipitations_jour_mm": 0.9,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
       "pression_mb": 956.8,
-      "pression_categorie": "basse"
+      "vent_qualificatif": "calme",
+      "vent_direction": "NE"
     },
     "bird_of_the_day": {
       "taxon_common": "Black-capped Chickadee",
@@ -33,12 +35,10 @@
       "unique_species": 3
     },
     "sky": {
+      "for_date": "2026-12-17",
       "moon_phase": "Premier quartier",
       "moon_illumination_pct": 50,
       "cloud_cover_night_pct": 52.6,
-      "notable_planets": [
-        "Saturne (alt 36,6°)"
-      ],
       "meteor_shower": {
         "title": "Ursides",
         "peak_date": "2026-12-22",
@@ -47,6 +47,6 @@
       }
     }
   },
-  "fragment_quote_id": "john-muir-my-6",
-  "fragment_translation_fr": "Lorsque nous essayons d'isoler quoi que ce soit, nous le trouvons lié à tout le reste de l'univers."
+  "fragment_quote_id": "jules-renard-histoires-naturelles-cafard",
+  "fragment_translation_fr": null
 }

@@ -1,15 +1,17 @@
 {
   "entry_date": "2026-12-19",
-  "generated_at": "2026-12-20T10:00:51.246Z",
+  "generated_at": "2026-12-29T01:09:23.327Z",
+  "resynthesized_from": "Froid sec et calme au Val — quatre espèces tiennent la forêt à la veille du solstice.",
+  "resynthesized_at": "2026-12-29T01:09:23.327Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Froid sec et calme au Val — quatre espèces tiennent la forêt à la veille du solstice.",
-  "body_md": "Seize jours sans pluie, et l'air reste aussi sec qu'une planche de cèdre. Le mercure n'a pas dépassé −4 °C, la pression monte doucement depuis le nord-est, le vent ne s'est presque pas levé — une rafale à peine à 10 h, puis plus rien. C'est le genre de journée d'hiver qui semble retenir son souffle : lumière faible, ciel fermé, silence entre les arbres.\n\nQuatre espèces seulement, et les mésanges à tête noire dominaient tout — 358 détections sur 369, présence presque constante de 7 h à 14 h. Le geai bleu a crié par intermittence, le pic chevelu a tambouriné deux fois dans l'après-midi sur un bois mort. Et puis, tôt ce matin, le bruant hudsonien — deux passages discrets, sa petite note fine à peine audible dans le froid. Il hiverne ici, loin de la toundra où il a niché, et sa présence rappelle que le Val est, pour d'autres, un pays du sud.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit sera entièrement couverte — 100 % de nuages — et ni les Ursides, dont le pic approche dans deux jours avec un taux prévu d'une dizaine d'étoiles filantes par heure, ni Saturne, seule planète bien placée ce soir, ne seront visibles. La lune gibbeuse, éclairée à près de 80 %, se couchera à 3 h 22 de toute façon sous cette chape. Demain soir tombera le solstice d'hiver : la nuit la plus longue de l'année, annoncée pour 15 h 50 UTC le 21 décembre.",
+  "summary": "Froid vif et calme plat sur le Val — une journée d'hiver repliée sur elle-même, à la veille du solstice.",
+  "body_md": "Le froid s'est installé proprement, sans brusquerie : −9,6 °C au plus creux de la nuit, −4,1 °C à la mi-journée, et presque pas de vent du tout — un souffle léger du nord-est, guère plus. La pression remonte doucement depuis le creux de la journée. Il est tombé 2,2 mm selon le relevé à quatorze kilomètres, et deux centimètres de neige tiennent au sol. La lumière, elle, s'est effondrée tôt : passé quinze heures, elle n'était plus qu'un résidu, et à seize heures la station ne comptait plus rien.\n\nQuatre espèces seulement, et l'une d'elles dominait tout le reste. La mésange à tête noire (Poecile atricapillus) a représenté l'essentiel des 369 détections du jour — 358 d'entre elles portaient sa voix ou son cri. Le geai bleu (Cyanocitta cristata) a lancé ses éclats depuis le couvert, sept fois noté. Mais c'est le bruant hudsonien (Spizelloides arborea) qui mérite l'attention ce soir : deux détections seulement, discrètes, en matinée — l'oiseau qui niche dans la toundra et descend passer l'hiver ici, dans les lisières et les friches, à gratter parmi les graminées sèches qui dépassent encore la neige. Le pic chevelu (Dryobates villosus) a complété la liste, deux passages, cherchant sous l'écorce ce que le froid ralentit mais n'efface pas.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit qui s'ouvre sera entièrement couverte — le ciel à cent pour cent de nuages ne laissera rien passer. Saturne sera la seule planète notable au-dessus de l'horizon, à l'azimut 145°, mais le plafond nuageux le dissimulera comme tout le reste. La pluie d'étoiles des Ursides approche de son pic dans deux jours, avec un taux prévu d'une dizaine d'étoiles filantes par heure, mais cette nuit-ci, sous cette couverture, elle passera sans témoins. Demain à la même heure, le solstice d'hiver aura eu lieu — le moment du retournement, 20 h 50 UTC le 21 décembre, quand la nuit cessera enfin de croître.",
   "theme_tags": [
     "hiver",
-    "froid-sec",
-    "mésange",
-    "bruant-hudsonien",
+    "froid",
+    "oiseaux-residants",
     "solstice",
     "calme"
   ],
@@ -17,29 +19,30 @@
     "weather": {
       "temp_min_c": -9.6,
       "temp_max_c": -4.1,
-      "ecart_normale_c": -1.1,
-      "pression_tendance": "up",
-      "vent": "calme, NE",
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 16
+      "precipitations_mm": 2.2,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "neige_au_sol_cm": 2,
+      "vent": "calme, NE, rafale max 14 km/h",
+      "pression_tendance": "hausse"
     },
     "bird_of_the_day": {
       "taxon_common": "American Tree Sparrow",
       "taxon_scientific": "Spizelloides arborea",
       "count": 2,
-      "observed_at": "2026-12-19T08:56:42-05:00"
+      "observed_at": "2026-12-19T08:56:42-05:00",
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261219-135642.flac"
     },
     "sky": {
       "for_date": "2026-12-20",
       "moon_phase": "Lune gibbeuse croissante",
       "moon_illumination_pct": 80,
-      "cloud_cover_night_pct": 100,
-      "events_notable": [
+      "cloud_cover_pct": 100,
+      "events": [
         "Ursides — pic dans 2 j",
         "Solstice d'hiver dans 1 j"
       ]
     }
   },
   "fragment_quote_id": "henry-david-thoreau-walking-5",
-  "fragment_translation_fr": "… c'est dans la Sauvagerie que réside la préservation du Monde."
+  "fragment_translation_fr": "…c'est dans le Sauvage que réside la préservation du Monde."
 }

@@ -1,29 +1,33 @@
 {
   "entry_date": "2026-12-09",
-  "generated_at": "2026-12-10T19:29:26.143Z",
+  "generated_at": "2026-12-29T01:05:10.334Z",
+  "resynthesized_from": "Froid sec et calme au Val — une journée de décembre taillée dans le cristal, six espèces pour tenir compagnie.",
+  "resynthesized_at": "2026-12-29T01:05:10.334Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Froid sec et calme au Val — une journée de décembre taillée dans le cristal, six espèces pour tenir compagnie.",
-  "body_md": "Le mercure n'a pas dépassé −2,3 °C cet après-midi, mais le vent est resté si calme — à peine un souffle du nord-ouest — que le froid s'est porté sans poids. La pression descend doucement depuis quelques heures, sans urgence. Six jours sans pluie ont laissé la neige ferme et l'air sec, et la lumière du midi, rasante et blanche, a touché le sol une vingtaine de minutes avant de glisser derrière la ligne des arbres.\n\nC'est la grimpereau brun qui a retenu l'attention ce matin, peu après l'aube. Certhia americana est une énigme de modestie : il remonte les troncs en spirale serrée, bec courbé fouillant les crevasses d'écorce à la recherche de larves et d'œufs d'insectes, puis se laisse tomber au pied de l'arbre suivant pour recommencer. Les mésanges à tête noire ont dominé la journée — cinquante-neuf détections, soit presque tout ce qui s'est fait entendre — mais c'est lui, discret et méthodique, qui méritait qu'on s'arrête.",
-  "sky_narrative": "Le premier croissant de lune, à peine 1,4 % éclairé, se couchera à 16 h 52 heure locale et n'encombrera pas la nuit : le ciel sera libre, aux 55 % de couverture nuageuse près. Saturne sera la planète à surveiller, bien placée au sud-est avec une altitude de 33°. Les Géminides approchent — le pic est dans quatre jours, le 14 décembre, avec jusqu'à 150 étoiles filantes à l'heure par ciel dégagé — et cette nuit marque le début de la fenêtre : quelques filantes rapides traverseront déjà le ciel entre les nuages, si la chance tourne du bon côté.",
+  "summary": "Froid sec et calme sur le Val — le vent du nord-ouest a fléchi, et la forêt s'est tue tôt.",
+  "body_md": "La journée s'est ouverte dans le silence de la neige dure. Les 17 cm au sol, relevés en Charlevoix, tenaient le sous-bois en suspens ; le vent du nord-ouest a soufflé en rafales légères jusqu'à midi, puis s'est couché. Le baromètre glissait lentement vers le bas, sans précipitation, comme un vieux comptable qui n'est jamais pressé. Il a fait froid : -12 °C au plus bas, -2,3 °C au plus chaud, soit six à sept degrés au-dessus des normales — ce qui, en décembre, reste de la bonne fraîcheur. La lumière de midi, rare, a effleuré la lisière pendant quelques heures avant de se retirer avant 16 h.\n\nLes oiseaux ont été pressés, eux aussi. Presque toutes les détections se sont concentrées entre 9 h et 11 h — les mésanges à tête noire en tête, omniprésentes comme toujours —, puis le silence est revenu. C'est dans cette fenêtre qu'un grimpereau brun a été entendu, cheminant à sa façon le long d'un tronc, sa voix fine à peine plus audible que le craquement du gel. Il sonde l'écorce en spirale serrée, du bas vers le haut, ne laissant passer aucune fissure. Un grand corbeau a parlé en fin d'après-midi, et un bruant hudsonien a signé sa présence une seule fois. Six espèces en tout : une journée d'hiver, comptée juste.",
+  "sky_narrative": "La lune, en tout premier croissant à peine 1,4 % éclairée, se couchera peu après le crépuscule civil et ne gênera pas l'obscurité. Avec environ 45 % de couverture nuageuse prévue, le ciel sera mitigé, mais les éclaircies laisseront entrevoir Saturne, bien posée au sud-est — la seule planète notable réellement au-dessus de l'horizon ce soir. Les Géminides approchent de leur pic dans quatre jours : pour l'instant elles sont discrètes, mais quelques filantes pourraient traverser les éclaircies dans la deuxième moitié de la nuit.",
   "theme_tags": [
     "hiver",
     "froid",
+    "silence",
     "oiseaux",
     "grimpereau",
-    "mésange",
-    "ciel",
-    "géminides",
-    "calme"
+    "neige",
+    "nuit"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -12,
       "temp_max_c": -2.3,
       "ecart_normale_c": 6.7,
-      "pression_tendance": "down",
-      "vent": "calme, NO",
-      "pluie_mm": 0,
-      "jours_sans_pluie": 6
+      "neige_au_sol_cm": 17,
+      "neige_source": "eccc:CHARLEVOIX (MRC)",
+      "precipitations_jour_mm": 0,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "vent": "calme, rafales max 15 km/h (NO)",
+      "pression_tendance": "baisse légère"
     },
     "bird_of_the_day": {
       "taxon_common": "Brown Creeper",
@@ -35,12 +39,14 @@
     "sky": {
       "moon_phase": "Premier croissant",
       "moon_illumination_pct": 1.4,
-      "moon_set_local": "16:52",
-      "planete_notable": "Saturne (alt 33°)",
-      "cloud_cover_pct": 45,
-      "evenement": "Géminides — pic dans 4 j (14 déc.), ZHR 150"
+      "moon_set": "2026-12-10T21:52:33.527Z",
+      "cloud_cover_night_pct": 45.4,
+      "planets_notable": [
+        "Saturne (alt +33°, SE)"
+      ],
+      "meteor_shower": "Géminides — pic dans 4 j (ZHR 150)"
     }
   },
   "fragment_quote_id": "henry-david-thoreau-walden-3",
-  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je le dis : que vos affaires soient au nombre de deux ou trois, et non de cent ou de mille."
+  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je dis : que vos affaires se comptent sur deux ou trois doigts, et non sur cent ou mille."
 }

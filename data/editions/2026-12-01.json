@@ -1,25 +1,30 @@
 {
   "entry_date": "2026-12-01",
-  "generated_at": "2026-12-03T03:39:16.394Z",
+  "generated_at": "2026-12-29T01:15:34.631Z",
+  "resynthesized_from": "Froid sec et calme du nord — trois espèces tiennent le Val, et la mésange domine tout.",
+  "resynthesized_at": "2026-12-29T01:15:34.631Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Froid sec et calme du nord — trois espèces tiennent le Val, et la mésange domine tout.",
-  "body_md": "Le premier décembre s'est installé comme il devait : proprement froid, sec depuis trente-trois jours, le vent à peine sensible du nord. La température a creusé à −13,6 °C avant l'aube, puis remonté mollement jusqu'à −2,2 °C en milieu de journée — un plafond bas, une lumière pâle, le genre de journée où l'air a du poids. La pression tient bon à 976 mb, stable, sans intention de bouger. Rien ne prépare un changement ; c'est l'hiver qui s'est simplement mis en place.\n\nTrois espèces aujourd'hui, pas une de plus. La mésange à tête noire a rempli presque tout l'espace sonore — 191 détections, du lever du soleil à la fin de l'après-midi, avec un pic dense vers midi. Le pic chevelu a signé trois fois sa présence, tambourinant sur un arbre mort quelque part en sous-bois. Et puis, une seule fois, une roitelet à couronne dorée — une voix fine comme un fil, presque incrédule dans ce froid. Que cette espèce tienne encore ici en décembre relève d'une certaine obstination ; elle cherchera des œufs et des larves dans les replis d'écorce, là où le froid ne fait pas tout à fait son travail.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La lune, croissant à 40 % d'illumination, se couchera à 12 h 36 heure locale — elle sera donc absente pour toute la nuit profonde. Une couverture nuageuse partielle d'environ 45 % laissera des trouées ; dans ces fenêtres, Saturne sera visible au sud-est, le seul astre planétaire bien placé ce soir. Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon à la tombée de la nuit.",
+  "summary": "Froid sec et calme sur le Val — trois fidèles tiennent la forêt en décembre.",
+  "body_md": "Le premier décembre a tenu ses promesses de saison : froid tranchant, vent presque nul venant du nord, ciel haut. Le thermomètre est descendu à −13,6 °C avant l'aube, puis remonté brièvement autour de −2 °C en milieu de journée avant de replonger au crépuscule. Quinze centimètres de neige au sol, relevés à quatorze kilomètres. La pression restait stable à 976 mb — ce calme barométrique, ce n'est pas rien en début décembre.\n\nTrois espèces seulement, et c'est une forêt. Les mésanges à tête noire ont dominé la journée — 191 détections, presque toutes entre neuf heures et quinze heures, dans la lumière grise du solstice qui approche. Elles cherchent comme elles savent : graines, larves cachées sous l'écorce, réserves mises de côté en automne et retrouvées à quelques millimètres près dans la neige. Le pic chevelu a signalé sa présence trois fois, creusant son bois mort quelque part dans la cime. Et une seule fois, en fin d'après-midi, la voix mince d'un roitelet à couronne dorée — une note, comme une vérification rapide, puis plus rien.",
+  "sky_narrative": "La nuit qui s'ouvre sera à moitié voilée — environ 45 % de couverture nuageuse — ce qui laissera des fenêtres. La lune, croissant décroissant éclairé à 40 %, se couchera à 12 h 36 heure locale, libérant la seconde moitié de la nuit à l'obscurité. Saturne sera visible en soirée, à 29° de hauteur vers le sud-est ; Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon à l'heure de la carte du ciel.",
   "theme_tags": [
     "hiver",
     "froid",
     "oiseaux",
     "mésange",
-    "sécheresse",
-    "silence"
+    "pic",
+    "roitelet",
+    "neige",
+    "calme"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -13.6,
       "temp_max_c": -2.2,
       "ecart_normale_c": -2.8,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 33,
+      "precipitations_mm": 0,
+      "neige_au_sol_cm": 15,
       "vent": "calme, rafale max 25,2 km/h",
       "pression_mb": 976,
       "pression_tendance": "stable"
@@ -27,16 +32,15 @@
     "bird_of_the_day": {
       "taxon_common": "Black-capped Chickadee",
       "taxon_scientific": "Poecile atricapillus",
-      "count": 191,
+      "detections": 191,
       "total_species": 3
     },
     "sky": {
-      "moon_phase": "Dernier croissant",
-      "moon_illumination_pct": 40,
+      "moon_phase": "Dernier croissant (40 %)",
       "moon_set_local": "12:36",
       "cloud_cover_pct": 45,
-      "planetes_visibles": [
-        "Saturne"
+      "planets_visible": [
+        "Saturne (29° SE)"
       ]
     }
   },

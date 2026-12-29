@@ -1,44 +1,42 @@
 {
   "entry_date": "2026-12-25",
-  "generated_at": "2026-12-26T10:54:30.392Z",
-  "title": "Noël sous zéro — les deux fidèles",
-  "summary": "Froid sec et calme au Val, à neuf degrés au-dessus des normales de décembre : une journée d'hiver qui ne ressemble pas à un jour d'hiver.",
-  "body_md": "Vingt-deux jours sans pluie, et ce froid qui refuse d'être vraiment froid. Le thermomètre n'a pas bougé d'un degré et demi de toute la journée, coincé entre −2 et −0,6, pendant que les normales pour la date frisaient les −10. L'air était calme — une brise du SE, presque rien — et le soleil de midi a posé environ 19 000 lux sur le sol blanc. Une lumière de décembre : rasante, précise, indifférente à ce que c'est censé être comme jour.\n\nDeux espèces, vingt-six détections. La mésange à tête noire a tenu le terrain, comme elle tient toujours le terrain : vingt-cinq fois relevée entre 8 h et 11 h, puis un dernier passage en début d'après-midi. Elle stocke, fouille, revient — le froid ne la ralentit pas vraiment, c'est son mode normal. Le pic chevelu, lui, a signé une seule apparition, en soirée, ce coup de bec dans le bois mort qu'on reconnaît sans le voir. Deux espèces pour un 25 décembre, c'est peu et c'est juste : les hivernants qui restent n'ont pas besoin d'être nombreux pour tenir la forêt en vie.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit qui s'ouvre sera dégagée aux trois quarts, avec seulement 29 % de couverture nuageuse : Saturne dominera le ciel du sud à une altitude confortable, bien visible à l'œil nu. La lune gibbeuse décroissante, éclairée à 93 %, ne se lèvera qu'après minuit — elle se couchera en début d'après-midi demain, laissant la première partie de la nuit plus sombre qu'on ne l'attendrait d'une lune si proche du plein.",
+  "generated_at": "2026-12-29T01:19:16.521Z",
+  "resynthesized_from": "Journée de Noël couverte et douce pour la saison — deux espèces tiennent compagnie au Val.",
+  "resynthesized_at": "2026-12-29T01:19:16.521Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": "Noël doux et humide",
+  "summary": "Un 25 décembre inhabituellement doux, avec des précipitations relevées à quatorze kilomètres — les mésanges ont tenu la journée.",
+  "body_md": "La station du Val est restée muette presque toute la journée, mais le thermomètre a parlé : entre −2 °C et −0,6 °C, soit près de neuf degrés au-dessus de la normale pour ce jour de l'année. Un doux bizarre, sans vent — la rafale maximale a à peine effleuré les 11 km/h en début d'après-midi, du SE. La pression restait basse, le ciel couvert, et les quelques heures de lumière enregistrées entre 11 h et 15 h n'ont guère dépassé les 18 000 lux au pic. Noël plat, presque cotonneux.\n\nDeux espèces seulement ont fait signe. Les mésanges à tête noire dominaient sans partage : vingt-cinq détections, réparties en trois vagues — tôt le matin, puis autour de midi, puis une présence en soirée vers 20 h. Ce sont elles qui tiennent le Val l'hiver, fidèles à leurs caches de graines dispersées à l'automne, indifférentes au calendrier des humains. Le pic chevelu est passé une fois, en début de soirée, cherchant probablement des larves sous une écorce quelque part dans le sous-bois. Deux espèces, vingt-six détections : un Noël tranquille.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit qui s'ouvre sera dégagée aux trois quarts — couverture nuageuse autour de 29 % — et la Lune, gibbeuse décroissante à 93 % d'illumination, se couchera peu après 9 h 30 du matin, heure locale, ce qui laissera la seconde moitié de la nuit dans une obscurité presque complète. Saturne sera la planète la mieux placée, haute dans le ciel vers le SE à une altitude de 40 degrés ; les autres planètes notables — Vénus, Mars, Jupiter, Mercure — seront toutes sous l'horizon à l'heure de référence.",
   "theme_tags": [
     "hiver",
-    "froid-sec",
+    "douceur-anormale",
+    "oiseaux",
     "mésange",
     "pic",
-    "silence",
-    "solstice-proche",
-    "anomalie-thermique"
+    "précipitations",
+    "nuit-claire"
   ],
   "highlights": {
     "weather": {
-      "temp_min_c": -2,
       "temp_max_c": -0.6,
+      "temp_min_c": -2,
       "ecart_normale_c": 9.1,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 22,
-      "vent": "calme, SE, rafale max 10,8 km/h",
-      "pression_mb": 950.9,
-      "pression_categorie": "basse"
+      "precipitations_mm": 7.8,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "vent": "calme, rafale max 10,8 km/h du SE",
+      "pression": "basse (950,9 mb)"
     },
     "bird_of_the_day": {
       "taxon_common": "Black-capped Chickadee",
       "taxon_scientific": "Poecile atricapillus",
       "count": 25,
-      "confidence": 0.967
+      "note": "Espèce dominante, 25 détections sur 26 au total."
     },
     "sky": {
-      "for_date": "2026-12-26",
-      "moon_phase": "Lune gibbeuse décroissante",
-      "moon_illumination_pct": 93,
-      "moon_rise_local": "19h25",
-      "moon_set_local": "09h40",
-      "cloud_cover_night_pct": 29,
-      "planete_notable": "Saturne, alt. 40°"
+      "lune": "Gibbeuse décroissante, 93 % illuminée, coucher vers 9 h 30 (heure locale)",
+      "planete_notable": "Saturne, altitude 40°",
+      "couverture_nuageuse_pct": 29
     }
   },
   "fragment_quote_id": "henry-david-thoreau-walden-3",

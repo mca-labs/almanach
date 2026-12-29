@@ -20,6 +20,7 @@
 
 import { config } from '../src/config.js';
 import { fetchEcccPrecip } from '../src/sources/eccc.js';
+import { fetchDayRecords } from '../src/sources/eccc-records.js';
 import { resolvePrecip } from '../src/util/precip.js';
 import { daysSincePrecip, precipWeekTotal } from '../src/util/weather-history.js';
 import { readJson, writeJson } from '../src/util/json.js';
@@ -67,6 +68,15 @@ async function main(): Promise<void> {
         `  ${d} : ${avant.mm ?? 'inconnu'} (${avant.src ?? '—'}) → ` +
           `${w.precip_day_mm ?? 'inconnu'} mm (${w.precip_source ?? '—'})`,
       );
+    }
+    // Rang historique : seule base autorisée pour un superlatif dans la prose.
+    // Un appel par jour, mais seulement si le rang manque encore.
+    if (w.records === undefined) {
+      try {
+        w.records = await fetchDayRecords(d);
+      } catch (err) {
+        console.warn(`    ${d} : rangs indisponibles — ${(err as Error).message}`);
+      }
     }
     await writeJson(`${DATA_DIR}/weather/${d}.json`, w);
   }

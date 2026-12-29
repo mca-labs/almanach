@@ -1,40 +1,48 @@
 {
   "entry_date": "2026-12-03",
-  "generated_at": "2026-12-04T05:06:04.744Z",
+  "generated_at": "2026-12-29T01:16:02.369Z",
+  "resynthesized_from": "Une pluie légère a traversé le Val en début de journée, laissant l'air doux et presque immobile — dix degrés au-dessus des normales pour ce début décembre.",
+  "resynthesized_at": "2026-12-29T01:16:02.369Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Une pluie légère a traversé le Val en début de journée, laissant l'air doux et presque immobile — dix degrés au-dessus des normales pour ce début décembre.",
-  "body_md": "La pluie est tombée tôt, 2,4 mm à peine, puis le ciel s'est refermé sur lui-même sans insister. Le vent du sud restait calme — moins de trois kilomètres à l'heure en moyenne — et la température a flirté avec cinq degrés tout l'après-midi, là où décembre affiche habituellement le gel. La pression remontait doucement en fin de journée, signe que le système avait fini de passer.\n\nLes mésanges à tête noire ont dominé la journée, omniprésentes dès la première heure de lumière, bavardant dans les branches sans se soucier de l'humidité. Puis, vers midi et demi, le pic chevelu a signalé sa présence — ce travailleur discret qui sonde l'écorce morte à la recherche de larves, méthodique, presque indifférent au reste du monde. Les geais bleus ont crié depuis le couvert en fin d'après-midi, et quelques bernaches ont traversé le ciel bas en formation, leurs voix graves et décidées. Quatre espèces, une journée ordinaire de décembre — sauf que le thermomètre, lui, n'avait rien d'ordinaire.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit sera partagée : un peu moins de la moitié du ciel pourrait rester dégagée, avec un croissant de lune éclairé à 21 % qui se couchera à 13 h 10 locales, laissant plusieurs heures d'obscurité franche avant l'aube. Saturne sera visible en soirée, à trente degrés au-dessus de l'horizon vers le sud-est, seule planète notable au-dessus de l'horizon cette nuit — Mercure, Vénus, Mars et Jupiter se trouvant tous sous la ligne d'horizon au moment de la référence.",
+  "summary": "Un jeudi de dégel insolite sous un ciel qui remonte — la forêt mouillée et douce, avec quinze centimètres de neige au sol qui tiennent bon.",
+  "body_md": "La journée a commencé sous le zéro — à peine, un dixième de degré à peine sous le point de gel — avant de glisser vers le doux, portée par un vent du sud si calme qu'on l'a à peine senti : 2,8 km/h en moyenne, rafale maximale en milieu d'après-midi. Les 7,3 mm tombés ont été relevés à quatorze kilomètres d'ici, la station du Val étant muette une bonne partie du jour ; ce qu'on sait, c'est que la neige au sol tenait encore à quinze centimètres ce matin, malgré la douceur. Pour un 3 décembre, la température maximale de 5,1 °C flottait près de dix degrés au-dessus de la normale — une journée qu'on attendrait plutôt en novembre, et qui s'est glissée dans le calendrier de décembre sans prévenir.\n\nLes oiseaux ont répondu dès l'aube : 213 détections en matinée, presque toutes avant onze heures, puis le silence. Les mésanges à tête noire dominaient sans surprise, omniprésentes dans les arbres avec leur note sèche et nette. Les geais bleus, plus discrets, se faisaient entendre par éclats. Un vol de bernaches du Canada a traversé en fin d'après-midi — onze passages captés, à l'heure où la lumière baissait déjà. L'oiseau du jour, c'est le pic chevelu, entendu vers midi et demi : il forait dans le bois mort à la recherche de larves, comme il fait tout l'hiver, indifférent au dégel ou au gel, fidèle à sa logique d'extraction.",
+  "sky_narrative": "Le croissant de lune — 21 % illuminé — se couchera vers 13 h 10, heure locale, laissant la nuit entière aux étoiles si les nuages le permettent ; la couverture sera proche de la moitié du ciel, environ 44 %, ce qui ménagera des fenêtres. Saturne sera visible en soirée, à 30 degrés de hauteur vers le sud-est — la planète la plus accessible cette nuit —, tandis que Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon et ne se montreront pas.",
   "theme_tags": [
+    "dégel",
     "hiver",
-    "douceur",
-    "oiseaux",
-    "pression",
-    "pluie",
-    "décembre"
+    "oiseaux-résidents",
+    "pic",
+    "mésange",
+    "bernache",
+    "douceur-anormale",
+    "neige-au-sol"
   ],
   "highlights": {
     "weather": {
       "temp_max_c": 5.1,
       "temp_min_c": -1.1,
       "ecart_normale_c": 9.6,
-      "pluie_jour_mm": 2.4,
+      "precipitations_mm": 7.3,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "neige_au_sol_cm": 15,
       "vent": "calme, du S",
-      "pression_tendance": "en hausse"
+      "pression_tendance": "hausse"
     },
     "bird_of_the_day": {
       "taxon_common": "Hairy Woodpecker",
       "taxon_scientific": "Dryobates villosus",
-      "observed_at": "2026-12-03T12:37:21-05:00"
+      "observed_at": "2026-12-03T12:37:21-05:00",
+      "detections": 8
     },
     "sky": {
       "moon_phase": "Dernier croissant",
       "moon_illumination_pct": 21,
-      "moon_set_local": "13:10",
+      "moon_set_local": "13h10",
       "cloud_cover_night_pct": 44,
       "planete_visible": "Saturne (alt. 30°, SE)"
     }
   },
   "fragment_quote_id": "john-burroughs-wake-robin-9",
-  "fragment_translation_fr": "Le pissenlit me dit quand guetter l'hirondelle, la violette dentée quand attendre la grive des bois ; et lorsque j'ai trouvé le trille en fleur, je sais que la saison est bel et bien ouverte."
+  "fragment_translation_fr": "Le pissenlit me dit quand guetter l'hirondelle, la dent-de-chien quand attendre la grive des bois, et lorsque j'ai trouvé l'arum en fleur, je sais que la saison est bien commencée."
 }

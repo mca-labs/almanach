@@ -1,42 +1,59 @@
 {
   "entry_date": "2026-12-15",
-  "generated_at": "2026-12-16T15:16:30.787Z",
+  "generated_at": "2026-12-29T01:18:05.967Z",
+  "resynthesized_from": "Un redoux déconcertant pour la mi-décembre — l'air du sud a effacé le froid, et la pression remonte doucement après les précipitations.",
+  "resynthesized_at": "2026-12-29T01:18:05.967Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Journée de décembre étonnamment douce et calme, 18 degrés au-dessus des normales, sans un souffle de vent.",
-  "body_md": "Douze jours sans pluie, et l'air portait ce matin une tiédeur qui n'appartient pas à la mi-décembre — 12,7 °C en après-midi, le baromètre qui remonte doucement depuis quelques heures, le vent du sud à peine perceptible. La lumière, elle, reste celle du solstice : courte, rasante, posée sur le sol comme un rappel que la saison ne s'est pas trompée d'adresse, même si la température, elle, semble venue d'ailleurs.\n\nLes mésanges à tête noire ont rempli la journée — 278 détections, presque sans interruption de l'aube jusqu'à la mi-après-midi. Dans leur sillage, les geais bleus ont occupé le territoire bruyamment, comme à leur habitude en hiver : leur cri porte loin, et on les repère avant de les voir. Le pic mineur a tambouriné à l'occasion dans un arbre mort, cherchant sous l'écorce ce que les insectes y ont laissé. Et tard, discret comme une parenthèse, un roitelet à couronne dorée a lancé une seule note fine avant de disparaître dans le couvert.",
-  "sky_narrative": "Le ciel de cette nuit sera presque entièrement bouché — 98 % de couverture nuageuse — et la lune, à 40 % illuminée, se couchera bien après minuit sans jamais percer ce plafond. Saturne sera le seul astre à tenter sa chance, haut dans le sud-est à 36 degrés d'altitude au moment de la carte du ciel, mais les nuages en décideront autrement.",
+  "summary": "Un 15 décembre anormalement doux et pluvieux — deux records battus le même jour, à quatorze kilomètres du Val.",
+  "body_md": "La chaleur est arrivée du sud, calme et entêtée, sans vent pour s'annoncer. À mi-journée, le thermomètre affichait 12,7 °C : le 15 décembre le plus chaud des trente années mesurées à la station de référence, qui devançait jusqu'ici le 4,3 °C de 2008. L'écart à la normale dépassait dix-huit degrés. Les 5 cm de neige au sol tenaient encore, relevés à quatorze kilomètres, mais on imagine ce qu'une telle douceur leur faisait. Le baromètre remontait en fin de journée, lentement, comme s'il hésitait à croire que la chose était finie.\n\nQuatre espèces seulement, et pourtant une journée bien peuplée : les mésanges à tête noire dominaient tout, 278 détections contre une poignée pour le reste. Les geais bleus ont été entendus régulièrement — c'est l'oiseau du jour, leur voix perçante repérée dès 8 h 47, puis revenue en fin d'après-midi. Le pic mineur a tambouriné quelques instants dans l'après-midi, cherchant ses larves là où la douceur rendait l'écorce plus docile. Et une seule détection de roitelet à couronne dorée, en soirée : une présence presque furtive, comme une note laissée en partant.",
+  "sky_narrative": "La nuit du 15 au 16 sera couverte à 98 % — rien ne filtrera. Le croissant de lune, éclairé à 40 %, se couchera vers 23 h 36 (heure locale), mais la couverture nuageuse le dissimulera de toute façon. Mercure, Vénus et Jupiter sont tous trois sous l'horizon à l'heure de la carte du ciel ; Saturne, lui, sera bien en place au sud-est à 36° de hauteur, mais invisible derrière l'épaisse couverture.",
   "theme_tags": [
-    "anomalie-thermique",
-    "hiver",
+    "record",
+    "chaleur",
+    "decembre",
     "mésange",
     "geai-bleu",
-    "calme",
-    "douceur"
+    "pluie"
   ],
   "highlights": {
     "weather": {
       "temp_max_c": 12.7,
       "temp_min_c": 7.2,
       "ecart_normale_c": 18.3,
+      "precipitations_mm": 30.7,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
       "pression_tendance": "up",
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 12,
-      "vent": "calme, du S"
+      "records": {
+        "temp_max": {
+          "rank": 1,
+          "of_years": 30,
+          "previous_best": 4.3,
+          "previous_year": 2008
+        },
+        "precip": {
+          "rank": 1,
+          "of_years": 17,
+          "previous_best": 26.7,
+          "previous_year": 2015
+        }
+      }
     },
     "bird_of_the_day": {
       "taxon_common": "Blue Jay",
       "taxon_scientific": "Cyanocitta cristata",
-      "count": 43,
-      "observed_at": "2026-12-15T08:47:22-05:00"
+      "observed_at": "2026-12-15T08:47:22-05:00",
+      "count": 43
     },
     "sky": {
       "moon_phase": "Premier croissant",
-      "moon_illumination_pct": 39.9,
-      "moon_set": "2026-12-17T04:36:24.675Z",
-      "cloud_cover_night_pct": 98.3,
-      "planet_notable": "Saturne (alt. 36°)"
+      "moon_illumination": 0.399,
+      "cloud_cover_pct": 98.3,
+      "notable_planets": [
+        "Saturne"
+      ]
     }
   },
   "fragment_quote_id": "henry-david-thoreau-walden-1",
-  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne faire face qu'aux faits essentiels de la vie, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
+  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne faire face qu'aux faits essentiels de l'existence, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
 }

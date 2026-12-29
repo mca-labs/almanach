@@ -124,5 +124,26 @@
   "precip_week_total_mm": 37,
   "precip_days_since": 0,
   "snow_on_ground_cm": 11,
-  "snow_source": "eccc:CHARLEVOIX (MRC)"
+  "snow_source": "eccc:CHARLEVOIX (MRC)",
+  "records": {
+    "precip": {
+      "rank": 10,
+      "of_years": 17,
+      "previous_best": 55,
+      "previous_year": 2018,
+      "value": 0.7
+    },
+    "temp_max": {
+      "rank": 18,
+      "of_years": 29,
+      "previous_best": 5.9,
+      "previous_year": 2018,
+      "value": -8.5
+    },
+    "source": "eccc:CHARLEVOIX (MRC)",
+    "span": [
+      1997,
+      2026
+    ]
+  }
 }

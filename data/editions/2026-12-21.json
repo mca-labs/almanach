@@ -1,27 +1,34 @@
 {
   "entry_date": "2026-12-21",
-  "generated_at": "2026-12-22T11:20:13.343Z",
-  "title": "Le solstice d'hiver, les derniers fidèles",
-  "summary": "Froid sec et calme plat en ce solstice d'hiver — trois espèces seulement, et elles suffisent.",
-  "body_md": "Le solstice est arrivé sans bruit, par un froid stable et doux pour la saison : entre -8,6 °C au matin et -6,5 °C en début d'après-midi, l'air immobile, la pression qui monte. Depuis dix-huit jours, pas une goutte. Le ciel a laissé passer la lumière avec parcimonie — un pic à 16 488 lux vers treize heures, puis l'obscurité revenue dès seize heures, rapide et sans appel. C'est le jour le plus court de l'année : après ce soir, les crépuscules commenceront à reculer, d'une poignée de secondes d'abord, et puis de plus en plus.\n\nTrois espèces au compteur, cent dix détections : la mésange à tête noire, le geai bleu, le pic chevelu. Ce dernier a surtout donné signe de vie en fin d'après-midi, ce qui lui ressemble — il fréquente les arbres morts et les troncs malades, fouillant l'écorce de son bec comme un ciseau, méthodique. Les mésanges, elles, ont été actives presque toute la journée, indifférentes au froid, fidèles à leur réputation. Soixante-treize détections pour les mésanges seules : même au solstice, elles ont leur mot à dire.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "Cette nuit, le pic des Ursides sera au zénith de son activité — jusqu'à une dizaine d'étoiles filantes par heure au mieux — mais une couverture nuageuse de 70 % en compromettra une bonne partie. La Lune, gibbeuse à 95 % d'illumination, se lèvera vers 14 h 06 (heure locale) et ne se couchera qu'en matinée, inondant les trouées de clarté : même les filantes qui passeront dans une fenêtre dégagée auront fort à faire pour s'imposer. Saturne, lui, sera bien placé au sud à près de 39° de hauteur, seule planète vraiment accessible cette nuit. Dans deux jours, la pleine Lune se rapprochera à 356 641 km — une superlune qui annonce déjà sa présence dans ce ciel blanchissant.",
+  "generated_at": "2026-12-29T01:10:17.121Z",
+  "resynthesized_from": "Froid sec et calme plat en ce solstice d'hiver — trois espèces seulement, et elles suffisent.",
+  "resynthesized_at": "2026-12-29T01:10:17.121Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": "Solstice d'hiver",
+  "summary": "Le jour le plus court de l'année se ferme sur un froid sec et calme, avec onze centimètres de neige au sol et trois espèces fidèles au poste.",
+  "body_md": "C'est le solstice aujourd'hui — le pivot de l'année, celui où la lumière touche le fond avant de remonter. La journée n'a guère dépassé sept heures d'ensoleillement utile, et encore : le pic de luminosité, à treize heures, n'a atteint que seize mille lux, bien loin d'un midi d'été. Le froid s'est tenu entre −8,6 et −6,5 degrés, sans vent ou presque — une rafale de six kilomètres-heure en fin d'après-midi, et c'est tout. La pression remonte. Onze centimètres de neige couvrent le sol, relevé à quatorze kilomètres d'ici. C'est une journée qui se tient immobile, comme si la forêt retenait son souffle.\n\nTrois espèces seulement, ce qui est peu, mais les trois tiennent bon. La mésange à tête noire dominait largement, avec soixante-treize détections en matinée — elle s'active tôt, puis disparaît quand la lumière baisse. Le geai bleu a crié par intermittence. Le grand pic chevelu, lui, s'est signalé en début d'après-midi : on l'entend frapper dans le bois mort, méthodique, à la recherche de larves tapies sous l'écorce. C'est lui, l'oiseau du jour — pas le plus voyant, mais le plus persistant dans le froid calme du solstice.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "Cette nuit s'ouvre sur le pic des Ursides — une pluie d'étoiles filantes dont le maximum tombe précisément cette nuit, avec un taux théorique d'une dizaine de filantes par heure. Mais la lune gibbeuse, illuminée à près de 95 %, se lèvera vers 14 h 06 (heure locale) et ne se couchera qu'en matinée : sa clarté écrasera la plupart des traînées. La couverture nuageuse, prévue à 70 %, réduira davantage les chances. La nuit sera longue — c'est le solstice — et Saturne brillera bien haut dans le ciel du sud. Dans deux jours, la pleine lune sera aussi une superlune, à 356 641 kilomètres de la Terre.",
   "theme_tags": [
     "solstice",
     "hiver",
-    "silence",
-    "oiseaux",
-    "froid-sec",
-    "nuit-longue"
+    "froid",
+    "lumière",
+    "pic chevelu",
+    "mésange",
+    "geai bleu",
+    "pluie d'étoiles",
+    "superlune"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -8.6,
       "temp_max_c": -6.5,
       "ecart_normale_c": 1.6,
+      "precipitations_jour_mm": 0.7,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "neige_au_sol_cm": 11,
       "pression_tendance": "up",
-      "vent": "calme plat",
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 18
+      "vent": "calme plat"
     },
     "bird_of_the_day": {
       "taxon_common": "Hairy Woodpecker",
@@ -30,17 +37,14 @@
       "observed_at": "2026-12-21T12:04:11-05:00"
     },
     "sky": {
-      "for_date": "2026-12-22",
-      "moon_phase": "Lune gibbeuse croissante",
-      "moon_illumination_pct": 94.7,
-      "cloud_cover_night_pct": 70.1,
-      "events_notable": [
-        "Pic des Ursides",
-        "Superlune dans 1 j",
-        "Saturne visible (alt 38,7°)"
-      ]
+      "evenements": [
+        "Pic des Ursides (maximum cette nuit, ZHR ~10)",
+        "Superlune dans 1 jour (pleine lune le 23 décembre, périgée à 356 641 km)",
+        "Lune gibbeuse croissante à 95 % d'illumination"
+      ],
+      "couverture_nuageuse_pct": 70
     }
   },
   "fragment_quote_id": "john-muir-my-7",
-  "fragment_translation_fr": "Qu'elle fut profonde, notre nuit dernière au cœur de la montagne, sous les arbres et les étoiles, bercés par le bruit solennel des chutes et les mille petites voix apaisantes qui murmuraient la paix en accord parfait !"
+  "fragment_translation_fr": "Quelle profondeur eut notre sommeil, cette nuit, au cœur de la montagne, sous les arbres et les étoiles, bercés par le chant solennel des chutes et les mille petites voix apaisantes qui murmuraient la paix en accord parfait !"
 }

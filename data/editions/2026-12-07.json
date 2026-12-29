@@ -1,36 +1,46 @@
 {
   "entry_date": "2026-12-07",
-  "generated_at": "2026-12-08T15:22:42.291Z",
+  "generated_at": "2026-12-29T01:17:14.381Z",
+  "resynthesized_from": "Journée de début décembre au Val — trois espèces seulement, mais le geai bleu a tenu la vedette du matin à l'après-midi.",
+  "resynthesized_at": "2026-12-29T01:17:14.381Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Journée de début décembre au Val — trois espèces seulement, mais le geai bleu a tenu la vedette du matin à l'après-midi.",
-  "body_md": "Les données météo du jour sont muettes : pas de température enregistrée, pas de vent consigné. Ce silence des instruments n'efface pas la saison — les normales horaires pour ce 7 décembre descendent autour de moins dix degrés la nuit, et la dernière pluie remonte à quatre jours. Décembre s'installe à sa façon : discret dans les chiffres, moins discret dehors.\n\nTrente-deux détections de geai bleu, Cyanocitta cristata — c'est lui qui a porté la journée. Bruyant par nature, capable de tenir un territoire à lui seul, le geai bleu passe l'hiver dans les forêts de feuillus et mixtes, cherchant glands et graines qu'il cache en réserve sous la neige et la litière. Quelques bernaches du Canada, Branta canadensis, ont traversé la nuit venue — huit passages détectés après vingt-deux heures. La mésange à tête noire, Poecile atricapillus, a complété le trio, fidèle à ses habitudes d'hivernant permanent.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit qui s'ouvre sera presque sans lune : le croissant terminal n'éclaire qu'à peine 0,8 % de sa surface et se couchera peu après le soleil, laissant le ciel libre dès la première heure. Avec seulement 14 % de couverture nuageuse prévue, Saturne sera visible au sud-est, et les heures d'obscurité seront longues sous ce ciel de décembre.",
+  "summary": "Une journée de précipitations intenses sur le Val — un record de décembre, relevé à quatorze kilomètres.",
+  "body_md": "La station du Val est restée muette toute la journée, mais la mesure relevée à quatorze kilomètres parlait pour elle : 37,6 mm, le total le plus fort jamais enregistré un 7 décembre depuis dix-sept ans de données, loin devant les 19,7 mm de 2022. Dix-huit centimètres de neige au sol, relevés à la même source, suggèrent que le manteau a tenu sous ce que les capteurs ne savent pas nommer — pluie, grésil, neige fondante, peut-être tout à la fois. Le ciel de début décembre n'est pas tenu d'expliquer ce qu'il laisse tomber.\n\nDans ce contexte, les trois espèces du jour ont quand même tenu leur rang. Le geai bleu dominait — trente-deux détections, presque toutes concentrées entre neuf heures et treize heures, ce creux de journée où l'espèce s'active même sous les mauvaises conditions, bruyante et peu discrète dans sa façon de tenir le territoire. Les bernaches du Canada ont traversé en soirée, leurs voix portant loin dans l'air chargé d'humidité. La mésange à tête noire a fermé la liste, fidèle à son habitude de rester près des grands feuillus même quand la météo ne se décide pas.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit qui s'ouvre sera presque sans lune — le croissant terminal, éclairé à moins de 1 %, se couchera avant 21 h — et la couverture nuageuse annoncée à seulement 14 % laissera le ciel largement dégagé au-dessus de la vallée. Saturne sera visible en soirée, assez haut dans le ciel du sud-est à plus de 30° d'altitude ; Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon et absents du tableau.",
   "theme_tags": [
-    "oiseaux",
+    "precipitations",
+    "record",
     "hiver",
-    "silence",
-    "foret"
+    "oiseaux",
+    "geai-bleu",
+    "bernache",
+    "mesange"
   ],
   "highlights": {
     "weather": {
-      "note": "Aucune mesure météo enregistrée ce jour. Dernière pluie il y a 4 jours ; cumul sur 7 jours : 2,4 mm."
+      "precip_mm": 37.6,
+      "source": "ECCC : CHARLEVOIX (MRC), relevé à 14 km",
+      "neige_au_sol_cm": 18,
+      "record": "Plus forte précipitation un 7 décembre depuis 17 ans (précédent : 19,7 mm en 2022)"
     },
     "bird_of_the_day": {
       "taxon_common": "Blue Jay",
       "taxon_scientific": "Cyanocitta cristata",
       "count": 32,
-      "confidence": 0.9895274639129639,
-      "observed_at": "2026-12-07T09:37:22-05:00"
+      "observed_at": "2026-12-07T09:37:22-05:00",
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261207-143722.flac"
     },
     "sky": {
       "moon_phase": "Dernier croissant",
-      "moon_illumination_pct": 0.81,
-      "cloud_cover_pct": 13.9,
+      "moon_illumination_pct": 0.8,
+      "moon_set": "2026-12-08T20:05:56Z",
+      "cloud_cover_night_pct": 13.9,
       "notable_planets": [
-        "Saturne (alt +32°)"
+        "Saturne (alt. 32°)"
       ]
     }
   },
-  "fragment_quote_id": "marie-victorin-croquis-laurentiens-corneilles",
-  "fragment_translation_fr": null
+  "fragment_quote_id": "henry-david-thoreau-walking-5",
+  "fragment_translation_fr": "… c'est dans la Sauvagerie que réside la préservation du monde."
 }

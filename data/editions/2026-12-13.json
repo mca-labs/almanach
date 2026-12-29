@@ -1,42 +1,49 @@
 {
   "entry_date": "2026-12-13",
-  "generated_at": "2026-12-14T20:40:22.212Z",
-  "title": "Les Géminides au-dessus du froid",
-  "summary": "Froid sec et calme plat sur le Val — dix jours sans pluie, et ce soir les Géminides sont à leur pic.",
-  "body_md": "Dix jours sans pluie et le froid s'est installé proprement, sans discussion. Le thermomètre est descendu à moins huit et demi avant l'aube, puis remonté tout juste sous zéro en milieu de journée — un plafond qui n'a pas bougé d'une heure à l'autre. Le vent n'a pour ainsi dire pas soufflé, les rafales n'atteignant même pas neuf kilomètres-heure. C'est le genre de journée d'hiver qui ne fait pas de bruit : lumière rasante, air immobile, pression stable.\n\nLes mésanges à tête noire ont dominé le comptage de façon presque écrasante — trois cent vingt-trois détections sur trois cent soixante-quatre, la présence indéboulonnable des forêts boréales en décembre. Les geais bleus ont crié quelques fois en matinée, le corbeau a lancé un seul appel en début de soirée. Ce sont les deux Gros-becs errants qui retenaient l'attention : entendus une fois chacun en après-midi, leur appel sifflant et métallique claque dans l'air froid comme un signal venu du nord. Espèce nomade, le Gros-bec erre selon les récoltes de graines et se montre où il veut, quand il veut — deux détections suffisent à marquer une journée.",
-  "sky_narrative": "Cette nuit est celle du pic des Géminides, pluie d'étoiles parmi les plus généreuses de l'année avec jusqu'à cent cinquante filantes à l'heure au zénith en conditions idéales. La Lune, en premier croissant à vingt-deux pour cent d'illumination, se couchera peu après deux heures du matin — le fond du ciel sera donc sombre une bonne partie de la nuit. Les données de couverture nuageuse pour cette nuit ne sont pas disponibles, mais avec dix jours de temps sec et une pression stable, les conditions invitent à regarder vers Gémeaux dès la fin du crépuscule astronomique.",
+  "generated_at": "2026-12-29T01:06:48.685Z",
+  "resynthesized_from": "Froid sec et calme plat sur le Val — dix jours sans pluie, et ce soir les Géminides sont à leur pic.",
+  "resynthesized_at": "2026-12-29T01:06:48.685Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": "Les Géminides au-dessus de la neige",
+  "summary": "Froid sec et calme plat sur la vallée — une journée d'hiver tranquille, avec 17 cm de neige au sol et six espèces fidèles au poste.",
+  "body_md": "Depuis six jours, il ne tombe rien au Val — ce chiffre vient d'une station à quatorze kilomètres, et on le prend pour ce qu'il vaut : une indication, pas une certitude. Ce qu'on sait sans doute, c'est le froid de ce matin : −8,6 °C à l'aube, l'air immobile, la pression à 976,7 mb sans chercher à bouger. Le vent a soufflé en rafale à peine 8 km/h en matinée, puis s'est tu. La journée a tenu cette promesse — moins d'un degré sous zéro au plus chaud, 17 cm de neige ancienne sous les arbres, et une lumière qui a rendu les armes dès 15 h.\n\nLa mésange à tête noire a dominé la journée de très loin — 323 détections sur 364, une présence presque constante de 7 h à 11 h. Elle prospectait, fouillait l'écorce et les recoins, occupait le terrain comme elle le fait chaque hiver : méthodiquement, sans trêve. Le geai bleu et le grand corbeau ont aussi signalé leur passage. Mais l'oiseau du jour est arrivé en discrètes, à 9 h 24 : deux gros-becs errants, Coccothraustes vespertinus, leur appel bref et métallique lancé dans le froid. Ils nomadisent, en cette saison, au gré des réserves de graines — leur présence ici tient à la chance autant qu'à quoi que ce soit d'autre.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "Cette nuit marque le pic des Géminides — jusqu'à 150 étoiles filantes par heure au zénith en conditions idéales. Le croissant de lune (22 % illuminé) se couchera peu après 21 h 19, heure locale, laissant plusieurs heures d'obscurité franche avant l'aube. La couverture nuageuse de la nuit n'est pas connue ; si le ciel se dégage, le radiant sera haut et les filantes nombreuses dès la fin du crépuscule astronomique, vers 17 h 30.",
   "theme_tags": [
     "hiver",
     "froid",
     "oiseaux-residents",
-    "gros-bec",
-    "meteores",
-    "nuit"
+    "calme",
+    "neige",
+    "meteorites"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -8.6,
       "temp_max_c": -0.3,
       "ecart_normale_c": 3.5,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 10,
-      "vent_qualifier": "calme plat",
-      "pression_tendance": "flat"
+      "neige_au_sol_cm": 17,
+      "precipitations_jour_mm": 0,
+      "jours_depuis_dernieres_precipitations": 6,
+      "vent": "calme plat",
+      "pression_mb": 976.7,
+      "pression_tendance": "stable"
     },
     "bird_of_the_day": {
       "taxon_common": "Evening Grosbeak",
       "taxon_scientific": "Coccothraustes vespertinus",
       "count": 2,
-      "observed_at": "2026-12-13T09:24:05-05:00"
+      "observed_at": "2026-12-13T09:24:05-05:00",
+      "confidence": 0.979472279548645,
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261213-142405.flac"
     },
     "sky": {
-      "evenement": "Pic des Géminides",
+      "event": "Pic des Géminides",
       "zhr": 150,
-      "lune_phase": "Premier croissant",
-      "lune_illumination_pct": 22,
-      "lune_coucher": "2026-12-15T02:19:34Z"
+      "moon_phase": "Premier croissant",
+      "moon_illumination_pct": 22,
+      "moon_set_local": "21:19"
     }
   },
-  "fragment_quote_id": "john-muir-my-8",
-  "fragment_translation_fr": "Et notre premier jour de pure montagne, chaud, calme, sans nuage — comme il semble immesurable, comme sauvagement serein !"
+  "fragment_quote_id": "john-muir-my-7",
+  "fragment_translation_fr": "Comme notre sommeil fut profond cette nuit au cœur de la montagne, sous les arbres et les étoiles, bercé par le murmure solennel des cascades et par tant de petites voix apaisantes qui chuchotaient la paix en douce harmonie !"
 }

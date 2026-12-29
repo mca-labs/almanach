@@ -69,6 +69,12 @@ export interface WeatherDaily {
   precip_note?: string | null;
   /** Heures sans aucune mesure dans la journée — signature des pannes de batterie. */
   station_silent_hours?: number | null;
+  /**
+   * Rang de la journée parmi toutes les années publiées pour la même date, à la
+   * station de référence. Seule base autorisée pour un superlatif : le modèle
+   * ne peut pas savoir si un chiffre est inédit, il ne voit que le jour même.
+   */
+  records?: unknown;
   /** Neige au sol (cm). La station ne mesure pas la neige : toujours une source externe. */
   snow_on_ground_cm?: number | null;
   snow_source?: string | null;

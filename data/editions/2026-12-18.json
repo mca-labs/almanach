@@ -1,40 +1,48 @@
 {
   "entry_date": "2026-12-18",
-  "generated_at": "2026-12-19T09:57:53.135Z",
+  "generated_at": "2026-12-29T01:08:55.577Z",
+  "resynthesized_from": "Froid sec et calme plat sur le Val — l'hiver tient bon, à trois jours du solstice.",
+  "resynthesized_at": "2026-12-29T01:08:55.577Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Froid sec et calme plat sur le Val — l'hiver tient bon, à trois jours du solstice.",
-  "body_md": "Le mercure n'a pas dépassé −3,7 °C et le vent n'a pratiquement pas soufflé de la journée. Depuis quinze jours, pas une goutte de pluie ni de neige fondue — l'air est resté d'une sécheresse rare pour décembre. La lumière de midi n'a duré que quelques heures, basse et oblique, avant de céder à une obscurité qui s'installe maintenant dès la mi-après-midi. Le baromètre tient, immobile, à 964 mb.\n\nDans ce froid stable, les mésanges à tête noire ont dominé la journée de bout en bout — 386 détections, un chiffre qui dit leur ténacité plus que leur abondance. Mais c'est le Pie-grièche boréale qui retient l'attention : aperçue en milieu d'avant-midi, elle cherchait sans doute un perchoir découvert d'où surveiller le terrain. Oiseau du grand nord, elle descend en hiver vers les forêts ouvertes quand les lemmings manquent là-haut. Sa présence ici est un rappel que le Val, en décembre, appartient à une faune que l'on ne voit à aucune autre saison.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "Le ciel sera fermé à près de 100 % cette nuit — il n'y a guère d'espoir de voir quoi que ce soit. La Lune gibbeuse (70 % éclairée) se couchera tôt le matin et Saturne sera le seul astre notable au-dessus de l'horizon, mais le plafond nuageux les dissimulera tous. Les Ursides s'approchent de leur pic dans trois jours, avec un taux prévu de dix météores par heure, et le solstice d'hiver arrive dans deux jours — la nuit la plus longue de l'année s'annonce, même si le Val ne pourra pas la contempler à travers les nuages.",
+  "summary": "Froid sec et calme plat sur le Val — un pic mineur et une pie-grièche boréale tiennent la forêt.",
+  "body_md": "La journée s'est installée sous un froid net, loin des normales : le thermomètre n'a pas dépassé −3,7 °C, et le matin touchait −10 °C. Pas un souffle de vent — la rafale maximale du jour n'a pas atteint neuf kilomètres à l'heure — et le baromètre tenait plat à 964 mb, sans intention de bouger. La lumière de décembre a quand même traversé le couvert à midi, assez pour qu'on la remarque, avant de s'effacer dès quinze heures. Les 1,7 mm relevés à quatorze kilomètres du Val suggèrent une précipitation légère quelque part dans la journée ; ici, le capteur est resté muet la moitié des heures.\n\nLes mésanges à tête noire ont dominé la journée de bout en bout — 386 détections sur 471, chiffre qui dit moins leur abondance que leur constance, ce bourdonnement de présence qui ne s'interrompt presque jamais en hiver. Les gros-becs errants ont fait leur bruit de salon au milieu de l'après-midi, et un pic mineur cherchait dans l'écorce avec sa méthode tranquille. Mais c'est la pie-grièche boréale qui retient l'attention : deux détections seulement, en début d'après-midi, à confiance modérée — un oiseau discret, posé haut sur une branche dégagée comme à son habitude, qui surveille.",
+  "sky_narrative": "La nuit qui s'ouvre sera presque entièrement fermée : la couverture nuageuse flirte avec cent pour cent, et Saturne — seule planète au-dessus de l'horizon ce soir, à 37° de hauteur — ne percera vraisemblablement pas le plafond. La lune gibbeuse, éclairée à 70 %, se lèvera en soirée et se couchera avant l'aube. Les Ursides approchent de leur pic dans trois jours — leur radiant sera bien placé dans la nuit courte de décembre —, mais cette nuit, les nuages laisseront peu de chances d'en voir la trace.",
   "theme_tags": [
     "hiver",
     "froid",
     "oiseaux",
-    "solstice",
-    "vie-sauvage"
+    "pie-grièche",
+    "calme",
+    "solstice"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -10.1,
       "temp_max_c": -3.7,
       "ecart_normale_c": -3.3,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 15,
-      "vent": "calme plat",
+      "precipitations_jour_mm": 1.7,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
       "pression_mb": 964.1,
-      "pression_tendance": "stable"
+      "pression_tendance": "flat",
+      "vent_qualificatif": "calme plat",
+      "rafale_max_kmh": 8.28
     },
     "bird_of_the_day": {
       "taxon_common": "Northern Shrike",
       "taxon_scientific": "Lanius borealis",
       "count": 2,
-      "max_confidence": 0.5699161291122437,
-      "observed_at": "2026-12-18T10:14:46-05:00"
+      "confidence": 0.5699161291122437,
+      "observed_at": "2026-12-18T10:14:46-05:00",
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261218-151440.flac"
     },
     "sky": {
+      "for_date": "2026-12-19",
+      "cloud_cover_pct": 99.9,
       "moon_phase": "Lune gibbeuse croissante",
-      "moon_illumination_pct": 70,
-      "cloud_cover_night_pct": 100,
-      "events": [
+      "moon_illumination": 0.7,
+      "moon_set": "2026-12-19T07:02:45.064Z",
+      "notable_events": [
         "Ursides — pic dans 3 j",
         "Solstice d'hiver dans 2 j"
       ]

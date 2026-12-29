@@ -1,40 +1,48 @@
 {
   "entry_date": "2026-12-14",
-  "generated_at": "2026-12-16T00:12:01.802Z",
-  "title": "Les Géminides sous le voile",
-  "summary": "Onze jours sans pluie, un ciel d'hiver refermé sur lui-même — la forêt tient compagnie avec ses fidèles.",
-  "body_md": "La sécheresse dure depuis onze jours maintenant, et l'air de décembre a cette qualité particulière du froid sans humidité : ferme, presque minéral. Les oiseaux ont été nombreux le matin — les détections s'entassaient dès sept heures, puis la forêt a progressivement rendu le silence vers midi. C'est le rythme de la saison courte, où la lumière distribue les heures avec parcimonie.\n\nLe geai bleu a dominé la journée, comme souvent en décembre : bruyant, territorial, présent partout à la fois. La mésange à tête noire lui tenait compagnie dans les couronnes. Mais c'est le petit pic mineur qui retient l'attention ce soir — discret parmi les 495 détections du jour, entendu en matinée, cherchant méthodiquement sous les écorces ce que l'automne a laissé derrière lui. Un grand pic chevelu a aussi fait le tour du sous-bois, et une bernache du Canada a traversé, une seule fois, sans insister.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit qui s'ouvre sera presque entièrement couverte — la couverture nuageuse approche les cent pour cent, et peu de chances qu'elle se déchire. C'est une mauvaise nuit pour les Géminides : le pic de cette pluie d'étoiles, l'une des plus généreuses de l'année avec un taux théorique de 150 météores à l'heure, était justement hier soir ; il reste techniquement une activité résiduelle notable cette nuit, mais le plafond de nuages la condamne à l'invisible. La Lune, en premier croissant à 30 % d'illumination, se couchera vers 22 h 27 — sa lumière n'aurait de toute façon rien gâché ; c'est le ciel lui-même qui ferme les yeux. Saturne, seule planète haute ce soir à 35 degrés d'élévation, se perdra elle aussi dans le même voile.",
+  "generated_at": "2026-12-29T01:17:40.676Z",
+  "resynthesized_from": "Trente-sept millimètres tombés à quatorze kilomètres d'ici, dix-huit centimètres de neige au sol — le Val entre dans le cœur de l'hiver.",
+  "resynthesized_at": "2026-12-29T01:17:40.676Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": null,
+  "summary": "Un redoux marqué traverse le Val sous un ciel chargé — 36,9 mm relevés à quatorze kilomètres, 18 cm de neige au sol, et les mésanges et geais qui rompent le silence.",
+  "body_md": "La station du Val est restée muette toute la journée, mais la mesure prise à quatorze kilomètres dit assez ce qui s'est passé : 36,9 mm en un seul jour, deuxième total le plus élevé pour ce 14 décembre depuis dix-sept ans de relevés, loin derrière les 41,5 mm de 2019. Et une chaleur insolite — 7,7 °C au thermomètre, nouveau record depuis 1997, qui efface les 2,2 °C de 2001. Le sol gardait encore 18 cm de neige tassée sous la pluie ou le grésil, relevé à la même station régionale. Dans cette douceur anormale de mi-décembre, quelque chose dans l'air sentait la fin de saison ratée.\n\nLes oiseaux, eux, ont tenu le coup. Cinq cent quarante-cinq détections en sept espèces, presque toutes concentrées entre sept heures et midi — le geai bleu dominant sans partage, avec plus de trois cents passages, les mésanges à tête noire juste derrière. Pic chevelu, pic mineur, épervier à queue rousse, grand pic, bernache du Canada : la liste est courte mais solide. Le pic mineur se distinguait en tout petit : il sait trouver des larves là où les autres passent sans s'arrêter, même sous la pluie, même en décembre, même quand la neige fond sous les pattes.",
+  "sky_narrative": "La nuit du 14 au 15 décembre sera presque entièrement couverte — 99 % de nuages selon les prévisions — ce qui laissera peu de place aux Géminides, dont le pic, hier soir, est déjà passé avec un taux potentiel de 150 étoiles filantes à l'heure. Le croissant de lune, illuminé à 31 %, se lèvera en soirée et se couchera peu après deux heures du matin ; sous cette couverture nuageuse, il ne changera pas grand-chose. Saturne sera la seule planète à tenir une altitude décente, vers le sud-est.",
   "theme_tags": [
     "hiver",
+    "redoux",
+    "precipitations",
+    "record",
     "oiseaux-residents",
-    "geai-bleu",
-    "pic-mineur",
-    "secheresse",
-    "geminides",
-    "nuages"
+    "pic-mineur"
   ],
   "highlights": {
     "weather": {
-      "jours_sans_pluie": 11,
-      "pluie_7j_mm": 0,
-      "obs_count": 0
+      "precip_mm": 36.9,
+      "precip_source": "eccc:CHARLEVOIX (MRC)",
+      "precip_note": "Mesure relevée à 14 km ; station du Val muette 24 h.",
+      "snow_on_ground_cm": 18,
+      "snow_source": "eccc:CHARLEVOIX (MRC)",
+      "temp_max_c": 7.7,
+      "temp_max_record": "rang 1 sur 30 ans (précédent : 2,2 °C en 2001)",
+      "precip_rank": "rang 2 sur 17 ans (précédent : 41,5 mm en 2019)"
     },
     "bird_of_the_day": {
       "taxon_common": "Downy Woodpecker",
       "taxon_scientific": "Dryobates pubescens",
-      "observed_at": "2026-12-14T10:14:15-05:00",
-      "confidence": 0.8018199801445007,
-      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261214-151409.flac"
+      "count": 4,
+      "confidence": 0.8
     },
     "sky": {
-      "moon_phase": "Premier croissant",
-      "moon_illumination_pct": 30.6,
-      "moon_set": "2026-12-16T03:27:29.842Z",
-      "cloud_cover_pct": 99.3,
-      "notable_event": "Géminides — lendemain du pic (ZHR 150), invisible sous couverture nuageuse totale"
+      "moon_phase": "Premier croissant (31 %)",
+      "moon_set": "2026-12-16T03:27Z",
+      "cloud_cover_pct": 99,
+      "notable_planets": [
+        "Saturne (alt. 35,6°)"
+      ],
+      "meteor_shower": "Géminides — pic passé (hier), ZHR 150"
     }
   },
-  "fragment_quote_id": "marie-victorin-croquis-laurentiens-feuilles-mortes",
-  "fragment_translation_fr": null
+  "fragment_quote_id": "john-muir-my-6",
+  "fragment_translation_fr": "Quand on essaie d'isoler quelque chose en particulier, on le trouve attaché à tout le reste de l'univers."
 }

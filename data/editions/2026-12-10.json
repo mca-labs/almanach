@@ -1,28 +1,31 @@
 {
   "entry_date": "2026-12-10",
-  "generated_at": "2026-12-11T20:41:52.633Z",
+  "generated_at": "2026-12-29T01:05:32.248Z",
+  "resynthesized_from": "Journée douce et calme pour décembre, 8 degrés au-dessus des normales, sans vent ni pluie — le Val tient depuis sept jours dans ce gel sec.",
+  "resynthesized_at": "2026-12-29T01:05:32.248Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Journée douce et calme pour décembre, 8 degrés au-dessus des normales, sans vent ni pluie — le Val tient depuis sept jours dans ce gel sec.",
-  "body_md": "Le thermomètre a touché les 4,5 degrés en début d'après-midi, et c'est là, dans cette anomalie de décembre, que réside la note juste de la journée : huit degrés au-dessus des normales, sans vent pour le rappeler, presque immobile sous un ciel qui a laissé passer quelque lumière avant de se refermer. La pression descend lentement — 962,7 millibars — et la forêt ne semblait pas pressée de répondre. Sept jours sans pluie, un air sec et froid la nuit, tiède le jour.\n\nQuatre espèces seulement, et les mésanges à tête noire tenaient le haut du pavé avec une constance remarquable — 87 détections entre neuf heures et quinze heures, puis le silence. Poecile atricapillus ne migre pas, ne déserte pas : elle explore les écorces et les brindilles une par une, méthodique, indifférente à l'anomalie climatique comme à l'observateur. Les geais bleus ont crié quelques fois en matinée, les bernaches ont passé en fin de journée, et un grand corbeau s'est signalé vers dix-neuf heures — dernier mot de la forêt avant le noir.",
-  "sky_narrative": "La nuit qui s'ouvre sera couverte aux trois quarts, ce qui laissera peu de fenêtres. Le jeune croissant de lune, à peine 4 % éclairé, se couchera vers 17 h 56 heure locale et ne gênera en rien l'obscurité. Les Géminides approchent — le pic est dans trois jours, le 14 décembre, avec un taux potentiel de 150 filantes à l'heure — mais cette nuit, les nuages seront les premiers arbitres : il faudra saisir les trouées si elles viennent.",
+  "summary": "Journée froide et calme sous un ciel changeant — la mésange tient la forêt à bout de voix.",
+  "body_md": "Le froid est revenu avant l'aube, le thermomètre tombant à −6,5 °C dans le silence le plus complet — vent quasi nul, baromètre qui descend doucement. La neige au sol tient bon à 18 cm, relevé dans Charlevoix-MRC. Vers la mi-journée, la lumière a brièvement percé, le pic de lux noté à midi, avant que la douceur de l'après-midi glisse sous zéro dès la fin d'après-midi. Quatre espèces seulement se sont manifestées, ce qui est peu, et le chiffre dit quelque chose sur le silence de décembre.\n\nLa Mésange à tête noire (Poecile atricapillus) a dominé la journée sans partage : quatre-vingt-sept détections, presque toutes concentrées entre neuf heures et quinze heures, ce bourdonnement familier qui traverse les matins les plus froids comme s'ils n'existaient pas. Le Geai bleu (Cyanocitta cristata) a lancé ses cris par intermittence. En soirée, la Bernache du Canada (Branta canadensis) et le Grand corbeau (Corvus corax) se sont fait entendre — une poignée d'appels chacun, brefs, dans l'obscurité montante. Puis le froid a repris sa place, et la forêt s'est tue.",
+  "sky_narrative": "Le croissant de lune, à peine 4 % éclairé, se couchera à 17 h 56 heure locale, laissant la nuit entière à la noirceur — mais les nuages couvriront les trois quarts du ciel, ce qui compromettra sérieusement la visibilité. Les Géminides approchent de leur pic, prévu dans trois jours : avec un taux horaire zénithal de 150 filantes, c'est l'une des grandes pluies d'étoiles de l'année, mais cette nuit sous 76 % de couverture nuageuse, les chances de voir une filante resteront minces.",
   "theme_tags": [
     "hiver",
-    "anomalie-thermique",
-    "oiseaux-residents",
-    "calme",
-    "gel-sec",
-    "mésange"
+    "froid",
+    "oiseaux",
+    "mésange",
+    "silence",
+    "neige",
+    "nuit"
   ],
   "highlights": {
     "weather": {
-      "temp_max_c": 4.5,
       "temp_min_c": -6.5,
+      "temp_max_c": 4.5,
       "ecart_normale_c": 8,
-      "pression_mb": 962.7,
-      "pression_tendance": "down",
+      "precipitations_jour_mm": 0,
+      "neige_au_sol_cm": 18,
       "vent": "calme plat",
-      "pluie_mm": 0,
-      "jours_sans_pluie": 7
+      "pression_tendance": "down"
     },
     "bird_of_the_day": {
       "taxon_common": "Black-capped Chickadee",
@@ -33,14 +36,9 @@
     "sky": {
       "moon_phase": "Premier croissant",
       "moon_illumination_pct": 4.3,
-      "moon_set_local": "17:56",
+      "moon_set_utc": "2026-12-11T22:56:33Z",
       "cloud_cover_pct": 75.7,
-      "meteor_shower": {
-        "title": "Géminides",
-        "peak_date": "2026-12-14",
-        "days_to_peak": 3,
-        "zhr": 150
-      }
+      "meteor_shower": "Géminides — pic dans 3 j (ZHR 150)"
     }
   },
   "fragment_quote_id": "aldo-leopold-a-13",

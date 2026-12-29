@@ -1,44 +1,54 @@
 {
   "entry_date": "2026-12-27",
-  "generated_at": "2026-12-28T12:58:18.553Z",
-  "title": "Le grand calme de décembre",
-  "summary": "Journée sèche et presque immobile sous un ciel d'hiver, avec 10 degrés de douceur au-dessus des normales.",
-  "body_md": "Vingt-quatre jours sans pluie, et rien aujourd'hui n'est venu y changer quoi que ce soit. Le baromètre montait doucement vers 983 mb, le vent ne dépassait pas le souffle, et les températures ont flirté avec le zéro en après-midi — dix degrés au-dessus de la normale pour cette fin de décembre. C'est une douceur étrange, presque trop tranquille, qui s'est posée sur la forêt sans crier gare.\n\nQuatre espèces seulement ont signé leur présence aujourd'hui. Les mésanges à tête noire ont dominé la journée de bout en bout — des centaines de détections, comme à leur habitude : elles quadrillent mettre en mémoire chaque recoin où une graine peut attendre sous l'écorce. Le pic mineur a pointé à quelques reprises, tambourinant dans un bois mort à la recherche de larves. Et puis, en fin d'après-midi, le grand corbeau a lancé son appel deux fois — ce son grave, un peu rauque, qui ne ressemble à rien d'autre dans une forêt d'hiver. Un bruant hudsonien a complété la liste, discret, presque furtif.",
-  "sky_narrative": "La nuit s'ouvrira sur un ciel à moitié couvert — environ la moitié de la voûte libre, l'autre retenue par les nuages. La lune gibbeuse décroissante, éclairée à 77 %, se lèvera peu après 22 h et éclairera les heures creuses ; Saturne, bien placé à 41° de hauteur dans le sud, sera la planète à chercher en premier — les autres auront déjà plongé sous l'horizon.",
+  "generated_at": "2026-12-29T01:11:50.556Z",
+  "resynthesized_from": "Journée sèche et presque immobile sous un ciel d'hiver, avec 10 degrés de douceur au-dessus des normales.",
+  "resynthesized_at": "2026-12-29T01:11:50.556Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": null,
+  "summary": "Calme plat sur le Val, baromètre en hausse et températures de part et d'autre du zéro — une journée de décembre suspendue entre gel et dégel.",
+  "body_md": "La pression montait lentement depuis le matin, et le vent ne s'est presque pas senti : rafale maximale à neuf kilomètres à l'heure en milieu de journée, puis plus rien. Le thermomètre a frôlé les deux degrés en début d'après-midi avant de redescendre sous le point de congélation à la tombée du soir. Pas de précipitations au Val — le relevé vient d'une station à quatorze kilomètres — mais les 130,1 mm tombés sur la semaine ont saturé le sol, et la forêt garde encore cette lourdeur tranquille des lendemains de grand mouillé.\n\nLa mésange à tête noire a dominé la journée de bout en bout, 635 détections entre l'aube et le début d'après-midi. Dans ce cortège familier, deux passages de grand corbeau ont tranchét autrement : la voix grave et roulée de Corvus corax ne ressemble à rien d'autre ici en hiver. Le pic mineur a pointé quelques fois, cherchant sous l'écorce ce que la saison lui laisse, et un bruant hudsonien isolé a complété la liste. Quatre espèces pour une journée de fin décembre — l'essentiel, sans manque.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La lune gibbeuse décroissante, éclairée à 77 %, se couchera en début d'après-midi avant que l'obscurité s'installe vraiment — les heures creuses de la nuit seront donc relativement sombres. Avec une couverture nuageuse autour de 52 %, le ciel sera partiellement voilé : Saturne, bien placée au sud à 41 degrés de hauteur, aura ses chances dans les éclaircies, tandis que Mercure, Vénus, Mars et Jupiter seront tous sous l'horizon à la tombée du soir.",
   "theme_tags": [
     "hiver",
-    "douceur-anormale",
     "calme",
-    "grand-corbeau",
-    "mésange",
-    "sécheresse"
+    "oiseaux",
+    "pression-en-hausse",
+    "degel"
   ],
   "highlights": {
     "weather": {
-      "temp_max_c": 2.2,
       "temp_min_c": -4.5,
+      "temp_max_c": 2.2,
       "ecart_normale_c": 10.1,
+      "precipitations_jour_mm": 0,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "precipitations_7j_total_mm": 130.1,
+      "jours_depuis_dernieres_precipitations": 2,
       "pression_mb": 982.7,
-      "tendance": "up",
-      "vent": "calme plat",
-      "pluie_mm": 0,
-      "jours_sans_pluie": 24
+      "pression_tendance": "up",
+      "vent_qualificatif": "calme plat",
+      "rafale_max_kmh": 9
     },
     "bird_of_the_day": {
       "taxon_common": "Common Raven",
       "taxon_scientific": "Corvus corax",
+      "count": 2,
       "observed_at": "2026-12-27T10:58:25-05:00",
-      "confidence": 0.755,
-      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261227-155824.flac"
+      "confidence": 0.7552357912063599
     },
     "sky": {
       "for_date": "2026-12-28",
       "moon_phase": "Lune gibbeuse décroissante",
       "moon_illumination_pct": 77,
-      "moon_rise": "2026-12-29T03:07:33.908Z",
       "moon_set": "2026-12-28T15:24:22.416Z",
       "cloud_cover_night_pct": 52,
-      "saturn_alt_deg": 41
+      "saturn_alt_deg": 41,
+      "notable_planets_below_horizon": [
+        "Mercure",
+        "Vénus",
+        "Mars",
+        "Jupiter"
+      ]
     }
   },
   "fragment_quote_id": "marie-victorin-croquis-laurentiens-corneilles",

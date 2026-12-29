@@ -1,40 +1,45 @@
 {
   "entry_date": "2026-12-26",
-  "generated_at": "2026-12-27T11:03:22.981Z",
+  "generated_at": "2026-12-29T01:11:26.104Z",
+  "resynthesized_from": "Gel léger et vent calme au lendemain de Noël — les mésanges tiennent le Val à elles seules.",
+  "resynthesized_at": "2026-12-29T01:11:26.104Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Gel léger et vent calme au lendemain de Noël — les mésanges tiennent le Val à elles seules.",
-  "body_md": "L'air a peu bougé de la journée. Le thermomètre a plafonné à peine sous un degré, le vent soufflait du SE sans insistance, et le baromètre remontait doucement — huit degrés au-dessus des normales, une anomalie si franche qu'elle ressemble à une autre saison glissée dans la semaine. La lumière, elle, a été brève et oblique : le pic d'ensoleillement avant dix heures, puis un effritement rapide vers l'après-midi. Vingt-trois jours sans pluie ; le sol doit être dur comme une pierre sous ce froid sec.\n\nDeux espèces, et presque une seule. Poecile atricapillus a dominé la journée avec 554 détections — un déferlement de petites voix dès neuf heures, massé jusqu'à midi, puis déclinant tranquillement vers le milieu de l'après-midi. La mésange à tête noire ne migre pas, ne se cache pas, ne s'économise pas : en hiver, elle sillonne le sous-bois en bandes lâches, testant chaque crevasse et chaque écaille d'écorce pour y trouver une larve ou une graine oubliée. Dryobates villosus a signé deux passages discrets. Le reste du Val était silencieux.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La lune gibbeuse — éclairée à 86 % — se couchera peu après dix heures du matin, heure locale, laissant la seconde moitié de la nuit dans une obscurité relative. Avec environ la moitié du ciel couverte, Saturne, haut dans le sud à plus de 40° d'altitude, restera la planète la mieux placée pour percer les éclaircies ; les autres planètes notables seront sous l'horizon ou très basses ce soir.",
+  "summary": "Journée calme et douce sous un ciel qui s'alourdit en après-midi — les mésanges ont tenu la forêt à elles seules.",
+  "body_md": "La pression remontait lentement depuis le matin, le vent soufflait à peine du sud-est, et les températures se sont maintenues tout juste sous zéro — un écart de près de neuf degrés avec les normales, perceptible dans la mollesse de l'air, dans l'absence de craquements. Pas une précipitation relevée au Val ce jour-là, mais le chiffre vient d'une station à quatorze kilomètres ; le ciel, lui, s'est fermé vers midi, la lumière tombant à presque rien après treize heures.\n\nDeux espèces seulement se sont manifestées, et l'une d'elles a presque tout dit. La mésange à tête noire, Poecile atricapillus, a assuré plus de cinq cent cinquante détections entre neuf heures et quinze heures — un tapis de voix fines, inlassables, qui suivent leur propre calendrier sans égard pour le froid ou pour le silence de décembre. Le pic chevelu, Dryobates villosus, a pointé deux fois en fin de matinée : deux coups de bec dans le bois mort, puis plus rien. C'est peu, et c'est suffisant.",
+  "sky_narrative": "La lune gibbeuse décroissante, éclairée à près de 86 %, se couchera en fin d'après-midi demain — elle aura quitté le ciel avant que la nuit ne s'installe vraiment. La couverture nuageuse prévue autour de 47 % laissera des fenêtres : Saturne, bien placée au sud à plus de 40 degrés d'altitude, sera la planète la plus accessible ; Mars et Jupiter, tous deux sous l'horizon ce soir, ne seront d'aucun recours.",
   "theme_tags": [
     "hiver",
-    "gel",
-    "silence",
+    "douceur",
+    "oiseaux",
     "mésange",
-    "anomalie-thermique",
-    "ciel-dégagé"
+    "calme",
+    "pression"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -1.3,
       "temp_max_c": 0.9,
       "ecart_normale_c": 8.6,
+      "precipitations_jour_mm": 0,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
       "pression_tendance": "up",
-      "vent": "calme, du SE",
-      "pluie_mm": 0,
-      "jours_sans_pluie": 23
+      "vent": "calme, du SE, rafale max 11,9 km/h"
     },
     "bird_of_the_day": {
       "taxon_common": "Black-capped Chickadee",
       "taxon_scientific": "Poecile atricapillus",
       "count": 554,
-      "confidence": 0.99
+      "confidence": 0.9908636212348938,
+      "observed_at": "2026-12-26T09:13:02-05:00"
     },
     "sky": {
       "moon_phase": "Lune gibbeuse décroissante",
-      "moon_illumination_pct": 86,
-      "moon_set_local": "10:04",
-      "cloud_cover_pct": 47,
-      "planete_notable": "Saturne (alt. 40°)"
+      "moon_illumination_pct": 85.9,
+      "moon_set_utc": "2026-12-27T15:04:30Z",
+      "cloud_cover_night_pct": 47,
+      "saturn_alt_deg": 40.7,
+      "saturn_magnitude": 0.71
     }
   },
   "fragment_quote_id": "aldo-leopold-a-13",

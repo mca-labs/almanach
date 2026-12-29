@@ -124,5 +124,26 @@
   "precip_source": "eccc:CHARLEVOIX (MRC)",
   "precip_note": "Station du Val muette 17 h ce jour-là ; mesure relevée à 14 km.",
   "precip_week_total_mm": 67.6,
-  "precip_days_since": 0
+  "precip_days_since": 0,
+  "records": {
+    "precip": {
+      "rank": 1,
+      "of_years": 17,
+      "previous_best": 26.7,
+      "previous_year": 2015,
+      "value": 30.7
+    },
+    "temp_max": {
+      "rank": 1,
+      "of_years": 30,
+      "previous_best": 4.3,
+      "previous_year": 2008,
+      "value": 9.8
+    },
+    "source": "eccc:CHARLEVOIX (MRC)",
+    "span": [
+      1997,
+      2026
+    ]
+  }
 }

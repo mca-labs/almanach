@@ -124,5 +124,26 @@
   "precip_source": "station",
   "precip_note": null,
   "precip_week_total_mm": 41.300000000000004,
-  "precip_days_since": 3
+  "precip_days_since": 3,
+  "records": {
+    "precip": {
+      "rank": 17,
+      "of_years": 17,
+      "previous_best": 23.5,
+      "previous_year": 2012,
+      "value": 0
+    },
+    "temp_max": {
+      "rank": 4,
+      "of_years": 30,
+      "previous_best": 4.5,
+      "previous_year": 2019,
+      "value": 1
+    },
+    "source": "eccc:CHARLEVOIX (MRC)",
+    "span": [
+      1997,
+      2026
+    ]
+  }
 }

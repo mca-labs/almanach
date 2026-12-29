@@ -13,6 +13,7 @@ import { readJson, writeJson } from './util/json.js';
 import { daysSincePrecip, precipWeekTotal } from './util/weather-history.js';
 import { resolvePrecip } from './util/precip.js';
 import { fetchEcccPrecip } from './sources/eccc.js';
+import { fetchDayRecords } from './sources/eccc-records.js';
 
 const DATA_DIR = 'data';
 
@@ -147,6 +148,13 @@ export async function runDaily(
     `     précipitations : ${weather.precip_day_mm ?? 'inconnu'} mm (source ${weather.precip_source ?? 'aucune'}` +
       `, station muette ${weather.station_silent_hours} h)`,
   );
+
+  // Rang historique : seule base autorisée pour un superlatif dans la prose.
+  try {
+    weather.records = await fetchDayRecords(entryDate);
+  } catch (err) {
+    console.warn('     records ECCC indisponibles :', (err as Error).message);
+  }
 
   weather.precip_week_total_mm = await precipWeekTotal(entryDate, weather.precip_day_mm ?? null);
   weather.precip_days_since = await daysSincePrecip(entryDate, weather.precip_day_mm ?? null);

@@ -1,28 +1,33 @@
 {
   "entry_date": "2026-12-08",
-  "generated_at": "2026-12-09T17:48:18.930Z",
-  "title": null,
-  "summary": "Froid sec et calme au Val — un grand corbeau a traversé l'après-midi, seul représentant du vivant aérien ce jour-là.",
-  "body_md": "Le thermomètre n'a pas dépassé −3,5 °C, et le vent est resté presque inexistant toute la journée — à peine 2 km/h en moyenne, une rafale timide à 14 h. La pression remontait doucement, le ciel s'était dégagé à fond. Cinq jours sans pluie, et l'air portait ce silence particulier de l'hiver établi, sans humidité qui traîne, sans rien qui pendille aux branches. La lumière de midi n'a atteint que 14 168 lux — un soleil de décembre, rasant et bref.\n\nUne seule voix s'est inscrite au registre aujourd'hui : un grand corbeau, Corvus corax, capté à 14 h 17. Une note, une présence. Le corbeau est une bête qui se passe volontiers de compagnie ; en hiver profond, il quadrille de vastes étendues, mémorise les carcasses, revient. Qu'il ait traversé le Val à cette heure-là ne dit rien de ses intentions — il allait quelque part, et ce quelque part n'est pas ici. Le silence qui a suivi était le même qu'avant.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit qui s'ouvre sera exceptionnellement favorable : nouvelle lune — illumination inférieure à 0,2 % — et couverture nuageuse de moins de 6 %, soit un ciel pratiquement vide d'obstacles. Dans cinq jours, les Géminides atteindront leur pic (jusqu'à 150 filantes par heure au zénith) ; ce soir, le radiant sera déjà actif et les conditions sont parmi les meilleures de l'année pour en guetter les premières traces. Saturne sera visible à 32° de hauteur vers le sud-est, seule planète notable au-dessus de l'horizon cette nuit.",
+  "generated_at": "2026-12-29T01:04:43.684Z",
+  "resynthesized_from": "Froid sec et calme au Val — un grand corbeau a traversé l'après-midi, seul représentant du vivant aérien ce jour-là.",
+  "resynthesized_at": "2026-12-29T01:04:43.684Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": "Un grand corbeau dans le froid calme",
+  "summary": "Froid sec et calme à −8 °C sous un ciel hivernal — un seul grand corbeau a traversé le Val aujourd'hui.",
+  "body_md": "La journée s'est déroulée dans un silence presque parfait. Le mercure n'a pas dépassé −3,5 °C, le vent soufflait à peine du sud, et la pression remontait doucement — 966,9 mb en hausse. Les 18 cm de neige au sol, relevés à quatorze kilomètres, tenaient le paysage dans une blancheur mate, et la lumière du midi n'a pas réussi à dépasser 14 000 lux, ce que décembre accorde avec parcimonie par ici. Aucune précipitation ce jour-là.\n\nUn seul oiseau a brisé ce silence — un grand corbeau, Corvus corax, détecté vers 14 h 17. Une seule présence, une seule voix dans une forêt figée par le gel. Il est reparti sans laisser d'autre trace, et le reste de la journée n'a enregistré aucun autre passage. C'est assez, en décembre : un corbeau qui traverse suffit à rappeler que la vie ne s'est pas retirée, qu'elle attend.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit qui s'ouvre sera presque sans lune — nouvelle lune ce soir, à peine 0,2 % illuminée, elle se couchera quelques minutes après le soleil et ne gênera rien. Avec à peine 6 % de couverture nuageuse prévue, le ciel sera d'une noirceur rare, favorable aux étoiles ; Saturne brillera vers le sud-est, et les Géminides, dont le pic arrive dans cinq jours, offriront déjà quelques filantes à qui saura regarder.",
   "theme_tags": [
     "hiver",
     "froid",
     "silence",
-    "grand-corbeau",
-    "ciel-clair",
-    "geminides",
-    "nouvelle-lune"
+    "corvides",
+    "ciel-profond",
+    "meteores"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -8.3,
       "temp_max_c": -3.5,
       "ecart_normale_c": 7.8,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 5,
-      "vent": "calme",
-      "pression_tendance": "up"
+      "precipitations_jour_mm": 0,
+      "neige_au_sol_cm": 18,
+      "pression_mb": 966.9,
+      "pression_tendance": "up",
+      "vent_direction": "S",
+      "vent_qualificatif": "calme",
+      "vent_rafale_max_kmh": 14.76
     },
     "bird_of_the_day": {
       "taxon_common": "Common Raven",
@@ -33,12 +38,19 @@
     },
     "sky": {
       "moon_phase": "Nouvelle lune",
-      "illumination_fraction": 0.0018,
+      "moon_illumination_pct": 0.18,
       "cloud_cover_night_pct": 5.9,
-      "meteor_shower": "Géminides — pic dans 5 j (14 déc.), ZHR 150",
-      "saturn_alt_deg": 32.7
+      "planets_notable": [
+        "Saturne"
+      ],
+      "meteor_shower": {
+        "title": "Géminides",
+        "peak_date": "2026-12-14",
+        "days_to_peak": 5,
+        "zhr": 150
+      }
     }
   },
   "fragment_quote_id": "henry-david-thoreau-walden-2",
-  "fragment_translation_fr": "La masse des hommes mènent des vies de désespoir tranquille."
+  "fragment_translation_fr": "La masse des hommes mène une vie de désespoir tranquille."
 }
