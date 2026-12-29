@@ -116,5 +116,32 @@
     "qualifier": "calme"
   },
   "rain_week_total_mm": 25.151134999999996,
-  "rain_days_since": 5
+  "rain_days_since": 5,
+  "station_silent_hours": 0,
+  "precip_day_mm": 0,
+  "precip_source": "station",
+  "precip_note": null,
+  "records": {
+    "precip": {
+      "rank": 15,
+      "of_years": 25,
+      "previous_best": 108.6,
+      "previous_year": 2023,
+      "value": 0.1
+    },
+    "temp_max": {
+      "rank": 1,
+      "of_years": 26,
+      "previous_best": 25.5,
+      "previous_year": 2005,
+      "value": 26.8
+    },
+    "source": "eccc:CHARLEVOIX (MRC)",
+    "span": [
+      1998,
+      2026
+    ]
+  },
+  "precip_week_total_mm": 25.151134999999996,
+  "precip_days_since": 5
 }

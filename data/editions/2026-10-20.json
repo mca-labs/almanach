@@ -1,42 +1,48 @@
 {
   "entry_date": "2026-10-20",
-  "generated_at": "2026-10-21T09:17:38.516Z",
+  "generated_at": "2026-12-29T02:11:18.591Z",
+  "resynthesized_at": "2026-12-29T02:11:18.591Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Journée sèche et fraîche sous un ciel presque calme — les bruants blancs tiennent le Val depuis l'aube.",
-  "body_md": "Neuf jours sans pluie, et l'air le montre : sec, tranchant le matin, à peine adouci par une accalmie de midi qui a poussé le mercure jusqu'à presque douze degrés avant de le relâcher vers le gel en fin de soirée. Le vent ne valait guère — une poussée du sud-est au pic de lumière, vingt kilomètres à l'heure tout au plus, puis plus rien. La pression est restée à plat, haute et stable, comme une main posée sur la vallée.\n\nLes bruants à gorge blanche ont dominé la journée sans partage — plus de trois cents détections, un flux continu de l'aube à la mi-après-midi. Ils cherchaient sous la litière à la manière des bruants : un double coup de patte en arrière, puis attente. Les juncos ardoisés ont suivi, fidèles à leur réputation de compagnons de gel. Deux espèces plus rares se sont glissées dans le lot : un bruant des prés et un sizerin flammé, premiers de la saison tous les deux. La mésange à tête noire a été retenue comme oiseau du jour — moins nombreuse que les bruants, mais constante, et sa voix courte résume bien ce qu'est une journée d'octobre au Val : concise, sans ornement, présente.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "Cette nuit, les Orionides seront à leur pic — vingt filantes à l'heure par ciel dégagé, et la couverture nuageuse prévue ne dépasse pas dix pour cent, ce qui laisse le champ presque libre. La lune gibbeuse croissante, éclairée à près de soixante-quatorze pour cent, se sera couchée avant six heures du matin, offrant quelques heures d'obscurité plus franche en fin de nuit ; Saturne sera visible bas à l'est en début de soirée.",
+  "summary": "Journée sèche et calme au Val, les mésanges et les bruants en nombre — l'automne s'installe sans bruit.",
+  "body_md": "La pression est restée plate toute la journée, l'air presque immobile, et le thermomètre a plafonné à près de douze degrés avant de glisser sous zéro au milieu de la nuit — deux degrés et demi sous la normale pour la saison. Quatre jours sans précipitations, un vent qui dépassait à peine vingt kilomètres à la rafale de midi : rien pour presser les choses. Le Val tenait son souffle.\n\nLes bruants à gorge blanche dominaient, comme ils le font en octobre quand la migration s'étire au ralenti — trois cent vingt-sept détections, soit près de la moitié du volume de la journée. Les juncos les suivaient de loin, les geais bleus criaient depuis le couvert, et quelques roitelets à couronne dorée ajoutaient leur voix fine à la liste. Mais c'est la mésange à tête noire qui a retenu l'attention : constante, fidèle au territoire même quand les autres passent, elle rappelle que l'hiver n'est pas une rupture — c'est une saison comme les autres, et elle le sait.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "Cette nuit, les Orionides sont à leur pic — vingt filantes par heure en conditions idéales, et les conditions s'en approchent : moins de onze pour cent de couverture nuageuse au Val. La lune gibbeuse croissante, éclairée à près de soixante-treize pour cent, se sera couchée à 0 h 40 (heure locale), ce qui laissera quelques heures d'obscurité franche avant l'aube pour guetter les traînées. Saturne sera la seule planète encore au-dessus de l'horizon en début de nuit, à une dizaine de degrés vers l'est.",
   "theme_tags": [
     "migration",
-    "bruants",
-    "gel",
-    "secheresse",
-    "octobre",
-    "calme"
+    "oiseaux",
+    "automne",
+    "bruant",
+    "mesange",
+    "calme",
+    "orionides"
   ],
   "highlights": {
     "weather": {
-      "temp_min_c": -2.4,
       "temp_max_c": 11.9,
+      "temp_min_c": -2.4,
       "ecart_normale_c": -2.8,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 9,
+      "precipitations_mm": 0,
+      "jours_depuis_dernieres_precipitations": 4,
       "vent": "calme",
-      "pression": "haute, stable"
+      "pression_tendance": "stable"
     },
     "bird_of_the_day": {
       "taxon_common": "Black-capped Chickadee",
       "taxon_scientific": "Poecile atricapillus",
       "count": 68,
-      "confidence": 0.9377586245536804
+      "total_species": 13,
+      "total_detections": 678
     },
     "sky": {
-      "phase": "Lune gibbeuse croissante",
-      "illumination_pct": 73,
-      "moon_set": "05:40 UTC",
-      "evenement_notable": "Pic des Orionides",
-      "cloud_cover_pct": 11
+      "for_date": "2026-10-21",
+      "moon_phase": "Lune gibbeuse croissante",
+      "moon_illumination_pct": 73,
+      "moon_set_local": "0h40",
+      "cloud_cover_pct": 11,
+      "meteor_shower": "Pic des Orionides",
+      "meteor_shower_zhr": 20
     }
   },
-  "fragment_quote_id": "henry-david-thoreau-walden-3",
-  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je dis : que vos affaires soient au nombre de deux ou trois, et non de cent ou de mille."
+  "fragment_quote_id": "marie-victorin-croquis-laurentiens-corneilles",
+  "fragment_translation_fr": null
 }

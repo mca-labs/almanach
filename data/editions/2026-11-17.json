@@ -1,45 +1,43 @@
 {
   "entry_date": "2026-11-17",
-  "generated_at": "2026-11-18T12:56:12.310Z",
-  "title": "Les fidèles de novembre",
-  "summary": "Journée sèche et douce pour la saison, le vent calme du sud maintenant une accalmie qui dure depuis dix-neuf jours.",
-  "body_md": "Le froid de la nuit avait posé un léger givre sur les herbes mortes, mais le mercure a remonté vite après le lever — jusqu'à 6,7 degrés en fin d'après-midi, soit quatre degrés au-dessus de la normale pour un 17 novembre. Pas un souffle de vent avant quatorze heures, le baromètre stable à 976 mb, le ciel qui a laissé passer quelques éclairs de lumière vers neuf heures avant de se refermer. Dix-neuf jours sans pluie : c'est une longue parenthèse sèche, et la forêt le porte dans sa litière craquante, dans la façon qu'ont les branches de rester nettes.\n\nNeuf espèces seulement, et pas de surprise parmi elles — ce sont les hivernants du Val, ceux qui ne partent pas. La mésange à tête noire dominait la journée comme à son habitude, avec plus de deux cent quarante détections ; le geai bleu la talonnait, bruyant et imprévisible. Les pics, le mineur solitaire, quelques juncos gris-ardoise apparus en matinée. Et une seule détection de gros-bec errant : l'espèce itinérante, imprévisible, qui se montre quand bon lui semble. C'est le junco que l'on retient aujourd'hui — oiseau de la lisière et du sol, qui gratte discrètement ce que la sécheresse a laissé.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit qui s'ouvre sera presque entièrement couverte — plus de 92 % de nuages —, ce qui compromettra sérieusement toute observation, et c'est dommage : les Léonides ont atteint leur pic hier, avec un taux théorique de quinze météores à l'heure, et cette nuit en offrirait encore quelques-uns sur un ciel dégagé. Saturne sera la seule planète notable à tenir au-dessus de l'horizon, à 22 degrés d'altitude au sud-est, mais les nuages auront probablement le dernier mot ; la Lune gibbeuse, éclairée à 57 %, se lèvera en soirée et ne se couchera pas avant l'aube.",
+  "generated_at": "2026-12-29T02:13:18.593Z",
+  "resynthesized_at": "2026-12-29T02:13:18.593Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": null,
+  "summary": "Journée sèche et douce pour la mi-novembre, avec cinq centimètres de neige au sol et un vent du sud à peine perceptible.",
+  "body_md": "La neige tient depuis deux jours sous un froid qui s'est assoupli en cours de journée — le thermomètre a grimpé jusqu'à 6,7 °C, soit presque quatre degrés au-dessus de la normale. Pas un millimètre de précipitations, un vent du sud si calme qu'on l'aurait presque cru absent, et une pression stable à 976 mb : le genre de journée d'automne tardif qui n'insiste pas, qui laisse simplement le froid s'installer à son rythme.\n\nLes mésanges à tête noire ont dominé la journée — 245 détections, loin devant tout le monde. Les geais bleus suivaient de près, bruyants comme à leur habitude, et les deux pics, le mineur et le chevelu, avaient l'air de bien connaître leur territoire. C'est le junco ardoisé qui a retenu l'attention : apparu tôt le matin, ce petit migrateur hivernal gratte la neige à la recherche de graines tombées, indifférent au froid. Un seul gros-bec errant a passé en matinée — une apparition fugace, presque fortuite. Neuf espèces en tout, pas une de plus.",
+  "sky_narrative": "La nuit sera presque entièrement bouchée — plus de 90 % de couverture nuageuse — et la Lune gibbeuse croissante, éclairée à 57 %, se lèvera vers 13 h (heure UTC) pour ne pas se coucher avant l'aube : même là où le ciel s'entrouvrirait, sa lumière noierait les détails. Les Léonides ont atteint leur pic hier — le radiant sera encore présent cette nuit, avec un taux théorique d'une quinzaine d'étoiles filantes par heure, mais nuages et Lune réunis rendront l'observation très compromise. Saturne sera l'exception : à 22° d'altitude au sud-est, il restera la seule planète notable au-dessus de l'horizon en début de nuit.",
   "theme_tags": [
-    "hivernants",
-    "secheresse",
-    "novembre",
-    "mésange",
-    "junco",
-    "léonides"
+    "hiver",
+    "oiseaux-residents",
+    "neige",
+    "calme",
+    "migration-hivernale"
   ],
   "highlights": {
     "weather": {
-      "temp_min_c": -4.3,
       "temp_max_c": 6.7,
+      "temp_min_c": -4.3,
       "ecart_normale_c": 3.9,
-      "pression_mb": 976.2,
-      "tendance": "stable",
+      "precipitations_mm": 0,
+      "neige_au_sol_cm": 5,
       "vent": "calme, du S",
-      "pluie_mm": 0,
-      "jours_sans_pluie": 19
+      "pression_mb": 976.2,
+      "pression_tendance": "stable"
     },
     "bird_of_the_day": {
       "taxon_common": "Dark-eyed Junco",
       "taxon_scientific": "Junco hyemalis",
       "count": 8,
-      "observed_at": "2026-11-17T09:59:34-05:00"
+      "note": "Premier oiseau de la journée, détecté tôt le matin ; gratteur de neige, hivernant fidèle."
     },
     "sky": {
-      "for_date": "2026-11-18",
-      "moon_phase": "Gibbeuse croissante",
-      "moon_illumination_pct": 57,
-      "moon_rise": "2026-11-18T18:06:27.049Z",
-      "cloud_cover_pct": 93,
-      "meteor_shower": "Léonides — pic passé (hier)",
-      "planete_notable": "Saturne (alt. 22°)"
+      "lune": "Gibbeuse croissante, 57 % éclairée",
+      "couverture_nuageuse_pct": 93,
+      "planete_notable": "Saturne, 22° altitude, sud-est",
+      "evenement": "Léonides — pic passé hier (taux théorique : 15/h), compromis par nuages et Lune"
     }
   },
-  "fragment_quote_id": "marie-victorin-croquis-laurentiens-ecureuils",
-  "fragment_translation_fr": null
+  "fragment_quote_id": "henry-david-thoreau-walden-3",
+  "fragment_translation_fr": "Simplicité, simplicité, simplicité ! Je dis : que vos affaires se réduisent à deux ou trois, et non à cent ou mille."
 }

@@ -115,5 +115,32 @@
     "direction_label": "du S",
     "qualifier": "calme"
   },
-  "rain_week_total_mm": 7.86298
+  "rain_week_total_mm": 7.86298,
+  "station_silent_hours": 0,
+  "precip_day_mm": 5.298047,
+  "precip_source": "station",
+  "precip_note": null,
+  "records": {
+    "precip": {
+      "rank": 7,
+      "of_years": 26,
+      "previous_best": 20.7,
+      "previous_year": 2016,
+      "value": 3.1
+    },
+    "temp_max": {
+      "rank": 14,
+      "of_years": 27,
+      "previous_best": 28.7,
+      "previous_year": 2006,
+      "value": 21.4
+    },
+    "source": "eccc:CHARLEVOIX (MRC)",
+    "span": [
+      1998,
+      2026
+    ]
+  },
+  "precip_week_total_mm": 7.86298,
+  "precip_days_since": 0
 }

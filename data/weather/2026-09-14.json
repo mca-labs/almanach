@@ -116,5 +116,12 @@
     "qualifier": "calme"
   },
   "rain_week_total_mm": 8.961719,
-  "rain_days_since": 0
+  "rain_days_since": 0,
+  "station_silent_hours": 0,
+  "precip_day_mm": 1.106506,
+  "precip_source": "station",
+  "precip_note": null,
+  "records": null,
+  "precip_week_total_mm": 8.961719,
+  "precip_days_since": 0
 }

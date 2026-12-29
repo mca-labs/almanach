@@ -1,39 +1,44 @@
 {
   "entry_date": "2026-10-19",
-  "generated_at": "2026-10-20T09:21:15.030Z",
-  "title": null,
-  "summary": "Journée sèche et calme sous un ciel qui s'est éclairci — les bruants d'hiver ont pris possession du Val.",
-  "body_md": "L'air a flirté avec le zéro cette nuit, puis le soleil de midi a porté le thermomètre à seize degrés : un écart de seize degrés entre l'aube et l'après-midi, ce contraste propre aux journées d'octobre où la saison hésite encore. Huit jours sans pluie, la pression qui remonte doucement, un vent du sud presque absent — les conditions réunies pour que les migrateurs tardifs s'attardent dans les feuilles mortes et le sous-bois clairsemé.\n\nLes juncos à dos ardoisé et les bruants à gorge blanche ont dominé la journée à eux deux, trois cent vingt-quatre et deux cent quatre-vingt-dix détections respectivement — c'est le basculement d'automne, quand les bruants de l'hiver relèvent ceux de l'été. Le geai bleu a occupé l'avant-scène en milieu de journée, bruyant et décidé, inspectant chaque recoin en quête de glands à cacher pour la saison froide. Les roitelets à couronne dorée, eux, glanaient à voix fine dans les épinettes, discrets comme à leur habitude. Deux grimpereaux bruns et un bernache du Canada complétaient la liste.",
-  "sky_narrative": "Les Orionides atteignent leur pic demain soir — vingt filantes à l'heure en conditions idéales — et la nuit qui vient sera leur répétition générale : la couverture nuageuse ne dépassera pas le tiers du ciel, laissant de larges éclaircies. La lune gibbeuse, éclairée à 64 %, se lèvera en soirée et se couchera tôt dans la nuit, ménageant quelques heures d'obscurité franche vers l'aube, quand Orion sera bien haut. Saturne sera visible en début de nuit, bas dans l'est.",
+  "generated_at": "2026-12-29T02:10:57.387Z",
+  "resynthesized_at": "2026-12-29T02:10:57.387Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": "Les bruants tiennent le val",
+  "summary": "Journée sèche et douce sous un ciel dégagé — les bruants dominent le val en cette mi-octobre.",
+  "body_md": "L'air a touché le zéro cette nuit, à peine, puis la journée s'est ouverte sans nuages et sans vent, le baromètre en hausse lente. Trois jours se sont écoulés depuis la dernière précipitation, et ce calme installé a rendu le sous-bois hospitalier : 725 détections pour douze espèces, le pic de l'activité concentré entre dix heures et treize heures, quand le thermomètre grimpait vers 16 °C. L'automne peut encore offrir ce genre de journée — lumineuse, tranquille, presque généreuse.\n\nLes bruants régnaient. Le junco ardoisé dominait la liste avec plus de trois cents détections, suivi de près par le bruant à gorge blanche, deux espèces qui traversent le val en octobre comme s'il leur appartenait. Le geai bleu s'est fait entendre en milieu de matinée — c'est l'oiseau du jour — avec son cri qui tranche net dans l'air froid. Plus discret, le roitelet à couronne dorée a tenu sa place dans les hauteurs, quelques grimpereaux bruns ont longé des troncs en silence, et un vol de bernaches du Canada a dû passer sans s'attarder. Une seule détection : il ne faisait que traverser.",
+  "sky_narrative": "La nuit s'annonce dégagée aux deux tiers, la lune gibbeuse — éclairée à 64 % — se couchera peu après 23 h 30 (heure locale), laissant quelques heures de vrai noir avant l'aube. C'est surtout une nuit à surveiller du côté des Orionides : le pic de cette pluie d'étoiles, attendu demain le 21 octobre avec un taux horaire zénithal d'une vingtaine de filantes, est à moins d'un jour — les premières traces seront déjà visibles cette nuit dans la fenêtre qui suivra le coucher de lune, si le tiers de couverture nuageuse prévu laisse le radiant d'Orion dégagé. Saturne, seule planète bien placée en début de soirée, brillera bas à l'est.",
   "theme_tags": [
     "migration",
     "bruants",
     "automne",
-    "sec",
-    "geai-bleu",
-    "orionides"
+    "orionides",
+    "clair"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": 0.2,
       "temp_max_c": 16.2,
-      "pluie_mm": 0,
-      "jours_sans_pluie": 8,
-      "vent": "calme, du S",
-      "pression": "978.5 mb, hausse"
+      "ecart_normale_c": 1.2,
+      "precipitations_mm": 0,
+      "pression_tendance": "up",
+      "vent_qualifier": "calme",
+      "jours_depuis_dernieres_precipitations": 3
     },
     "bird_of_the_day": {
       "taxon_common": "Blue Jay",
       "taxon_scientific": "Cyanocitta cristata",
+      "count": 28,
       "observed_at": "2026-10-19T11:37:18-04:00",
       "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261019-153718.flac"
     },
     "sky": {
-      "lune": "Gibbeuse croissante, 64 %",
-      "evenement": "Orionides — pic 21 octobre, ZHR 20",
-      "couverture_nuageuse": "33 %"
+      "moon_phase": "Lune gibbeuse croissante",
+      "moon_illumination": 0.64,
+      "moon_set_utc": "2026-10-20T04:29:30.373Z",
+      "cloud_cover_night_pct": 0.33,
+      "meteor_shower": "Orionides — pic dans 1 j"
     }
   },
-  "fragment_quote_id": "john-muir-my-8",
-  "fragment_translation_fr": "Et notre première pure journée de montagne, chaude, calme, sans nuages — comme elle paraît immensurable, comme elle est sereinement sauvage !"
+  "fragment_quote_id": "jules-renard-histoires-naturelles-belette",
+  "fragment_translation_fr": null
 }

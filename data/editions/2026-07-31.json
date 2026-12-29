@@ -1,43 +1,42 @@
 {
   "entry_date": "2026-07-31",
-  "generated_at": "2026-08-01T06:37:42.266Z",
-  "title": "Le roitelet et le colibri",
-  "summary": "Une journée claire et calme s'achève sur le Val — deux jours sans pluie, le vent presque nul, et treize espèces au tableau.",
-  "body_md": "Le 31 juillet s'est passé dans la retenue : pas un éclair depuis trois jours, le baromètre plat, le vent du sud à peine perceptible — une rafale à 21 km/h en milieu de matinée, puis rien. La température a grimpé jusqu'à 22 degrés en après-midi avant de redescendre franchement après le coucher du soleil, et à minuit le thermomètre touchait déjà les 12. Rien d'exceptionnel. Une journée de fin juillet qui ressemble à ce qu'elle doit être.\n\nLe colibri à gorge rubis a dominé la journée — trente-sept détections, un pic en fin d'après-midi, comme si la lumière rasante de 17 h tirait quelque chose de lui. Mais l'oiseau du jour est plus discret : le roitelet à couronne dorée, quinze passages enregistrés, entendu pour la première fois à 8 h 34. C'est un oiseau des épinettes, insectivore acharné qui fouille l'écorce et les aiguilles avec une énergie disproportionnée à sa taille. En plein été il tient son territoire en silence relatif ; le réentendre ce matin, c'est une note un peu plus froide dans la saison.",
-  "sky_narrative": "La lune gibbeuse décroissante — illuminée à 94 % — se couchera vers 8 h 31 heure locale, bien après l'aube, ce qui signifie qu'elle baignera une bonne partie de la nuit d'une lumière assez forte pour effacer les étoiles faibles. Vénus sera visible en début de nuit à l'ouest, seul point vraiment brillant dans un ciel couvert à moitié : avec 45 % de couverture nuageuse, l'observation du ciel profond sera compromise, mais la lune et Vénus traverseront les éclaircies sans mal.",
+  "generated_at": "2026-12-29T02:09:44.282Z",
+  "resynthesized_at": "2026-12-29T02:09:44.282Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": null,
+  "summary": "Journée sèche et calme au Val, avec un ciel qui s'est ouvert largement après une matinée fraîche — le roitelet à couronne dorée a tenu le haut de l'affiche.",
+  "body_md": "L'air est resté posé sur la vallée toute la journée, le vent à peine perceptible, soufflant du sud par intermittences sans dépasser une brise légère. Le thermomètre a grimpé jusqu'à 22,2 °C en fin d'après-midi, soit un degré au-dessus des normales, puis redescendu vite une fois le soleil bas. Pas une goutte de tombée. La pression se tient plate depuis des heures, sans signal d'un changement imminent. C'est l'été dans son registre discret : chaud sans excès, sec pour la journée, lumineux — le pic de lumière en début d'après-midi a flirté avec les 130 000 lux.\n\nC'est le roitelet à couronne dorée, Regulus satrapa, qui a le plus retenu l'attention, entendu dès le milieu de la matinée — ce minuscule oiseau de sous-bois que l'on associe plutôt aux froids de novembre, et qui pourtant niche dans les épinettes du Val. Sa voix très fine, montante et répétée, tranche sur tout le reste. Le colibri à gorge rubis, Archilochus colubris, a dominé le compte des détections en après-midi, butinant en plein soleil comme à son habitude. La buse à large queue, Buteo platypterus, a survolé le secteur en milieu de journée — signe que l'été avance, et que les jeunes oiseaux de l'année commencent à se disperser dans la vallée.",
+  "sky_narrative": "La nuit qui s'ouvre sera à moitié voilée — environ 45 % de couverture nuageuse — et la lune gibbeuse décroissante, éclairée à 94 %, ne se lèvera qu'après 1 h 30 du matin, ce qui laissera quelques heures d'obscurité relative en début de nuit. Vénus sera visible en soirée, basse sur l'horizon ouest, à une altitude d'environ 10 degrés ; Jupiter brillera également, mais restera lui aussi assez bas pour des conditions d'observation limitées.",
   "theme_tags": [
     "oiseaux",
+    "été",
     "calme",
-    "ete",
-    "roitelet",
-    "colibri"
+    "lumière",
+    "sec"
   ],
   "highlights": {
     "weather": {
       "temp_max_c": 22.2,
       "temp_min_c": 12.1,
       "ecart_normale_c": 1.4,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 2,
-      "vent": "calme, du S, rafale max 21 km/h",
-      "pression": "stable (flat)"
+      "precipitations_mm": 0,
+      "vent": "calme, du S",
+      "pression_tendance": "stable"
     },
     "bird_of_the_day": {
       "taxon_common": "Golden-crowned Kinglet",
       "taxon_scientific": "Regulus satrapa",
       "count": 15,
-      "first_observed": "2026-07-31T08:34:11-04:00",
-      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20260731-123407.flac"
+      "observed_at": "2026-07-31T08:34:11-04:00"
     },
     "sky": {
       "moon_phase": "Lune gibbeuse décroissante",
       "moon_illumination_pct": 94,
-      "moon_set_local": "08:31",
+      "moon_rise_local": "01:30",
       "venus_notable": true,
-      "jupiter_notable": true,
       "cloud_cover_night_pct": 45
     }
   },
   "fragment_quote_id": "henry-david-thoreau-walden-1",
-  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne faire face qu'aux faits essentiels de la vie, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — et ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
+  "fragment_translation_fr": "Je suis allé dans les bois parce que je voulais vivre avec intention, ne faire face qu'aux faits essentiels de l'existence, et voir si je ne pouvais pas apprendre ce qu'elle avait à m'enseigner — pour ne pas découvrir, à l'heure de mourir, que je n'avais pas vécu."
 }

@@ -1,28 +1,28 @@
 {
   "entry_date": "2026-10-25",
-  "generated_at": "2026-10-26T10:00:23.680Z",
+  "generated_at": "2026-12-29T02:12:54.471Z",
+  "resynthesized_at": "2026-12-29T02:12:54.471Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Quatorze jours sans pluie, une fraîcheur de gel au lever et dix-sept degrés l'après-midi — l'automne tient encore ses deux extrêmes dans la même journée.",
-  "body_md": "Le thermomètre est tombé sous zéro cette nuit, brièvement, puis la matinée a basculé vers la douceur avec une franchise presque estivale. Dix-sept degrés en milieu d'après-midi, un vent du SE à peine perceptible, le sol sec depuis deux semaines — c'est l'arrière-saison dans ce qu'elle a de plus trompeur : tout sent la fin, rien n'a encore cédé. La pression glissait doucement vers le bas en fin de journée, signe que ce calme ne durera pas.\n\nLes geais bleus ont dominé la journée comme s'ils en avaient reçu mandat — quatre-vingt-quatorze détections, criant d'un bout à l'autre des heures de lumière. Au milieu de ce vacarme, les bruants à gorge blanche se sont signalés plus discrètement, avec leur phrase sifflée à deux tons, douce et légèrement plaintive. C'est leur passage : ils descendent vers le sud en longeant les lisières, s'arrêtant le temps d'une journée dans les sous-bois dégagés par la chute des feuilles. Un roitelet à couronne dorée et un merle d'Amérique ont été entendus une fois chacun, témoins isolés d'une migration qui s'étire.",
-  "sky_narrative": "La pleine lune — à moins d'un degré de la plénitude exacte — se lèvera en soirée et traversera la nuit presque entière, noyant les étoiles faibles sous sa lumière. Avec 74 % de couverture nuageuse prévue, le ciel sera largement voilé ; Saturne, seule planète encore au-dessus de l'horizon en début de nuit, se distinguera difficilement à travers les nuages.",
+  "summary": "Journée sèche et douce pour la saison, le vent presque absent — les geais et les bruants tiennent encore le Val.",
+  "body_md": "Neuf jours sans précipitations, et l'air portait ce matin une légèreté presque printanière. Le thermomètre a grimpé jusqu'à 17,5 °C dans l'après-midi, avec un vent du SE si calme — 2 km/h en moyenne, rafale maximale de 16 km/h seulement en fin de soirée — qu'on aurait pu croire la saison suspendue. La pression baisse doucement depuis quelques heures, 973,8 mb en fin de journée, comme si le temps se préparait à changer d'idée. La litière était sèche, le sous-bois tranquille.\n\nLes geais bleus ont dominé la journée — 94 détections, loin devant tout le monde — avec leur vacarme habituel, se relayant d'un arbre à l'autre comme s'ils avaient une affaire urgente à régler. Les juncos aux yeux noirs n'étaient pas loin derrière, 55 détections, fidèles à leurs quartiers d'hiver. Mais c'est le bruant à gorge blanche qui mérite l'attention ce jour-ci : sa voix fine et nasale, entendue en matinée, rappelle qu'il est en transit, quelque part entre sa forêt de nidification et les basses terres où il passera la saison froide. Un bec-croisé à ailes blanches a aussi signé son passage, bref et indifférent.",
+  "sky_narrative": "La pleine lune se lèvera peu après 17 h 23 (heure locale) et ne se couchera qu'en milieu de matinée demain — elle sera au zénith une bonne partie de la nuit, à 99,8 % illuminée, et son éclat effacera presque tout ce que le ciel pourrait offrir par ailleurs. Saturne sera visible en début de soirée, bas à l'est, mais les nuages couvriront près des trois quarts du ciel : entre la lune et la couverture nuageuse, la nuit s'annonce blanche et close.",
   "theme_tags": [
     "migration",
-    "bruant",
-    "automne",
     "secheresse",
-    "gel",
-    "geai-bleu",
-    "pleine-lune"
+    "douceur",
+    "oiseaux",
+    "automne"
   ],
   "highlights": {
     "weather": {
-      "temp_min_c": -2.2,
       "temp_max_c": 17.5,
-      "rain_mm": 0,
-      "jours_sans_pluie": 14,
+      "temp_min_c": -2.2,
+      "precip_mm": 0,
+      "jours_sans_precipitations": 9,
+      "vent": "calme, du SE",
       "pression_mb": 973.8,
-      "pression_tendance": "down",
-      "vent": "calme, SE"
+      "tendance": "baisse"
     },
     "bird_of_the_day": {
       "taxon_common": "White-throated Sparrow",
@@ -31,10 +31,10 @@
       "confidence": 0.808
     },
     "sky": {
-      "moon_phase": "Pleine lune",
-      "moon_illumination_pct": 99.8,
-      "cloud_cover_night_pct": 74,
-      "planete_visible": "Saturne (alt. 12°)"
+      "phase": "Pleine lune",
+      "illumination_pct": 99.8,
+      "cloud_cover_pct": 74,
+      "planete_visible": "Saturne"
     }
   },
   "fragment_quote_id": "marie-victorin-croquis-laurentiens-feuilles-mortes",

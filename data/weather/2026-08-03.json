@@ -116,5 +116,32 @@
     "qualifier": "légère brise"
   },
   "rain_week_total_mm": 45.42328199999999,
-  "rain_days_since": 0
+  "rain_days_since": 0,
+  "station_silent_hours": 0,
+  "precip_day_mm": 19.550613,
+  "precip_source": "station",
+  "precip_note": null,
+  "records": {
+    "precip": {
+      "rank": 2,
+      "of_years": 24,
+      "previous_best": 28.9,
+      "previous_year": 2023,
+      "value": 27.9
+    },
+    "temp_max": {
+      "rank": 20,
+      "of_years": 25,
+      "previous_best": 25.9,
+      "previous_year": 2012,
+      "value": 19.5
+    },
+    "source": "eccc:CHARLEVOIX (MRC)",
+    "span": [
+      1998,
+      2026
+    ]
+  },
+  "precip_week_total_mm": 45.72328199999999,
+  "precip_days_since": 0
 }

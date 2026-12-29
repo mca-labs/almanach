@@ -1,45 +1,45 @@
 {
   "entry_date": "2026-10-04",
-  "generated_at": "2026-10-05T11:22:24.443Z",
+  "generated_at": "2026-12-29T02:10:07.068Z",
+  "resynthesized_at": "2026-12-29T02:10:07.068Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
   "title": null,
-  "summary": "Journée froide et calme sous un ciel d'octobre — les bruants de l'arrière-saison ont pris la relève.",
-  "body_md": "Le thermomètre est descendu sous zéro cette nuit, et le matin a mis du temps à se réchauffer : moins d'un degré à l'aube, à peine treize à l'heure la plus chaude. C'est trois degrés et demi sous la normale, le genre de journée qui rappelle que l'automne n'attend pas. Le vent soufflait du sud, presque nul, et la pression baissait lentement — rien qui ne presse encore, mais un signal. Six jours sans pluie digne de ce nom, une trace à peine ce matin.\n\nLes oiseaux, eux, avaient compris avant le reste. Dès la première heure de lumière, le sous-bois bruissait de bruants : le bruant chanteur dominait, le bruant à gorge blanche suivait de près, et parmi eux s'était glissé le bruant hudsonien — première détection de la saison. Spizelloides arborea vient du nord, il pousse devant lui l'hiver comme une vague. Il ne fait que passer, peut-être, mais sa présence change quelque chose dans l'air du Val. Le geai bleu criaillait, la mésange à tête noire répondait, et le pic mineur cognait quelque part dans les branches. Quatorze espèces en tout — une journée ordinaire qui ne l'était pas tout à fait.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La lune, en dernier croissant illuminé à près du tiers, se couchera en début de soirée — vers 16 h 09, heure locale — laissant la nuit livrée à elle-même. Mais près de six dixièmes du ciel seront couverts de nuages, et Saturne, seule planète encore à quelques degrés au-dessus de l'horizon à la tombée du jour, disparaîtra tôt elle aussi dans les couches basses ; la nuit sera surtout grise, et les étoiles n'y seront qu'intermittentes.",
+  "summary": "Journée froide et calme sous un ciel d'octobre — les bruants de passage tiennent le devant de la scène.",
+  "body_md": "La nuit a frôlé le zéro : −0,5 °C au plus bas, et l'air s'est réchauffé lentement, ne dépassant guère les 12 °C en milieu d'après-midi, soit près de quatre degrés sous la normale de saison. Le vent venait du sud, à peine perceptible — une pression à 968 mb et en baisse depuis quelques heures, signe que ça se creuse ailleurs. Il est tombé un souffle de précipitations, 0,2 mm à peine, presque rien. Pourtant, dans ce froid stable et sans agitation, les bruants étaient là.\n\nLe bruant hudsonien s'est signalé ce matin, pour la première fois cette saison — c'est l'oiseau du jour. Il niche dans la toundra arbustive, loin au nord, et chaque automne il descend vers le sud en petits groupes discrets, longeant les lisières, fouillant les tiges sèches à la recherche de graines. Sa présence ici, le 4 octobre, marque un tournant : c'est un migrateur de la saison froide, non de l'été. Il n'était pas seul : bruant chanteur, bruant à gorge blanche, bruant à couronne blanche, bruant des prés — cinq espèces de bruants en un jour, chacune à sa façon de tenir le terrain. Les mésanges à tête noire et les geais bleus ont assuré le fond sonore, constants, sans se laisser distraire par le passage.",
+  "sky_narrative": "La lune, dernier croissant à 32 % d'illumination, se couchera peu après 16 h (heure locale), ce qui laissera la seconde moitié de la nuit dans une obscurité franche — à condition que les nuages consentent à s'ouvrir. La couverture prévue approche 60 %, ce qui rend le ciel incertain : Saturne, basse sur l'horizon est en début de nuit, sera la planète la plus accessible si une éclaircie se présente.",
   "theme_tags": [
     "migration",
     "bruants",
     "froid",
-    "automne",
-    "oiseaux"
+    "octobre",
+    "pression-baisse"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -0.5,
       "temp_max_c": 12.8,
       "ecart_normale_c": -3.7,
-      "pression_tendance": "down",
-      "pluie_jour_mm": 0.2,
-      "jours_depuis_derniere_pluie": 6,
-      "vent": "calme, du S"
+      "precipitations_mm": 0.2,
+      "vent": "calme, du S",
+      "pression_mb": 968,
+      "pression_tendance": "baisse"
     },
     "bird_of_the_day": {
       "taxon_common": "American Tree Sparrow",
       "taxon_scientific": "Spizelloides arborea",
       "count": 14,
-      "confidence": 0.8455727100372314,
       "observed_at": "2026-10-04T06:55:08-04:00",
       "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261004-105504.flac"
     },
     "sky": {
       "moon_phase": "Dernier croissant",
-      "moon_illumination": 0.32,
-      "moon_set_local": "16:09",
+      "moon_illumination_pct": 32,
       "cloud_cover_night_pct": 59,
       "planetes_notables": [
-        "Saturne (faiblement en début de nuit)"
+        "Saturne"
       ]
     }
   },
-  "fragment_quote_id": "marie-victorin-croquis-laurentiens-corneilles",
-  "fragment_translation_fr": null
+  "fragment_quote_id": "henry-david-thoreau-walking-5",
+  "fragment_translation_fr": "…c'est dans la Nature sauvage que réside la préservation du monde."
 }

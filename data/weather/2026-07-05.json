@@ -115,5 +115,32 @@
     "direction_label": "de l’E",
     "qualifier": "calme"
   },
-  "rain_week_total_mm": 1.879299
+  "rain_week_total_mm": 1.879299,
+  "station_silent_hours": 0,
+  "precip_day_mm": 0,
+  "precip_source": "station",
+  "precip_note": null,
+  "records": {
+    "precip": {
+      "rank": 12,
+      "of_years": 25,
+      "previous_best": 25.2,
+      "previous_year": 2009,
+      "value": 0.7
+    },
+    "temp_max": {
+      "rank": 16,
+      "of_years": 27,
+      "previous_best": 29,
+      "previous_year": 2018,
+      "value": 19.7
+    },
+    "source": "eccc:CHARLEVOIX (MRC)",
+    "span": [
+      1998,
+      2026
+    ]
+  },
+  "precip_week_total_mm": null,
+  "precip_days_since": 2
 }

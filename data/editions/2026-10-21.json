@@ -1,43 +1,44 @@
 {
   "entry_date": "2026-10-21",
-  "generated_at": "2026-10-22T09:20:25.142Z",
-  "title": "Les bruants de l'ère froide",
-  "summary": "Gel au sol, ciel dégagé et vent presque inexistant — les bruants d'automne tiennent la forêt à bout de chant.",
-  "body_md": "La nuit avait laissé −3,2 °C dans l'herbe, et le jour n'a jamais vraiment repris le dessus — 9,6 °C au mieux en milieu d'après-midi, sept degrés sous la normale. Dix jours sans pluie. La pression baisse lentement, le vent était si calme qu'une rafale à onze kilomètres-heure, vers midi, a semblé presque un événement. La lumière d'octobre, elle, travaillait : 62 000 lux au zénith, propre et froide, comme si le ciel avait décidé de compenser le manque de chaleur par une clarté d'une netteté inhabituellement franche.\n\nAvant neuf heures, une voix a tranché — fine, descendante, à peine métallique : un bruant hudsonien, le premier de l'automne. Spizelloides arborea revient du Nord chaque octobre pour passer l'hiver plus au sud, et le Val n'est qu'une halte sur ce trajet ; mais ce matin, le chant est resté. Le bruant à gorge blanche dominait en nombre — cent quatre-vingt-dix détections — et le geai bleu, bruyant et insistant, n'était pas loin derrière. Douze espèces en tout, fidèles à une journée de gel sec : la mésange à tête noire, le pic mineur, le grimpeur brun qui spirale dans l'écorce sans jamais s'arrêter. Le grand corbeau, une seule fois, a coupé le fond sonore.\n\n— l'observateur du Val des Loups",
-  "sky_narrative": "La nuit qui s'ouvre sera presque sans nuages — moins de 2 % de couverture — et c'est précisément la nuit où les Orionides atteignaient leur pic hier : l'essentiel des filantes est passé, mais les dernières traînent encore quelques jours, à raison d'une vingtaine par heure au zénith. La lune gibbeuse, éclairée à 82 %, se lèvera vers 16 h en heure locale et ne se couchera qu'à l'aube, dominant le ciel d'est en ouest ; elle absorbera une bonne partie des météores les moins lumineux. Saturne sera visible en début de nuit, à faible altitude vers l'est.",
+  "generated_at": "2026-12-29T02:11:44.080Z",
+  "resynthesized_at": "2026-12-29T02:11:44.080Z",
+  "resynthesis_reason": "Relevés de précipitations corrigés : la station était muette, ses zéros ont été lus comme une sécheresse.",
+  "title": null,
+  "summary": "Gel léger au lever, dégel en milieu de journée et calme presque total — les bruants en migration tiennent la vedette sous un ciel clair.",
+  "body_md": "La nuit a laissé −3,2 °C dans le fond de la vallée, assez pour durcir les flaques et givre les herbes hautes. Le redoux est venu lentement, heure par heure, jusqu'à frôler les 10 °C en après-midi — soit près de 7,5 degrés sous la normale pour ce jour-ci. Pas un souffle de vent, ou presque : la rafale maximale n'a pas dépassé 11 km/h, à mi-matinée. La pression glissait doucement vers le bas, discrète, sans rien promettre. La saison avance à son rythme, indifférente.\n\nCe sont les bruants qui ont mené la journée. Le bruant à gorge blanche dominait largement — 190 détections —, suivi de près par le geai bleu et le bruant hudsonien, qui achève sa descente des forêts boréales avec cette fidélité calme qu'on lui connaît. Le bruant à gorge blanche a été désigné oiseau du jour dès la matinée, peu avant neuf heures. Les mésanges à tête noire tenaient leur place habituelle dans les branches basses ; un grimpar brun longeait une écorce en spirale serrée. Deux corneilles de nuit — un junco ardoisé et un grand corbeau — ont complété le recensement, à peine signalés. Douze espèces pour une journée de mi-automne : une liste dense, honnête.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit s'annonce exceptionnellement dégagée — moins de 2 % de couverture nuageuse — et les Orionides seront au rendez-vous : le pic de cette pluie d'étoiles annuelle tombait hier, ce 21 octobre, et les filantes resteront nombreuses cette nuit encore, avec un taux attendu d'une vingtaine à l'heure. La lune gibbeuse croissante, éclairée à 82 %, se couchera vers 2 h 50 (heure locale), offrant quelques heures de noir véritable avant l'aube pour qui voudra guetter le radiant dans Orion. Saturne sera visible en début de nuit, bas sur l'horizon est.",
   "theme_tags": [
     "migration",
-    "gel",
     "bruants",
-    "froid-intense",
-    "calme"
+    "gel",
+    "calme",
+    "orionides",
+    "automne"
   ],
   "highlights": {
     "weather": {
       "temp_min_c": -3.2,
       "temp_max_c": 9.6,
       "ecart_normale_c": -7.5,
-      "pluie_jour_mm": 0,
-      "jours_depuis_derniere_pluie": 10,
+      "precipitations_mm": 0,
       "vent": "calme plat",
-      "pression_tendance": "down"
+      "pression_tendance": "en baisse"
     },
     "bird_of_the_day": {
       "taxon_common": "American Tree Sparrow",
       "taxon_scientific": "Spizelloides arborea",
       "count": 59,
-      "confidence": 0.9977
+      "observed_at": "2026-10-21T08:59:47-04:00",
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261021-125946.flac"
     },
     "sky": {
-      "phase_lune": "Gibbeuse croissante",
-      "illumination_pct": 82,
-      "couverture_nuageuse_pct": 1.8,
-      "meteor_shower": "Orionides — pic passé hier (−1 j), ZHR 20",
-      "planetes_visibles": [
-        "Saturne"
-      ]
+      "moon_phase": "Lune gibbeuse croissante",
+      "moon_illumination_pct": 82,
+      "moon_set_local": "02:51",
+      "meteor_shower": "Orionides (pic le 21 oct., ZHR ~20)",
+      "cloud_cover_pct": 1.8
     }
   },
   "fragment_quote_id": "aldo-leopold-a-13",
-  "fragment_translation_fr": "Il y a ceux qui peuvent vivre sans les choses sauvages, et ceux qui ne le peuvent pas."
+  "fragment_translation_fr": "Il est des gens qui peuvent vivre sans les choses sauvages, et d'autres qui ne le peuvent pas."
 }
