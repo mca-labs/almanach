@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-29",
+  "total_detections": 14,
+  "unique_species": 3,
+  "top_species": [
+    {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 10,
+      "max_confidence": 0.8335843682289124,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261229-153518.flac"
+    },
+    {
+      "taxon_common": "Evening Grosbeak",
+      "taxon_scientific": "Coccothraustes vespertinus",
+      "count": 3,
+      "max_confidence": 0.8389055132865906,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261229-150638.flac"
+    },
+    {
+      "taxon_common": "American Crow",
+      "taxon_scientific": "Corvus brachyrhynchos",
+      "count": 1,
+      "max_confidence": 0.5654134750366211,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261229-213749.flac"
+    }
+  ],
+  "other_species": [],
+  "bird_of_the_day": {
+    "taxon_common": "Evening Grosbeak",
+    "taxon_scientific": "Coccothraustes vespertinus",
+    "confidence": 0.8389055132865906,
+    "observed_at": "2026-12-29T10:06:39-05:00",
+    "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261229-150638.flac"
+  },
+  "hourly_detections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    12,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
