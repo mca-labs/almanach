@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-30",
+  "total_detections": 25,
+  "unique_species": 1,
+  "top_species": [
+    {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "count": 25,
+      "max_confidence": 0.9753609895706177,
+      "example_media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261230-151307.flac"
+    }
+  ],
+  "other_species": [],
+  "bird_of_the_day": {
+    "taxon_common": "Black-capped Chickadee",
+    "taxon_scientific": "Poecile atricapillus",
+    "confidence": 0.9753609895706177,
+    "observed_at": "2026-12-30T10:13:10-05:00",
+    "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261230-151307.flac"
+  },
+  "hourly_detections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    0,
+    12,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

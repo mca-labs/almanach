@@ -1,0 +1,48 @@
+{
+  "entry_date": "2026-12-30",
+  "generated_at": "2026-12-31T12:07:54.205Z",
+  "title": null,
+  "summary": "Froid tenace et vent presque nul sur le Val — une mésange seule tient compagnie à la journée.",
+  "body_md": "La station du Val s'est tue dix-huit heures d'affilée, sa batterie à plat dès avant l'aube ; c'est une station météo de repli à quatorze kilomètres qui a mesuré 1,2 mm de précipitations ce jour-là. Le froid s'est installé sans discussion : entre −7,3 et −5,3 degrés, le thermomètre n'a guère bougé de toute la matinée. Vent du nord-est, quasi absent — des rafales à peine dix kilomètres-heure vers dix heures, puis plus rien. Onze centimètres de neige au sol, relevés à la même station de repli. La pression baisse doucement, sans précipiter les choses.\n\nUne seule espèce entendue aujourd'hui : Poecile atricapillus, la mésange à tête noire, vingt-cinq détections groupées en deux blocs autour de huit heures et de dix heures. C'est son habitude en hiver profond — elle parcourt le sous-bois par petites cohortes, grignote ce qu'elle a caché à l'automne, et son double sifflement porte loin dans l'air immobile. Le reste de la forêt s'est tu. Ces journées-là ont leur propre densité : moins d'espèces, moins de bruit, et pourtant on entend mieux chaque chose.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit qui s'ouvre sera dégagée aux trois quarts — couverture nuageuse autour de 18 % seulement — et la lune, au dernier quartier avec moins de la moitié de son disque éclairé, se couchera peu après seize heures locales, laissant plusieurs heures d'obscurité franche. Dans ce ciel d'hiver, Saturne sera bien placé vers le sud, et les Quadrantides approchent de leur pic prévu pour le 4 janvier : avec quatre jours d'avance et un ciel aussi ouvert, quelques filantes seront peut-être visibles en soirée. À surveiller également au nord après le crépuscule astronomique : une activité aurorale est annoncée, le Kp pouvant atteindre 5 vers trois heures du matin.",
+  "theme_tags": [
+    "hiver",
+    "froid",
+    "oiseaux",
+    "mésange",
+    "neige",
+    "nuit-claire",
+    "aurore",
+    "météorites"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -7.3,
+      "temp_max_c": -5.3,
+      "ecart_normale_c": -4.6,
+      "precipitations_jour_mm": 1.2,
+      "precipitations_source": "eccc:CHARLEVOIX (MRC)",
+      "station_du_val_muette_h": 18,
+      "neige_au_sol_cm": 11,
+      "pression_tendance": "down",
+      "vent": "calme, du NE",
+      "precipitations_7j_total_mm": 171.7
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Black-capped Chickadee",
+      "taxon_scientific": "Poecile atricapillus",
+      "detections": 25,
+      "unique_species": 1
+    },
+    "sky": {
+      "lune": "Dernier quartier, coucher vers 11h16 HNE",
+      "couverture_nuageuse_nuit_pct": 17.6,
+      "evenements_notables": [
+        "Quadrantides — pic dans 4 j (4 janv.)",
+        "Aurores possibles (Kp 5)"
+      ]
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walden-2",
+  "fragment_translation_fr": "La masse des hommes mène une vie de désespoir tranquille."
+}

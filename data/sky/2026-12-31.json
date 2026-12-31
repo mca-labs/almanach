@@ -1,0 +1,161 @@
+{
+  "for_date": "2026-12-31",
+  "events": [
+    {
+      "category": "twilight",
+      "title": "Lever et coucher du soleil",
+      "detail": {
+        "sunrise": "2026-12-31T12:30:00.110Z",
+        "sunset": "2026-12-31T21:01:13.294Z",
+        "sun_set_azimuth": 235.7,
+        "sky_map_ref": "2026-12-31T21:37:00.767Z",
+        "twilight": {
+          "civil_start": "2026-12-31T11:54:12.814Z",
+          "nautical_start": "2026-12-31T11:15:12.691Z",
+          "astronomical_start": "2026-12-31T10:37:54.266Z",
+          "astronomical_end": "2026-12-31T22:53:19.889Z",
+          "nautical_end": "2026-12-31T22:16:01.159Z",
+          "civil_end": "2026-12-31T21:37:00.767Z"
+        }
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "moon",
+      "title": "Dernier quartier",
+      "detail": {
+        "phase_deg": 274.9813508372582,
+        "illumination_fraction": 0.4580043417003375,
+        "magnitude": -9.951872780564766,
+        "rise": "2026-12-31T05:35:24.602Z",
+        "set": "2026-12-31T16:16:09.458Z"
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Mercure",
+      "detail": {
+        "magnitude": -1.298471284876516,
+        "phase_angle": 4.021894531003199,
+        "helio_dist": 0.4601271211867559,
+        "geo_dist": 1.4418141677358987,
+        "az": 241.3,
+        "alt": -6.9
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Vénus",
+      "detail": {
+        "magnitude": -4.601930969239978,
+        "phase_angle": 91.94226335644154,
+        "helio_dist": 0.7185127311366847,
+        "geo_dist": 0.647443614123671,
+        "az": 283.6,
+        "alt": -32.4
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Mars",
+      "detail": {
+        "magnitude": -0.11809917387781144,
+        "phase_angle": 31.260417715609417,
+        "helio_dist": 1.646204163481671,
+        "geo_dist": 0.9201595392473146,
+        "az": 13,
+        "alt": -30.4
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Jupiter",
+      "detail": {
+        "magnitude": -2.4040247707930433,
+        "phase_angle": 7.743182599379022,
+        "helio_dist": 5.335619677264072,
+        "geo_dist": 4.616012728713481,
+        "az": 26.9,
+        "alt": -24.6
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Saturne",
+      "detail": {
+        "magnitude": 0.7184489615755094,
+        "phase_angle": 5.998982983263262,
+        "helio_dist": 9.406953927658588,
+        "geo_dist": 9.376310674715656,
+        "az": 160.1,
+        "alt": 41.9
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "meteor_shower",
+      "title": "Quadrantides — pic dans 4 j",
+      "detail": {
+        "peak_date": "2027-01-04",
+        "days_to_peak": 4,
+        "zhr": 120
+      },
+      "notable": true,
+      "propice_a": "guetter les filantes après le crépuscule astronomique",
+      "source": "imo"
+    },
+    {
+      "category": "aurora",
+      "title": "Aurores possibles (Kp 5)",
+      "detail": {
+        "kp_max": 5,
+        "threshold": 5,
+        "hours_utc": [
+          {
+            "time": "2027-01-01T00:00:00",
+            "kp": 4.33
+          },
+          {
+            "time": "2027-01-01T03:00:00",
+            "kp": 5
+          },
+          {
+            "time": "2027-01-01T06:00:00",
+            "kp": 4.33
+          },
+          {
+            "time": "2027-01-01T09:00:00",
+            "kp": 3.67
+          },
+          {
+            "time": "2027-01-01T12:00:00",
+            "kp": 2.33
+          }
+        ]
+      },
+      "notable": true,
+      "propice_a": "guetter les aurores au nord après le crépuscule astronomique",
+      "source": "noaa-swpc"
+    }
+  ],
+  "cloud_cover_night_pct": 17.555555555555557
+}
