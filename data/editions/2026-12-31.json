@@ -1,0 +1,48 @@
+{
+  "entry_date": "2026-12-31",
+  "generated_at": "2027-01-01T12:33:21.749Z",
+  "title": null,
+  "summary": "Froid vif et vent quasi nul sur le Val — une journée sèche clôt l'année sous un ciel d'hiver sans nuance.",
+  "body_md": "La station du Val s'est tue huit heures cette nuit, sa batterie à bout avant le lever du soleil — c'est une station météo de repli située à quatorze kilomètres qui a fourni les chiffres. Rien n'est tombé. Les 13 cm de neige au sol tenaient depuis la veille, et le froid a serré tout le jour : −16,8 °C à l'aube, −3,1 °C au plus chaud de l'après-midi. Le vent du NE soufflait à peine — 1,3 km/h en moyenne —, ce qui rendait l'air tranchant mais calme, sans bourrasque. La pression est restée plate, indifférente à la date.\n\nQuatre espèces seulement ont animé la journée, et la mésange à tête noire — Poecile atricapillus — en formait l'essentiel à elle seule, avec 273 détections sur 300. Le geai bleu s'est manifesté tôt, avant huit heures, sa voix rauque posée dans le silence de la forêt froide. Le gros-bec errant a passé en groupe au milieu de la journée, reconnaissable à son cri bref et métallique. Et en soirée, une seule détection du grand pic — Dryocopus pileatus — est venue refermer le registre sonore de l'année, discrète comme une signature à la dernière page.",
+  "sky_narrative": "Cette nuit, le croissant de lune — éclairé à 36 % — se couchera avant 23 h 30 heure locale, laissant plusieurs heures de véritable obscurité. La couverture nuageuse oscillera autour de 49 %, ce qui ouvrira des fenêtres mais ne garantira rien. C'est aussi la nuit du 1er janvier qui coïncide avec le lever du soleil le plus tardif de l'année — 7 h 30 du matin — : l'aube repoussée à son extrême, le noir qui s'étire. Les Quadrantides approchent, leur pic prévu dans trois jours avec un zhr de 120 ; cette nuit on peut en voir des avant-coureurs si les nuages s'écartent.",
+  "theme_tags": [
+    "hiver",
+    "froid",
+    "oiseaux-residents",
+    "fin-d-annee",
+    "neige",
+    "calme"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -16.8,
+      "temp_max_c": -3.1,
+      "ecart_normale_c": -9.8,
+      "precipitations_jour_mm": 0,
+      "neige_au_sol_cm": 13,
+      "vent_qualificatif": "calme",
+      "vent_direction": "NE",
+      "pression_tendance": "flat",
+      "source_note": "Station du Val muette 8 h ; précipitations relevées à une station météo de repli à 14 km."
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Blue Jay",
+      "taxon_scientific": "Cyanocitta cristata",
+      "count": 18,
+      "observed_at": "2026-12-31T07:56:26-05:00",
+      "media_url": "https://media.birdweather.com/soundscapes/6670/6670-20261231-125623.flac"
+    },
+    "sky": {
+      "for_date": "2027-01-01",
+      "moon_phase": "Dernier croissant",
+      "moon_illumination_pct": 36,
+      "cloud_cover_night_pct": 49,
+      "events_notable": [
+        "Lever du soleil le plus tardif de l'année (7 h 30)",
+        "Quadrantides — pic dans 3 j (zhr 120)"
+      ]
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walking-5",
+  "fragment_translation_fr": "…c'est dans la Nature sauvage que réside la préservation du monde."
+}
