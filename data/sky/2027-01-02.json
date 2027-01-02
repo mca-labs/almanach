@@ -1,0 +1,161 @@
+{
+  "for_date": "2027-01-02",
+  "events": [
+    {
+      "category": "twilight",
+      "title": "Lever et coucher du soleil",
+      "detail": {
+        "sunrise": "2027-01-02T12:30:00.300Z",
+        "sunset": "2027-01-02T21:03:07.992Z",
+        "sun_set_azimuth": 236,
+        "sky_map_ref": "2027-01-02T21:38:49.439Z",
+        "twilight": {
+          "civil_start": "2027-01-02T11:54:19.072Z",
+          "nautical_start": "2027-01-02T11:15:23.723Z",
+          "astronomical_start": "2027-01-02T10:38:08.491Z",
+          "astronomical_end": "2027-01-02T22:55:00.732Z",
+          "nautical_end": "2027-01-02T22:17:45.117Z",
+          "civil_end": "2027-01-02T21:38:49.439Z"
+        }
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "moon",
+      "title": "Dernier croissant",
+      "detail": {
+        "phase_deg": 298.1518342253578,
+        "illumination_fraction": 0.26606825456381455,
+        "magnitude": -8.85138425214818,
+        "rise": "2027-01-02T07:58:19.962Z",
+        "set": "2027-01-02T16:58:52.003Z"
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Mercure",
+      "detail": {
+        "magnitude": -1.32988371411066,
+        "phase_angle": 3.9265307549071817,
+        "helio_dist": 0.4557845483853796,
+        "geo_dist": 1.4375521549208292,
+        "az": 240.6,
+        "alt": -6.2
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Vénus",
+      "detail": {
+        "magnitude": -4.581333569183467,
+        "phase_angle": 90.69307212796146,
+        "helio_dist": 0.7185617097418796,
+        "geo_dist": 0.6626413953166466,
+        "az": 283.6,
+        "alt": -33
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Mars",
+      "detail": {
+        "magnitude": -0.16483043383306484,
+        "phase_angle": 30.59404112878957,
+        "helio_dist": 1.6474139440887625,
+        "geo_dist": 0.9043368835615031,
+        "az": 15.4,
+        "alt": -30
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Jupiter",
+      "detail": {
+        "magnitude": -2.415821921542692,
+        "phase_angle": 7.462617667286625,
+        "helio_dist": 5.336221341168719,
+        "geo_dist": 4.593451789852366,
+        "az": 29.5,
+        "alt": -23.7
+      },
+      "notable": true,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "planet",
+      "title": "Saturne",
+      "detail": {
+        "magnitude": 0.723949259623911,
+        "phase_angle": 5.991369185194617,
+        "helio_dist": 9.40635003819992,
+        "geo_dist": 9.40945702805955,
+        "az": 163.2,
+        "alt": 42.5
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "astronomy-engine"
+    },
+    {
+      "category": "meteor_shower",
+      "title": "Quadrantides — pic dans 2 j",
+      "detail": {
+        "peak_date": "2027-01-04",
+        "days_to_peak": 2,
+        "zhr": 120
+      },
+      "notable": true,
+      "propice_a": "guetter les filantes après le crépuscule astronomique",
+      "source": "imo"
+    },
+    {
+      "category": "aurora",
+      "title": "Kp prévu 3",
+      "detail": {
+        "kp_max": 3,
+        "threshold": 5,
+        "hours_utc": [
+          {
+            "time": "2027-01-03T00:00:00",
+            "kp": 3
+          },
+          {
+            "time": "2027-01-03T03:00:00",
+            "kp": 2.67
+          },
+          {
+            "time": "2027-01-03T06:00:00",
+            "kp": 2.67
+          },
+          {
+            "time": "2027-01-03T09:00:00",
+            "kp": 2
+          },
+          {
+            "time": "2027-01-03T12:00:00",
+            "kp": 2
+          }
+        ]
+      },
+      "notable": false,
+      "propice_a": null,
+      "source": "noaa-swpc"
+    }
+  ],
+  "cloud_cover_night_pct": 12
+}

@@ -1,0 +1,45 @@
+{
+  "entry_date": "2027-01-01",
+  "generated_at": "2027-01-02T11:16:49.229Z",
+  "title": null,
+  "summary": "Un froid vif et sec ouvre l'année — le Val tenu sous −17 °C à l'aube, calme plat, douze centimètres de neige.",
+  "body_md": "Le premier jour de l'année s'est levé dur. Le thermomètre a touché −17,9 °C avant l'aube, et la journée n'a jamais vraiment décollé : −4,9 °C au plus chaud, vers midi, quand le soleil rasait à peine les cimes. Sept degrés sous la normale. Le vent était inexistant — moins d'un demi-kilomètre à l'heure en moyenne —, ce qui rendait le froid plus supportable mais aussi plus silencieux, le Val figé dans une sorte d'attention blanche.\n\nLes mésanges à tête noire ont dominé la journée sans partage, leurs cris secs résonnant à intervalles réguliers du matin jusqu'en début d'après-midi, puis le silence a repris. Un pic mineur s'est signalé en milieu d'après-midi, sondant l'écorce quelque part dans le sous-bois : l'espèce sait trouver les larves hivernantes que le froid rend immobiles et faciles. Trois grands corbeaux ont traversé le ciel en fin de journée, et quelques gros-becs errants ont lancé leurs notes métalliques avant que la lumière ne tombe, vers seize heures. Cinq espèces en tout — les mêmes qui tiennent ce pays quand tous les autres sont partis.\n\n— l'observateur du Val des Loups",
+  "sky_narrative": "La nuit qui s'ouvre sera presque sans lune — le croissant déclinant se lèvera peu avant 3 h du matin et la couverture nuageuse ne devrait couvrir que 12 % du ciel. Saturne sera haut au sud, bien dégagé. Surtout, les Quadrantides approchent de leur pic — dans deux jours, elles pourront atteindre 120 étoiles filantes à l'heure à taux horaire zénithal ; cette nuit, les premières filantes de la pluie seront déjà visibles dans un ciel aussi ouvert.",
+  "theme_tags": [
+    "hiver",
+    "froid",
+    "oiseaux-residents",
+    "calme",
+    "quadrantides",
+    "nouvel-an"
+  ],
+  "highlights": {
+    "weather": {
+      "temp_min_c": -17.9,
+      "temp_max_c": -4.9,
+      "ecart_normale_c": -7.2,
+      "precipitations_jour_mm": 0,
+      "neige_au_sol_cm": 12,
+      "vent": "calme plat",
+      "pression_tendance": "stable"
+    },
+    "bird_of_the_day": {
+      "taxon_common": "Downy Woodpecker",
+      "taxon_scientific": "Dryobates pubescens",
+      "count": 6,
+      "observed_at": "2027-01-01T10:41:01-05:00"
+    },
+    "sky": {
+      "for_date": "2027-01-02",
+      "moon_phase": "Dernier croissant",
+      "moon_illumination_pct": 27,
+      "cloud_cover_night_pct": 12,
+      "notable_events": [
+        "Quadrantides — pic dans 2 j",
+        "Saturne visible (alt 42,5°)"
+      ]
+    }
+  },
+  "fragment_quote_id": "henry-david-thoreau-walden-4",
+  "fragment_translation_fr": "Le temps n'est que le ruisseau où je vais pêcher. J'y bois ; mais en buvant je vois le fond de sable et je mesure à quel point il est peu profond. Son mince courant s'écoule, mais l'éternité demeure."
+}
